@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (NJ Long-Term Care Ombudsman)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Know your rights when a parent is in a facility. LTCO covers nursing homes, assisted living, CCRCs, and residential health care facilities. File a complaint by phone, email, or online form. Anonymous complaints are accepted and all cases are confidential. Residents can refuse transfer, view financial records quarterly, and complain without retaliation. If a Medicaid-eligible parent has been in a nursing home 60+ days and wants to go home, ask about I Choose Home NJ. Our verdict: why it helps. Families in Bergen, Essex, Hudson, Morris, Passaic, Sussex, Union, and Warren counties have a free, state-independent advocate they may not know exists. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #D97706 accent lighting looks at the
+camera and says: 'Know your rights when a parent is in a facility. Families in Bergen, Essex, Hudson, Morris, Passaic, Sussex, Union, and Warren counties have a free, state-independent advocate they may not know exists.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.
