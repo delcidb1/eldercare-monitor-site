@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-11-29T13:45:18Z",
+  "generated_at": "2026-11-29T15:03:08Z",
   "post_date": "2026-11-29",
   "posts": [
     {
@@ -2849,10 +2849,12 @@
       "series_id": "care-facility-checklist",
       "series_title": "Before You Choose",
       "caption_rendered": "BEFORE YOU CHOOSE\n\nIf your parent is in a nursing home, assisted living, or continuing care retirement community in Bergen, Essex, Hudson, Morris, Passaic, Sussex, Union, or Warren County, the NJ Long-Term Care Ombudsman is a free, independent state office that investigates complaints on their behalf. They handle concerns about abuse, neglect, financial exploitation, improper discharge, restraint use, and violations of residents rights. Complaints are confidential, and you can remain anonymous if you call. If your parent is on Medicaid and has been in a facility for 60 days or more and wants to come home, ask about the I Choose Home NJ program, which can help arrange low- or no-cost in-home services. Contact the NJ Office of the Long-Term Care Ombudsman.\n\n#NursingHome #AssistedLiving #SeniorLiving #AgingParents #ElderCare #NorthJersey #NJSeniors #NJCareCompass",
-      "approved": false,
-      "publish_to_site": false,
+      "approved": true,
+      "publish_to_site": true,
       "priority": 300,
-      "draft": true,
+      "draft": false,
+      "approved_at": "2026-11-29T15:03:08+00:00",
+      "approved_via": "email",
       "source_type": "evergreen",
       "post_source": "posts/evergreen/2026-11-28_care-facility-checklist_topic-care-facility-checklist-nj-ombudsman_post.json",
       "slide_folder": "2026-11-28_care-facility-checklist_topic-care-facility-checklist-nj-ombudsman",
@@ -2878,10 +2880,10 @@
       "instagram_caption": "BEFORE YOU CHOOSE\n\nIf your parent is in a nursing home, assisted living, or continuing care retirement community in Bergen, Essex, Hudson, Morris, Passaic, Sussex, Union, or Warren County, the NJ Long-Term Care Ombudsman is a free, independent state office that investigates complaints on their behalf. They handle concerns about abuse, neglect, financial exploitation, improper discharge, restraint use, and violations of residents rights. Complaints are confidential, and you can remain anonymous if you call. If your parent is on Medicaid and has been in a facility for 60 days or more and wants to come home, ask about the I Choose Home NJ program, which can help arrange low- or no-cost in-home services. Contact the NJ Office of the Long-Term Care Ombudsman.\n\n#NursingHome #AssistedLiving #SeniorLiving #AgingParents #ElderCare #NorthJersey #NJSeniors #NJCareCompass",
       "caption_sha256": "059b92db2e1c8b5433f8761c0fae2cd77b1dfcf64d54e3d287ac3e9c4caed0ea",
       "published": false,
-      "publishable": false,
-      "status": "requires_review",
-      "instagram_status": "requires_review",
-      "site_status": "requires_review",
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "site_status": "approved",
       "post_days": [
         "Saturday"
       ],
@@ -2890,7 +2892,7 @@
     }
   ],
   "total": 36,
-  "queued_count": 12,
+  "queued_count": 13,
   "published_count": 13,
   "baseline_count": 0,
   "held_count": 0,
