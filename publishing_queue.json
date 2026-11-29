@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-11-29T21:23:30Z",
+  "generated_at": "2026-11-29T21:29:21Z",
   "post_date": "2026-11-29",
   "posts": [
     {
@@ -2889,9 +2889,167 @@
       ],
       "eligible_today": false,
       "lane": "scheduled"
+    },
+    {
+      "id": "2026-11-29_weekly-recap",
+      "date": "2026-11-29",
+      "effective": "Nov 23–29, 2026",
+      "app": "This Week in Eldercare",
+      "doc": "This Week in Eldercare",
+      "post_type": "series",
+      "accent": "#60A5FA",
+      "categories": [],
+      "cover_query": "newspaper coffee morning table",
+      "source_doc": "NJ Care Compass weekly recap for Nov 23–29, 2026",
+      "series_id": "weekly-recap",
+      "series_title": "This Week in Eldercare",
+      "headline": "5 eldercare stories you may have missed",
+      "subhead": "5 stories for families you may have missed",
+      "changes": [
+        "U.S. Attorney NJ joined DOJ's largest-ever anti-scam crackdown, acting in 4 NJ cases.",
+        "FDA Recalls: Four FDA recalls to know",
+        "DREO Space Heaters: Recall: about 338,800 DREO space heaters",
+        "3B Medical Recalls Luna G3 BPAP System",
+        "Cardinal Health 200: Cardinal Health Presource PBDS Kits Recalled"
+      ],
+      "cover_lines": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "watch": [
+        {
+          "date": "2026-12-01",
+          "line": "SSI December payment arrives; budget around it before Dec 31 bonus deposit.",
+          "todo": "Confirm SSI direct deposit cleared and do not spend twice—Jan payment also arrives Dec 31.",
+          "teaser": "SSI paid Dec 1 and again Dec 31",
+          "publisher": "Social Security Administration",
+          "source_url": "https://www.aarp.org/social-security/payment-schedule/"
+        },
+        {
+          "date": "2026-12-07",
+          "line": "Medicare Open Enrollment closes Dec 7; last day to switch plans for 2027.",
+          "todo": "Compare Part D and Advantage plans at Medicare.gov before Dec 7 deadline.",
+          "teaser": "Medicare OE deadline: Dec 7",
+          "publisher": "Social Security Administration",
+          "source_url": "https://www.ssa.gov/news/en/advocates/2026-11-16.html"
+        },
+        {
+          "date": "2026-12-09",
+          "line": "Social Security retirement checks for birthdays 1st–10th arrive Dec 9.",
+          "todo": "Check mySocialSecurity.gov Message Center for your 2027 COLA notice and new benefit amount.",
+          "teaser": "SS checks arrive by Dec 9–23",
+          "publisher": "Social Security Administration",
+          "source_url": "https://newsnationonline.com/usa/social-security-payment-schedule-december-2026/"
+        }
+      ],
+      "edition": 2,
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "This week brings both good news and reminders to act: Social Security checks will grow in January, but North Jersey nursing homes are under state scrutiny and scammers are actively targeting older adults in our region.",
+      "actions": [
+        "Book a free Medicare review with NJ SHIP: 1-800-792-8820",
+        "Check the pantry and medicine cabinet against this week's recalls",
+        "Look up a parent's nursing home on Medicare.gov Care Compare"
+      ],
+      "stories": [
+        {
+          "line": "U.S. Attorney NJ joined DOJ's largest-ever anti-scam crackdown, acting in 4 NJ cases.",
+          "teaser": "",
+          "publisher": "U.S. Department of Justice, District of New Jersey",
+          "source_url": "https://www.justice.gov/usao-nj/pr/us-attorney-district-new-jersey-announces-contribution-protecting-americans-fraud",
+          "published": "2026-11-24",
+          "origin": "news"
+        },
+        {
+          "line": "FDA Recalls: Four FDA recalls to know",
+          "publisher": "NJ Care Compass",
+          "source_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+          "published": "2026-11-27",
+          "origin": "self",
+          "teaser": "",
+          "app": "FDA Recalls"
+        },
+        {
+          "line": "DREO Space Heaters: Recall: about 338,800 DREO space heaters",
+          "publisher": "NJ Care Compass",
+          "source_url": "https://cpsc.gov/Recalls/2027/DREO-Recalls-DR-HSH015-Space-Heaters-Due-to-Fire-and-Burn-Hazards",
+          "published": "2026-11-27",
+          "origin": "self",
+          "teaser": "",
+          "app": "DREO Space Heaters"
+        },
+        {
+          "line": "3B Medical Recalls Luna G3 BPAP System",
+          "publisher": "NJ Care Compass",
+          "source_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+          "published": "2026-11-26",
+          "origin": "self",
+          "teaser": "",
+          "app": "3B Medical"
+        },
+        {
+          "line": "Cardinal Health 200: Cardinal Health Presource PBDS Kits Recalled",
+          "publisher": "NJ Care Compass",
+          "source_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+          "published": "2026-11-26",
+          "origin": "self",
+          "teaser": "",
+          "app": "Cardinal Health 200"
+        }
+      ],
+      "story_sources": [
+        "https://www.justice.gov/usao-nj/pr/us-attorney-district-new-jersey-announces-contribution-protecting-americans-fraud",
+        "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+        "https://cpsc.gov/Recalls/2027/DREO-Recalls-DR-HSH015-Space-Heaters-Due-to-Fire-and-Burn-Hazards",
+        "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+        "https://www.accessdata.fda.gov/scripts/ires/index.cfm"
+      ],
+      "window_start": "2026-11-23",
+      "window_end": "2026-11-29",
+      "caption_rendered": "THIS WEEK IN ELDERCARE · Nov 23–29, 2026\n\nWhat to watch in the next three weeks:\n📅 Dec 1: SSI December payment arrives; budget around it before Dec 31 bonus deposit. (via Social Security Administration)\n📅 Dec 7: Medicare Open Enrollment closes Dec 7; last day to switch plans for 2027. (via Social Security Administration)\n📅 Dec 9: Social Security retirement checks for birthdays 1st–10th arrive Dec 9. (via Social Security Administration)\n\nLast week's top stories for older adults and caregivers:\n1. U.S. Attorney NJ joined DOJ's largest-ever anti-scam crackdown, acting in 4 NJ cases. (via U.S. Department of Justice, District of New Jersey)\n2. FDA Recalls: Four FDA recalls to know (tracked by @njcarecompass)\n3. DREO Space Heaters: Recall: about 338,800 DREO space heaters (tracked by @njcarecompass)\n4. 3B Medical Recalls Luna G3 BPAP System (tracked by @njcarecompass)\n5. Cardinal Health 200: Cardinal Health Presource PBDS Kits Recalled (tracked by @njcarecompass)\n\n🔖 Save this so you don't miss those deadlines.\n📤 Send this to a sibling who helps with Mom or Dad.\n🔔 Follow @njcarecompass. One recap every Sunday, so you don't have to read 50 articles.\n\n#Caregiving #AgingParents #Medicare #ElderCare #NorthJersey #NJSeniors #NJCareCompass",
+      "approved": false,
+      "publish_to_site": false,
+      "priority": 300,
+      "draft": true,
+      "source_type": "evergreen",
+      "post_source": "posts/evergreen/2026-11-29_weekly-recap_post.json",
+      "slide_folder": "2026-11-29_weekly-recap",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-11-29_weekly-recap/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-11-29_weekly-recap/02_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-11-29_weekly-recap/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-11-29_weekly-recap/04_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-11-29_weekly-recap/05_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-11-29_weekly-recap/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_hook.png",
+        "03_changes.png",
+        "04_changes.png",
+        "05_changes.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "THIS WEEK IN ELDERCARE · Nov 23–29, 2026\n\nWhat to watch in the next three weeks:\n📅 Dec 1: SSI December payment arrives; budget around it before Dec 31 bonus deposit. (via Social Security Administration)\n📅 Dec 7: Medicare Open Enrollment closes Dec 7; last day to switch plans for 2027. (via Social Security Administration)\n📅 Dec 9: Social Security retirement checks for birthdays 1st–10th arrive Dec 9. (via Social Security Administration)\n\nLast week's top stories for older adults and caregivers:\n1. U.S. Attorney NJ joined DOJ's largest-ever anti-scam crackdown, acting in 4 NJ cases. (via U.S. Department of Justice, District of New Jersey)\n2. FDA Recalls: Four FDA recalls to know (tracked by @njcarecompass)\n3. DREO Space Heaters: Recall: about 338,800 DREO space heaters (tracked by @njcarecompass)\n4. 3B Medical Recalls Luna G3 BPAP System (tracked by @njcarecompass)\n5. Cardinal Health 200: Cardinal Health Presource PBDS Kits Recalled (tracked by @njcarecompass)\n\n🔖 Save this so you don't miss those deadlines.\n📤 Send this to a sibling who helps with Mom or Dad.\n🔔 Follow @njcarecompass. One recap every Sunday, so you don't have to read 50 articles.\n\n#Caregiving #AgingParents #Medicare #ElderCare #NorthJersey #NJSeniors #NJCareCompass",
+      "caption_sha256": "89cc551a5a8569b033fce272e581bc2e2c7a3ba48c3214c7c4daaf752b5f190a",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "site_status": "requires_review",
+      "post_days": [
+        "Sunday"
+      ],
+      "eligible_today": false,
+      "lane": "scheduled"
     }
   ],
-  "total": 36,
+  "total": 37,
   "queued_count": 13,
   "published_count": 13,
   "baseline_count": 0,

@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (This Week in Eldercare)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+5 eldercare stories you may have missed. U.S. Attorney NJ joined DOJ's largest-ever anti-scam crackdown, acting in 4 NJ cases. FDA Recalls: Four FDA recalls to know DREO Space Heaters: Recall: about 338,800 DREO space heaters 3B Medical Recalls Luna G3 BPAP System Cardinal Health 200: Cardinal Health Presource PBDS Kits Recalled Our verdict: worth knowing. This week brings both good news and reminders to act: Social Security checks will grow in January, but North Jersey nursing homes are under state scrutiny and scammers are actively targeting older adults in our region. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #60A5FA accent lighting looks at the
+camera and says: '5 eldercare stories you may have missed. This week brings both good news and reminders to act: Social Security checks will grow in January, but North Jersey nursing homes are under state scrutiny and scammers are actively targeting older adults in our region.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.
