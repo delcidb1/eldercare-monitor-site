@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-11-30T02:12:09Z",
-  "post_date": "2026-11-29",
+  "generated_at": "2026-11-30T13:36:34Z",
+  "post_date": "2026-11-30",
   "posts": [
     {
       "id": "2026-11-26_happy-thanksgiving",
@@ -1798,10 +1798,8 @@
       "instagram_status": "queued",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
-      "scheduled_for": "2026-11-30",
-      "lane": "scheduled",
-      "waiting_reason": "not_before:2026-11-30"
+      "eligible_today": true,
+      "lane": "scheduled"
     },
     {
       "id": "2026-12-01_xentrawave-bed-rail-recall",
@@ -3039,8 +3037,8 @@
       "caption_sha256": "89cc551a5a8569b033fce272e581bc2e2c7a3ba48c3214c7c4daaf752b5f190a",
       "published": false,
       "publishable": false,
-      "status": "requires_review",
-      "instagram_status": "requires_review",
+      "status": "expired",
+      "instagram_status": "expired",
       "site_status": "requires_review",
       "post_days": [
         "Sunday"
@@ -3054,7 +3052,7 @@
   "published_count": 13,
   "baseline_count": 0,
   "held_count": 0,
-  "expired_count": 0,
+  "expired_count": 1,
   "cancelled_count": 5,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
