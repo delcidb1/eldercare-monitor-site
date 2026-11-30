@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-11-30T13:45:45Z",
+  "generated_at": "2026-11-30T16:36:40Z",
   "post_date": "2026-11-30",
   "posts": [
     {
@@ -1792,13 +1792,16 @@
       "media_error": "",
       "instagram_caption": "Medicare open enrollment closes Monday, Dec 7. If your parent takes several medications or sees specialists, a 20-minute check now can save surprises in January.\n\nSwipe for what to look at, and how to spot the sales calls that flood in this time of year.\n\nFree help: NJ SHIP, 1-800-792-8820 (they don't sell anything).\n\nSources: CMS, 2027 Medicare Open Enrollment dates (Oct 15 – Dec 7, 2026); SSA, Medicare Open Enrollment reminder, Nov 16, 2026. Last checked Nov 23, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #Medicare #OpenEnrollment #AgingParents #NJCareCompass",
       "caption_sha256": "f4938b160027f26f822af936b2fb16db0f842db24db0a82098d2d08561c672b7",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-11-30T14:05:04Z",
+      "instagram_post_id": "17972491245201993",
+      "instagram_permalink": "https://www.instagram.com/p/DgXk-dxEcAj/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true,
+      "eligible_today": false,
       "lane": "scheduled"
     },
     {
@@ -3048,11 +3051,11 @@
     }
   ],
   "total": 37,
-  "queued_count": 13,
-  "published_count": 13,
+  "queued_count": 12,
+  "published_count": 14,
   "baseline_count": 0,
   "held_count": 0,
   "expired_count": 1,
   "cancelled_count": 5,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }

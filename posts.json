@@ -474,14 +474,14 @@
       "05_action.png",
       "06_outro.png"
     ],
-    "published": false,
+    "published": true,
     "post_source": "posts/manual/2026-11-30_medicare-open-enrollment-one-week_post.json",
     "effective_date": "2026-11-30",
     "site_status": "approved",
-    "instagram_status": "queued",
-    "instagram_permalink": "",
-    "instagram_post_id": "",
-    "published_at": ""
+    "instagram_status": "published",
+    "instagram_permalink": "https://www.instagram.com/p/DgXk-dxEcAj/",
+    "instagram_post_id": "17972491245201993",
+    "published_at": "2026-11-30T14:05:04Z"
   },
   {
     "id": "2026-11-28_care-facility-checklist_topic-care-facility-checklist-nj-ombudsman",
