@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-01T13:45:35Z",
+  "generated_at": "2026-12-01T16:36:31Z",
   "post_date": "2026-12-01",
   "posts": [
     {
@@ -2040,13 +2040,16 @@
       "media_error": "",
       "instagram_caption": "Bed rails are meant to help, but the wrong one, or one with a gap, can trap a person. CPSC has recalled Xentrawave XT016 bed rails (all batches) and XT026 rails from batch 20251212, sold on Amazon. One death has been reported.\n\nSwipe for how to identify the rail, what to do, and a quick check for any bed rail in your parent's home.\n\nSource: U.S. Consumer Product Safety Commission, Xentrawave adult portable bed rail recall (27-099), Nov 19, 2026. Last checked Nov 23, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #Recall #BedRails #FallPrevention #AgingParents #NJCareCompass",
       "caption_sha256": "ebe97aa8eb71721491b1d8eddc9d6a42072e0e21447ab7177d33a1fa43b0787d",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-01T14:05:28Z",
+      "instagram_post_id": "18149136400594736",
+      "instagram_permalink": "https://www.instagram.com/p/DgaJ0LQFBSB/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true,
+      "eligible_today": false,
       "lane": "scheduled"
     },
     {
@@ -3226,11 +3229,11 @@
     }
   ],
   "total": 39,
-  "queued_count": 12,
-  "published_count": 14,
+  "queued_count": 11,
+  "published_count": 15,
   "baseline_count": 0,
   "held_count": 0,
   "expired_count": 1,
   "cancelled_count": 5,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
