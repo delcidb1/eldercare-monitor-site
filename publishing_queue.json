@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-02T12:05:33Z",
+  "generated_at": "2026-12-02T12:06:02Z",
   "post_date": "2026-12-02",
   "posts": [
     {
@@ -1996,10 +1996,13 @@
         "seniorcare",
         "CPSCrecall"
       ],
-      "approved": false,
-      "draft": true,
+      "approved": true,
+      "draft": false,
       "approval_note": "AI-drafted from the recall record; bullets passed the grounding guard. Recall posts always need approval - open the source link first.",
       "caption_rendered": "HOMEAL US has recalled about 3,897 adult portable bed rails because they violate the mandatory federal safety standard for adult portable bed rails. The gray or black steel rails, Model 317, Batch No. BG-202501129-001, were sold on Amazon.com from December 2025 through October 2026 for about $48. When attached to a bed, a person can become trapped within the rail or between the rail and the mattress, creating a serious risk of death by asphyxiation. Stop using these rails right away. Contact HOMEAL US at Homealrecall@outlook.com to arrange a full refund. Source: CPSC Recall No. 27104.\n\n#recallalert #bedrailrecall #homeal #olderadultcare #caregiversupport #homesafety #seniorcare #CPSCrecall #NJCareCompass",
+      "publish_to_site": true,
+      "approved_at": "2026-12-02T12:06:01+00:00",
+      "approved_via": "email",
       "source_type": "recall",
       "post_source": "posts/recalls/2026-12-02_recall_foshan-yuekangkanghu-equipment-co-ltd-of_post.json",
       "slide_folder": "2026-12-02_recall_foshan-yuekangkanghu-equipment-co-ltd-of",
@@ -2026,12 +2029,12 @@
       "instagram_caption": "HOMEAL US has recalled about 3,897 adult portable bed rails because they violate the mandatory federal safety standard for adult portable bed rails. The gray or black steel rails, Model 317, Batch No. BG-202501129-001, were sold on Amazon.com from December 2025 through October 2026 for about $48. When attached to a bed, a person can become trapped within the rail or between the rail and the mattress, creating a serious risk of death by asphyxiation. Stop using these rails right away. Contact HOMEAL US at Homealrecall@outlook.com to arrange a full refund. Source: CPSC Recall No. 27104.\n\n#recallalert #bedrailrecall #homeal #olderadultcare #caregiversupport #homesafety #seniorcare #CPSCrecall #NJCareCompass",
       "caption_sha256": "8ac81da72a75b0df190afedd1ef7b8ff9805c683d7fb73dd77394727368c086d",
       "published": false,
-      "publishable": false,
-      "status": "requires_review",
-      "instagram_status": "requires_review",
-      "site_status": "requires_review",
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
+      "eligible_today": true,
       "lane": "news"
     },
     {
@@ -3679,11 +3682,11 @@
     }
   ],
   "total": 44,
-  "queued_count": 13,
+  "queued_count": 14,
   "published_count": 15,
   "baseline_count": 0,
   "held_count": 0,
   "expired_count": 1,
   "cancelled_count": 5,
-  "eligible_today_count": 3
+  "eligible_today_count": 4
 }
