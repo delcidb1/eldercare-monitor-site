@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-02T19:45:26Z",
+  "generated_at": "2026-12-02T22:36:17Z",
   "post_date": "2026-12-02",
   "posts": [
     {
@@ -1828,13 +1828,16 @@
       "priority": 100,
       "instagram_caption": "The New Jersey Department of Health issued a Notice of Assessment of Penalties against Manhattanview Center for Rehabilitation and Healthcare Center in Union City, NJ on November 16, 2026. The penalty amount stated is $1,000, cited for violations of New Jersey's minimum nursing home staffing law (N.J.S.A. 30:13-18). This is a state-assessed penalty; the facility has the right to challenge the inspection findings through Informal Dispute Resolution, so the matter may not be final. Families with loved ones at this facility may want to review inspection records and speak with staff about current staffing levels. Source: https://nj.gov/health/healthfacilities/surveys-insp/ea-manhattanview-center-for-rehabilitation-and-healthcare-center-01162026.pdf\n\n#NursingHomeNews #NJCareCompass #NJNursingHomes #UnionCityNJ #NursingHomeStaffing #ElderCareNJ #LongTermCareNJ #NJDepartmentOfHealth",
       "caption_sha256": "55a9885f905e6c9359107b8b37a5a8aeb8cb379067bbac55ab1b1fa7fde38452",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-02T20:06:39Z",
+      "instagram_post_id": "17972984229190013",
+      "instagram_permalink": "https://www.instagram.com/p/DgdX8Yej80L/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true,
+      "eligible_today": false,
       "lane": "news"
     },
     {
@@ -3789,11 +3792,11 @@
     }
   ],
   "total": 45,
-  "queued_count": 13,
-  "published_count": 17,
+  "queued_count": 12,
+  "published_count": 18,
   "baseline_count": 0,
   "held_count": 0,
   "expired_count": 1,
   "cancelled_count": 7,
-  "eligible_today_count": 2
+  "eligible_today_count": 1
 }

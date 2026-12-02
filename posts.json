@@ -522,14 +522,14 @@
       "05_action.png",
       "06_outro.png"
     ],
-    "published": false,
+    "published": true,
     "post_source": "posts/enforcement/2026-12-02_enforcement_manhattanview-center-for-rehabilitation-_post.json",
     "effective_date": "2026-12-02",
     "site_status": "approved",
-    "instagram_status": "queued",
-    "instagram_permalink": "",
-    "instagram_post_id": "",
-    "published_at": ""
+    "instagram_status": "published",
+    "instagram_permalink": "https://www.instagram.com/p/DgdX8Yej80L/",
+    "instagram_post_id": "17972984229190013",
+    "published_at": "2026-12-02T20:06:39Z"
   },
   {
     "id": "2026-12-02_enforcement_chatham-hills-subacute-care-center",
