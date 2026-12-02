@@ -432,14 +432,14 @@
       "05_action.png",
       "06_outro.png"
     ],
-    "published": false,
+    "published": true,
     "post_source": "posts/manual/2026-12-02_ftc-older-adult-scams-2026_post.json",
     "effective_date": "2026-12-02",
     "site_status": "approved",
-    "instagram_status": "queued",
-    "instagram_permalink": "",
-    "instagram_post_id": "",
-    "published_at": ""
+    "instagram_status": "published",
+    "instagram_permalink": "https://www.instagram.com/p/Dgcub82Efr0/",
+    "instagram_post_id": "18164625019504457",
+    "published_at": "2026-12-02T14:03:57Z"
   },
   {
     "id": "2026-12-02_enforcement_woodcliff-lake-health-rehabilitation-cen",

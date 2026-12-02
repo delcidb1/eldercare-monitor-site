@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-02T13:45:21Z",
+  "generated_at": "2026-12-02T14:09:42Z",
   "post_date": "2026-12-02",
   "posts": [
     {
@@ -209,13 +209,16 @@
       "media_error": "",
       "instagram_caption": "The FTC's new report to Congress says adults 60 and older reported about $3 billion in fraud losses in 2025, and people 80 and older who lost money reported a median loss of $2,000. The holidays bring more calls, texts and pop-ups.\n\nSwipe for the scams to know, the warning signs, and a simple plan to make with your parent. Keep it calm: anyone can be targeted.\n\nReport scams at ReportFraud.ftc.gov or to the NJ Division of Consumer Affairs. If money was sent, call the bank or card company right away.\n\nSource: Federal Trade Commission, Protecting Older Consumers 2025–2026, report to Congress, October 2026; FTC consumer alert, November 2026. Last checked Nov 23, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #ScamAlert #ElderFraud #AgingParents #NJCareCompass",
       "caption_sha256": "eb614c089a3db264397a75d979a16c4b94972322f83314d695019ccd0090c586",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-02T14:03:57Z",
+      "instagram_post_id": "18164625019504457",
+      "instagram_permalink": "https://www.instagram.com/p/Dgcub82Efr0/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true,
+      "eligible_today": false,
       "lane": "scheduled"
     },
     {
@@ -3783,11 +3786,11 @@
     }
   ],
   "total": 45,
-  "queued_count": 15,
-  "published_count": 15,
+  "queued_count": 14,
+  "published_count": 16,
   "baseline_count": 0,
   "held_count": 0,
   "expired_count": 1,
   "cancelled_count": 7,
-  "eligible_today_count": 4
+  "eligible_today_count": 3
 }
