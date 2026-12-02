@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-02T12:04:35Z",
+  "generated_at": "2026-12-02T12:05:33Z",
   "post_date": "2026-12-02",
   "posts": [
     {
@@ -1900,10 +1900,13 @@
         "njcarecompass",
         "recallAlert"
       ],
-      "approved": false,
-      "draft": true,
+      "approved": true,
+      "draft": false,
       "approval_note": "AI-drafted from the recall record; bullets passed the grounding guard. Recall posts always need approval - open the source link first.",
       "caption_rendered": "If you or someone you care for uses an Easymake Adult Portable Bed Rail, Model HC030-3, stop using it right away. About 4,499 of these bed rails were sold on Amazon from March 2026 through July 2026 for about $60. The CPSC says the rails violate the mandatory safety standard because a person can become trapped inside the rail or between the rail and the mattress, creating a serious risk of death by asphyxiation. The required hazard warning labels are also missing. Contact YiHe-US by email at FWproductrecall@163.com for a full refund. Source: CPSC Recall No. 27106.\n\n#bedRailRecall #seniorSafety #cpscrecall #olderAdultSafety #caregiverAlert #homeCareSafety #njcarecompass #recallAlert #NJCareCompass",
+      "publish_to_site": true,
+      "approved_at": "2026-12-02T12:05:33+00:00",
+      "approved_via": "email",
       "source_type": "recall",
       "post_source": "posts/recalls/2026-12-02_recall_easymake-adult-portable-bed-rails_post.json",
       "slide_folder": "2026-12-02_recall_easymake-adult-portable-bed-rails",
@@ -1930,12 +1933,12 @@
       "instagram_caption": "If you or someone you care for uses an Easymake Adult Portable Bed Rail, Model HC030-3, stop using it right away. About 4,499 of these bed rails were sold on Amazon from March 2026 through July 2026 for about $60. The CPSC says the rails violate the mandatory safety standard because a person can become trapped inside the rail or between the rail and the mattress, creating a serious risk of death by asphyxiation. The required hazard warning labels are also missing. Contact YiHe-US by email at FWproductrecall@163.com for a full refund. Source: CPSC Recall No. 27106.\n\n#bedRailRecall #seniorSafety #cpscrecall #olderAdultSafety #caregiverAlert #homeCareSafety #njcarecompass #recallAlert #NJCareCompass",
       "caption_sha256": "23a8a897823c956dfd00a004d81596025278195a5d764665a56ac3e4508d112d",
       "published": false,
-      "publishable": false,
-      "status": "requires_review",
-      "instagram_status": "requires_review",
-      "site_status": "requires_review",
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
+      "eligible_today": true,
       "lane": "news"
     },
     {
@@ -3676,11 +3679,11 @@
     }
   ],
   "total": 44,
-  "queued_count": 12,
+  "queued_count": 13,
   "published_count": 15,
   "baseline_count": 0,
   "held_count": 0,
   "expired_count": 1,
   "cancelled_count": 5,
-  "eligible_today_count": 2
+  "eligible_today_count": 3
 }
