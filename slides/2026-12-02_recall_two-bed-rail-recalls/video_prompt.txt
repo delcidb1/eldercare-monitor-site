@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Bed Rail Recalls)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Two bed rail recalls: entrapment risk. Easymake adult portable bed rail, Model HC030-3. White frame with gray or black foam grips. "Model: HC030-3" is on the box and on a label on the bottom rail. About 4,499 Easymake rails were sold on Amazon from March to July 2026 for about $60. HOMEAL adult portable bed rail, Model 317, Batch BG-202501129-001. Gray or black steel with a black fabric pouch; model and batch are on the pouch label. About 3,897 HOMEAL rails were sold on Amazon from December 2025 to October 2026 for about $48. The danger is the same: a person can get trapped inside the rail or between the rail and the mattress, with a risk of death by asphyxiation. Both violate the federal safety standard for adult portable bed rails. The Easymake rails also lack the required warning labels. No incidents have been reported. Our verdict: important. If your parent sleeps with either rail, stop using it today. Both companies offer a full refund. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #7C3AED accent lighting looks at the
+camera and says: 'Two bed rail recalls: entrapment risk. If your parent sleeps with either rail, stop using it today. Both companies offer a full refund.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the official source.
