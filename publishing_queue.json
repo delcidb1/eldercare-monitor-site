@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-01T22:44:51Z",
-  "post_date": "2026-12-01",
+  "generated_at": "2026-12-02T08:14:22Z",
+  "post_date": "2026-12-02",
   "posts": [
     {
       "id": "2026-11-26_happy-thanksgiving",
@@ -2118,10 +2118,8 @@
       "instagram_status": "queued",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
-      "scheduled_for": "2026-12-02",
-      "lane": "scheduled",
-      "waiting_reason": "not_before:2026-12-02"
+      "eligible_today": true,
+      "lane": "scheduled"
     },
     {
       "id": "2026-12-14_what-is-respite-care",
@@ -3235,5 +3233,5 @@
   "held_count": 0,
   "expired_count": 1,
   "cancelled_count": 5,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
