@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-02T16:54:24Z",
+  "generated_at": "2026-12-02T19:36:30Z",
   "post_date": "2026-12-02",
   "posts": [
     {
@@ -1735,13 +1735,16 @@
       "priority": 100,
       "instagram_caption": "The New Jersey Department of Health assessed a $62,000 penalty against Chatham Hills Subacute Care Center, a nursing home in Chatham, NJ, according to a Notice of Assessment of Penalties issued November 16, 2026. The penalty was assessed for violations of New Jersey's minimum nursing home staffing law (N.J.S.A. 30:13-18). The facility has the right to challenge the inspection findings through Informal Dispute Resolution, so the matter may not be final. Families with loved ones there may want to review staffing levels and speak with staff or the ombudsman. Source: https://nj.gov/health/healthfacilities/surveys-insp/ea-chatham-hills-subacute-care-center01162026.pdf\n\n#NursingHomeWatch #NewJerseyElderCare #ChathamNJ #NursingHomeStaffing #NJHealthDepartment #LongTermCare #NJSeniors #FamilyCaregivers #NJCareCompass",
       "caption_sha256": "d50a8c204312f45771ed44fbb208c9492ed5fee3c65e3b046a8bd80be40c1cb9",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-02T17:06:03Z",
+      "instagram_post_id": "17872584120660613",
+      "instagram_permalink": "https://www.instagram.com/p/DgdDRuFIDBB/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true,
+      "eligible_today": false,
       "lane": "news"
     },
     {
@@ -3786,11 +3789,11 @@
     }
   ],
   "total": 45,
-  "queued_count": 14,
-  "published_count": 16,
+  "queued_count": 13,
+  "published_count": 17,
   "baseline_count": 0,
   "held_count": 0,
   "expired_count": 1,
   "cancelled_count": 7,
-  "eligible_today_count": 3
+  "eligible_today_count": 2
 }
