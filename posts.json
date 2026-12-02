@@ -529,6 +529,51 @@
     "published_at": ""
   },
   {
+    "id": "2026-12-02_enforcement_manhattanview-center-for-rehabilitation-",
+    "app": "Manhattanview Center for Rehabilitation and Healthcare Center",
+    "doc": "NJ Health Department Action",
+    "post_type": "enforcement",
+    "accent": "#B91C1C",
+    "headline": "Manhattanview Center assessed $1,000 staffing penalty by state",
+    "subhead": "Union City nursing home penalized for staffing law violations",
+    "effective": "Issued November 16, 2026",
+    "changes": [
+      "NJ Department of Health issued a Notice of Assessment of Penalties on November 16, 2026.",
+      "Penalty amount stated: $1,000 against Manhattanview Center for Rehabilitation and Healthcare Center.",
+      "Reason cited: violations of New Jersey's minimum nursing home staffing law (N.J.S.A. 30:13-18).",
+      "The facility may challenge the findings through Informal Dispute Resolution."
+    ],
+    "verdict": "WORTH_KNOWING",
+    "verdict_text": "The NJ Department of Health assessed this penalty; the facility can still contest it. Families at this Union City nursing home should stay informed.",
+    "actions": [
+      "Look up Manhattanview Center on Medicare's Care Compare for inspection history.",
+      "Request recent inspection reports directly from the facility or NJ DOH.",
+      "Contact the NJ Long-Term Care Ombudsman with concerns: 1-877-582-6995."
+    ],
+    "categories": [],
+    "source_doc": "https://nj.gov/health/healthfacilities/surveys-insp/ea-manhattanview-center-for-rehabilitation-and-healthcare-center-01162026.pdf",
+    "date": "2026-12-02",
+    "slide_folder": "2026-12-02_enforcement_manhattanview-center-for-rehabilitation-",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/enforcement/2026-12-02_enforcement_manhattanview-center-for-rehabilitation-_post.json",
+    "effective_date": "2026-12-02",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
     "id": "2026-12-01_xentrawave-bed-rail-recall",
     "app": "Xentrawave Bed Rails",
     "post_type": "recall",

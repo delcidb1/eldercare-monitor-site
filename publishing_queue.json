@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-02T12:06:02Z",
+  "generated_at": "2026-12-02T12:06:30Z",
   "post_date": "2026-12-02",
   "posts": [
     {
@@ -1718,10 +1718,13 @@
         "NJDepartmentOfHealth"
       ],
       "legal_status": "state_penalty",
-      "approved": false,
-      "draft": true,
+      "approved": true,
+      "draft": false,
       "approval_note": "AI-drafted from the official record; bullets passed the grounding and legal-status guards. Legal status: state_penalty. This post names a real organization - read the source before approving.",
       "caption_rendered": "The New Jersey Department of Health issued a Notice of Assessment of Penalties against Manhattanview Center for Rehabilitation and Healthcare Center in Union City, NJ on November 16, 2026. The penalty amount stated is $1,000, cited for violations of New Jersey's minimum nursing home staffing law (N.J.S.A. 30:13-18). This is a state-assessed penalty; the facility has the right to challenge the inspection findings through Informal Dispute Resolution, so the matter may not be final. Families with loved ones at this facility may want to review inspection records and speak with staff about current staffing levels. Source: https://nj.gov/health/healthfacilities/surveys-insp/ea-manhattanview-center-for-rehabilitation-and-healthcare-center-01162026.pdf\n\n#NursingHomeNews #NJCareCompass #NJNursingHomes #UnionCityNJ #NursingHomeStaffing #ElderCareNJ #LongTermCareNJ #NJDepartmentOfHealth",
+      "publish_to_site": true,
+      "approved_at": "2026-12-02T12:06:29+00:00",
+      "approved_via": "email",
       "source_type": "enforcement",
       "post_source": "posts/enforcement/2026-12-02_enforcement_manhattanview-center-for-rehabilitation-_post.json",
       "slide_folder": "2026-12-02_enforcement_manhattanview-center-for-rehabilitation-",
@@ -1748,12 +1751,12 @@
       "instagram_caption": "The New Jersey Department of Health issued a Notice of Assessment of Penalties against Manhattanview Center for Rehabilitation and Healthcare Center in Union City, NJ on November 16, 2026. The penalty amount stated is $1,000, cited for violations of New Jersey's minimum nursing home staffing law (N.J.S.A. 30:13-18). This is a state-assessed penalty; the facility has the right to challenge the inspection findings through Informal Dispute Resolution, so the matter may not be final. Families with loved ones at this facility may want to review inspection records and speak with staff about current staffing levels. Source: https://nj.gov/health/healthfacilities/surveys-insp/ea-manhattanview-center-for-rehabilitation-and-healthcare-center-01162026.pdf\n\n#NursingHomeNews #NJCareCompass #NJNursingHomes #UnionCityNJ #NursingHomeStaffing #ElderCareNJ #LongTermCareNJ #NJDepartmentOfHealth",
       "caption_sha256": "55a9885f905e6c9359107b8b37a5a8aeb8cb379067bbac55ab1b1fa7fde38452",
       "published": false,
-      "publishable": false,
-      "status": "requires_review",
-      "instagram_status": "requires_review",
-      "site_status": "requires_review",
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
+      "eligible_today": true,
       "lane": "news"
     },
     {
@@ -3682,11 +3685,11 @@
     }
   ],
   "total": 44,
-  "queued_count": 14,
+  "queued_count": 15,
   "published_count": 15,
   "baseline_count": 0,
   "held_count": 0,
   "expired_count": 1,
   "cancelled_count": 5,
-  "eligible_today_count": 4
+  "eligible_today_count": 5
 }
