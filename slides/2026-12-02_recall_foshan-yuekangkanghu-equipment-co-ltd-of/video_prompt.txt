@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Foshan Yuekangkanghu Equipment Co., Ltd., of China)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+HOMEAL Bed Rails Recalled: Entrapment Death Risk. Recalled rails are gray or black steel, Model 317, Batch No. BG-202501129-001. Users can become entrapped within the rail or between the rail and mattress. Entrapment poses a serious risk of death by asphyxiation. About 3,897 units were sold on Amazon.com from December 2025 through October 2026. Our verdict: important. Anyone using HOMEAL adult portable bed rails should stop immediately. The rails violate mandatory safety standards and can cause fatal entrapment. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #7C3AED accent lighting looks at the
+camera and says: 'HOMEAL Bed Rails Recalled: Entrapment Death Risk. Anyone using HOMEAL adult portable bed rails should stop immediately. The rails violate mandatory safety standards and can cause fatal entrapment.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the official source.
