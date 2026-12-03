@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-02T22:45:09Z",
-  "post_date": "2026-12-02",
+  "generated_at": "2026-12-03T12:52:16Z",
+  "post_date": "2026-12-03",
   "posts": [
     {
       "id": "2026-11-26_happy-thanksgiving",
@@ -2211,10 +2211,8 @@
       "instagram_status": "queued",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
-      "scheduled_for": "2026-12-03",
-      "lane": "news",
-      "waiting_reason": "not_before:2026-12-03"
+      "eligible_today": true,
+      "lane": "news"
     },
     {
       "id": "2026-12-04_long-distance-family-check-in",
@@ -2463,10 +2461,8 @@
       "instagram_status": "queued",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
-      "scheduled_for": "2026-12-03",
-      "lane": "scheduled",
-      "waiting_reason": "not_before:2026-12-03"
+      "eligible_today": true,
+      "lane": "scheduled"
     },
     {
       "id": "2026-11-27_dreo-space-heater-recall",
@@ -3798,5 +3794,5 @@
   "held_count": 0,
   "expired_count": 1,
   "cancelled_count": 7,
-  "eligible_today_count": 1
+  "eligible_today_count": 3
 }
