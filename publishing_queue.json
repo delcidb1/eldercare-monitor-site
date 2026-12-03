@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-03T15:59:02Z",
+  "generated_at": "2026-12-03T16:36:23Z",
   "post_date": "2026-12-03",
   "posts": [
     {
@@ -2208,13 +2208,16 @@
       "priority": 100,
       "instagram_caption": "Two more adult bed rails have been recalled, and both were sold on Amazon. A person can get trapped inside the rail or between the rail and the mattress, with a risk of death by asphyxiation.\n\nEasymake adult portable bed rail, Model HC030-3: about 4,499 sold from March to July 2026 for about $60. It also lacks the required warning labels. Refund: email YiHe-US at FWproductrecall@163.com.\n\nHOMEAL adult portable bed rail, Model 317, Batch No. BG-202501129-001: about 3,897 sold from December 2025 to October 2026 for about $48. Refund: email HOMEAL US at Homealrecall@outlook.com.\n\nIf your parent uses either one, stop using it today. Each company will ask you to disable and mark the rail and send a photo for a full refund. No incidents have been reported.\n\nSwipe for how to identify each rail.\n\nSources: CPSC Recall Nos. 27106 and 27104 (Nov 25, 2026). Independent, not a government office.\n\n#NJCaregivers #NorthJersey #Recall #CPSCrecall #BedRailRecall #SeniorSafety #AgingParents #NJCareCompass",
       "caption_sha256": "4bc5c89a2309e5862bcf4fc161036685cfaf900c39d7f01d225d28dae53cdcc7",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-03T14:05:08Z",
+      "instagram_post_id": "18107841797011705",
+      "instagram_permalink": "https://www.instagram.com/p/DgfTX9Jkfb4/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true,
+      "eligible_today": false,
       "lane": "news"
     },
     {
@@ -3970,11 +3973,11 @@
     }
   ],
   "total": 47,
-  "queued_count": 11,
-  "published_count": 19,
+  "queued_count": 10,
+  "published_count": 20,
   "baseline_count": 0,
   "held_count": 0,
   "expired_count": 1,
   "cancelled_count": 7,
-  "eligible_today_count": 2
+  "eligible_today_count": 1
 }
