@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (4-in-1 Plug in Steadfast Haven CO and natural gas detectors)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Zenara CO Detector May Fail to Alarm. Models KH158 and GC03 can fail to alert to hazardous CO levels. One report of detector failing to alarm during a carbon monoxide leak. About 210,410 units sold online at truststeadfast.com, February–September 2026. Units sold for between $48 and $70. Our verdict: important. Anyone with a Steadfast Haven CO or natural gas detector should check the model number on the back label immediately. Failure to alarm poses a risk of serious injury or death. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #7C3AED accent lighting looks at the
+camera and says: 'Zenara CO Detector May Fail to Alarm. Anyone with a Steadfast Haven CO or natural gas detector should check the model number on the back label immediately. Failure to alarm poses a risk of serious injury or death.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the official source.
