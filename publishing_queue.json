@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-03T12:52:16Z",
+  "generated_at": "2026-12-03T13:36:27Z",
   "post_date": "2026-12-03",
   "posts": [
     {
@@ -1920,13 +1920,16 @@
       "priority": 100,
       "instagram_caption": "Woodcliff Lake Health & Rehabilitation Center in Woodcliff Lake, NJ has been fined $25,490 by the Centers for Medicare & Medicaid Services. CMS imposed this fine after inspections found the home out of compliance with federal standards. The penalty date is September 17, 2026. The facility's CMS certification number is 315133. Families researching long-term care options in Bergen County should review this facility's full inspection history and any additional penalties on the CMS Care Compare website before making care decisions. Source: https://www.medicare.gov/care-compare/\n\n#NursingHomeNews #NorthJersey #WoodcliffLake #BergenCounty #CMSCompliance #NJElderCare #LongTermCare #NJCareCompass",
       "caption_sha256": "ad6ce28491ff8ef34c0b4abe13bcb33fae4c068d8d39fee78479dbae41ad0273",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-02T23:07:09Z",
+      "instagram_post_id": "17902527207395216",
+      "instagram_permalink": "https://www.instagram.com/p/DgdsmTpjnO2/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true,
+      "eligible_today": false,
       "lane": "news"
     },
     {
@@ -3788,11 +3791,11 @@
     }
   ],
   "total": 45,
-  "queued_count": 12,
-  "published_count": 18,
+  "queued_count": 11,
+  "published_count": 19,
   "baseline_count": 0,
   "held_count": 0,
   "expired_count": 1,
   "cancelled_count": 7,
-  "eligible_today_count": 3
+  "eligible_today_count": 2
 }
