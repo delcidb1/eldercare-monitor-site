@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-03T17:18:31Z",
+  "generated_at": "2026-12-03T18:30:08Z",
   "post_date": "2026-12-03",
   "posts": [
     {
@@ -2640,13 +2640,16 @@
       "media_error": "",
       "instagram_caption": "New year, new numbers. Social Security benefits rise 3.6% in January, and the standard Medicare Part B premium rises to $209.40 a month. Because Part B usually comes out of the Social Security check, the increase your parent actually sees will be a little smaller.\n\nSwipe for the 2027 figures and where to find your parent's new benefit amount.\n\nFree Medicare help in NJ: SHIP, 1-800-792-8820.\n\nSources: Social Security Administration, COLA announcement, Oct 14, 2026; CMS, 2027 Medicare Part B and Part A notices, Nov 17, 2026. Last checked Nov 24, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #Medicare #SocialSecurity #COLA #AgingParents #NJCareCompass",
       "caption_sha256": "05e811584f617a8067185e118672a91d7eac6d4d1e8011baf4bc9b7b7831b0f5",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-03T17:04:01Z",
+      "instagram_post_id": "17969997684226999",
+      "instagram_permalink": "https://www.instagram.com/p/Dgfn1vkibGa/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true,
+      "eligible_today": false,
       "lane": "scheduled"
     },
     {
@@ -3973,11 +3976,11 @@
     }
   ],
   "total": 47,
-  "queued_count": 10,
-  "published_count": 20,
+  "queued_count": 9,
+  "published_count": 21,
   "baseline_count": 0,
   "held_count": 0,
   "expired_count": 1,
   "cancelled_count": 7,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
