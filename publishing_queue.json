@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-03T22:44:19Z",
-  "post_date": "2026-12-03",
+  "generated_at": "2026-12-04T08:25:04Z",
+  "post_date": "2026-12-04",
   "posts": [
     {
       "id": "2026-11-26_happy-thanksgiving",
@@ -3003,10 +3003,8 @@
       "instagram_status": "queued",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
-      "scheduled_for": "2026-12-04",
-      "lane": "scheduled",
-      "waiting_reason": "not_before:2026-12-04"
+      "eligible_today": true,
+      "lane": "scheduled"
     },
     {
       "id": "2026-12-07_medicare-open-enrollment-last-day",
@@ -3982,5 +3980,5 @@
   "held_count": 0,
   "expired_count": 1,
   "cancelled_count": 7,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
