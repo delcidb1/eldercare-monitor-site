@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (NJ Stay NJ)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Quick security alert for anyone dealing with New Jersey property tax relief. Fake emails are circulating right now that look like they come from the NJ Department of Treasury. They are not real. Before you open any attachment or click any link in an email claiming to be from Treasury, check the sender address carefully. Older adults enrolled in Stay NJ or similar programs are among those at risk. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #0E7490 accent lighting looks at the
+camera and says: 'Scam alert: fake Treasury emails targeting seniors. Affects anyone who may receive emails about NJ Stay NJ or Treasury programs. Scam risk is real and immediate.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.

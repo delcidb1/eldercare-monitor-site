@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-04T19:44:23Z",
+  "generated_at": "2026-12-04T21:27:54Z",
   "post_date": "2026-12-04",
   "posts": [
     {
@@ -2429,6 +2429,216 @@
       "eligible_today": false
     },
     {
+      "app": "NJ Long-Term Care Ombudsman",
+      "accent": "#0E7490",
+      "headline": "Phishing emails targeting NJ seniors reported",
+      "subhead": "Fake Treasury emails circulating — stay alert now",
+      "effective": "Updated December 04, 2026",
+      "changes": [
+        "Phishing emails impersonating NJ Department of Treasury are being sent to recipients",
+        "Senders disguise their address to look like official Treasury emails",
+        "Do not click links or open attachments from suspicious Treasury emails",
+        "Verify the sender's exact email address before responding to any message"
+      ],
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "Affects anyone who may receive email from NJ agencies, including older adults and caregivers managing benefits.",
+      "actions": [
+        "Check the sender's full email address before clicking any link",
+        "Do not open attachments in unexpected emails claiming to be from Treasury",
+        "Report suspicious emails to the NJ Ombudsman at 1-877-582-6995"
+      ],
+      "caption": "The NJ Long-Term Care Ombudsman has posted a cybersecurity alert warning that phishing emails are circulating. These emails disguise the sender address to appear as though they come from the New Jersey Department of Treasury. The alert, issued by the NJ Cybersecurity and Communications Integration Cell, affects anyone who receives email communications related to NJ state agencies, including older adults and family caregivers. Before clicking any link or opening any attachment, verify the sender's actual email address. For questions, contact the NJ Long-Term Care Ombudsman at 1-877-582-6995 or visit nj.gov/ooie.",
+      "hashtags": [
+        "njseniors",
+        "longtermcare",
+        "phishingalert",
+        "cybersecurity",
+        "newjersey",
+        "caregiver",
+        "seniorprotection",
+        "njombudsman"
+      ],
+      "video_script": "Here is an important alert for anyone in New Jersey who receives emails from state agencies. Phishing emails are circulating that disguise the sender address to look like they come from the New Jersey Department of Treasury. If you or someone you care for gets one of these emails, do not click links or open attachments until you have verified the real sender address. This affects older adults and caregivers managing benefits and services. Full breakdown in the carousel - follow at N J care compass for the next change.",
+      "categories": [],
+      "caption_rendered": "The NJ Long-Term Care Ombudsman has posted a cybersecurity alert warning that phishing emails are circulating. These emails disguise the sender address to appear as though they come from the New Jersey Department of Treasury. The alert, issued by the NJ Cybersecurity and Communications Integration Cell, affects anyone who receives email communications related to NJ state agencies, including older adults and family caregivers. Before clicking any link or opening any attachment, verify the sender's actual email address. For questions, contact the NJ Long-Term Care Ombudsman at 1-877-582-6995 or visit nj.gov/ooie.\n\n#njseniors #longtermcare #phishingalert #cybersecurity #newjersey #caregiver #seniorprotection #njombudsman #NJCareCompass",
+      "id": "2026-12-04_nj-long-term-care-ombudsman",
+      "source_type": "diff",
+      "post_source": "posts/benefits/2026-12-04_nj-long-term-care-ombudsman_post.json",
+      "slide_folder": "2026-12-04_nj-long-term-care-ombudsman",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-04_nj-long-term-care-ombudsman/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-04_nj-long-term-care-ombudsman/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-04_nj-long-term-care-ombudsman/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-04_nj-long-term-care-ombudsman/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-04_nj-long-term-care-ombudsman/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-04_nj-long-term-care-ombudsman/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "date": "2026-12-04",
+      "priority": 100,
+      "instagram_caption": "The NJ Long-Term Care Ombudsman has posted a cybersecurity alert warning that phishing emails are circulating. These emails disguise the sender address to appear as though they come from the New Jersey Department of Treasury. The alert, issued by the NJ Cybersecurity and Communications Integration Cell, affects anyone who receives email communications related to NJ state agencies, including older adults and family caregivers. Before clicking any link or opening any attachment, verify the sender's actual email address. For questions, contact the NJ Long-Term Care Ombudsman at 1-877-582-6995 or visit nj.gov/ooie.\n\n#njseniors #longtermcare #phishingalert #cybersecurity #newjersey #caregiver #seniorprotection #njombudsman #NJCareCompass",
+      "caption_sha256": "5ea060a8f4dfaff4e8dfd2637e8e6f56d31ab8be6b9fcfd0d443b3ce4ffa8a7b",
+      "published": false,
+      "publishable": false,
+      "status": "held",
+      "instagram_status": "held",
+      "site_status": "approved",
+      "hold_reason": "no_category",
+      "post_days": "any",
+      "eligible_today": false,
+      "lane": "news"
+    },
+    {
+      "app": "NJ Property Tax Relief",
+      "accent": "#0E7490",
+      "headline": "Scam alert: fake NJ Treasury emails circulating",
+      "subhead": "Phishing emails impersonate the Department of Treasury",
+      "effective": "Updated December 04, 2026",
+      "changes": [
+        "Phishing emails are disguising sender addresses to look like NJ Treasury",
+        "External parties are sending these fake emails to other external recipients",
+        "Do not click links or open attachments from suspicious Treasury emails",
+        "Always verify the sender's email address before responding"
+      ],
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "Affects anyone who may receive emails about NJ property tax relief programs. Scammers are impersonating official state sources.",
+      "actions": [
+        "Check the sender's exact email address before opening any attachment",
+        "Do not click links in emails claiming to be from NJ Treasury",
+        "Report suspicious emails to NJCCIC at cyber.nj.gov"
+      ],
+      "caption": "The New Jersey Department of Treasury has issued a cybersecurity warning that is now posted on the NJ Property Tax Relief page. Phishing emails are being sent by outside parties using fake sender addresses that appear to come from the Department of Treasury. This affects any homeowner, renter, or caregiver who may receive emails about NJ property tax relief programs such as ANCHOR or Senior Freeze. Do not click links, open attachments, or respond until you verify the sender's real email address. For questions about legitimate NJ property tax relief programs, visit nj.gov/treasury/taxation or call the Division of Taxation at 1-800-882-6597.",
+      "hashtags": [
+        "njpropertytax",
+        "scamalert",
+        "phishing",
+        "newjersey",
+        "seniorsafety",
+        "njtreasury",
+        "cybersecurity",
+        "propertytaxrelief"
+      ],
+      "video_script": "Quick alert for anyone in New Jersey receiving emails about property tax relief. The state Treasury has warned that phishing emails are circulating right now - fake messages designed to look like they come from the Department of Treasury. If you or a family member gets one of these emails, do not click any links or open attachments until you verify the real sender address. This affects homeowners, renters, and caregivers dealing with programs like ANCHOR or Senior Freeze. Full breakdown in the carousel - follow at N J care compass for the next change.",
+      "categories": [],
+      "caption_rendered": "The New Jersey Department of Treasury has issued a cybersecurity warning that is now posted on the NJ Property Tax Relief page. Phishing emails are being sent by outside parties using fake sender addresses that appear to come from the Department of Treasury. This affects any homeowner, renter, or caregiver who may receive emails about NJ property tax relief programs such as ANCHOR or Senior Freeze. Do not click links, open attachments, or respond until you verify the sender's real email address. For questions about legitimate NJ property tax relief programs, visit nj.gov/treasury/taxation or call the Division of Taxation at 1-800-882-6597.\n\n#njpropertytax #scamalert #phishing #newjersey #seniorsafety #njtreasury #cybersecurity #propertytaxrelief #NJCareCompass",
+      "id": "2026-12-04_nj-property-tax-relief",
+      "source_type": "diff",
+      "post_source": "posts/benefits/2026-12-04_nj-property-tax-relief_post.json",
+      "slide_folder": "2026-12-04_nj-property-tax-relief",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-04_nj-property-tax-relief/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-04_nj-property-tax-relief/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-04_nj-property-tax-relief/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-04_nj-property-tax-relief/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-04_nj-property-tax-relief/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-04_nj-property-tax-relief/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "date": "2026-12-04",
+      "priority": 100,
+      "instagram_caption": "The New Jersey Department of Treasury has issued a cybersecurity warning that is now posted on the NJ Property Tax Relief page. Phishing emails are being sent by outside parties using fake sender addresses that appear to come from the Department of Treasury. This affects any homeowner, renter, or caregiver who may receive emails about NJ property tax relief programs such as ANCHOR or Senior Freeze. Do not click links, open attachments, or respond until you verify the sender's real email address. For questions about legitimate NJ property tax relief programs, visit nj.gov/treasury/taxation or call the Division of Taxation at 1-800-882-6597.\n\n#njpropertytax #scamalert #phishing #newjersey #seniorsafety #njtreasury #cybersecurity #propertytaxrelief #NJCareCompass",
+      "caption_sha256": "34d481c2bb898ed7dfc4501eeeb3c1ad04caf50ad257aec1fb02e528b238a0ed",
+      "published": false,
+      "publishable": false,
+      "status": "held",
+      "instagram_status": "held",
+      "site_status": "approved",
+      "hold_reason": "no_category",
+      "post_days": "any",
+      "eligible_today": false,
+      "lane": "news"
+    },
+    {
+      "app": "NJ Stay NJ",
+      "accent": "#0E7490",
+      "headline": "Scam alert: fake Treasury emails targeting seniors",
+      "subhead": "Phishing emails impersonate NJ Department of Treasury",
+      "effective": "Updated December 04, 2026",
+      "changes": [
+        "Phishing emails disguise sender to look like NJ Department of Treasury",
+        "External parties sending fake Treasury emails to outside recipients",
+        "Do not click links or open attachments from suspicious Treasury emails",
+        "Verify the sender's email address before responding to any Treasury email"
+      ],
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "Affects anyone who may receive emails about NJ Stay NJ or Treasury programs. Scam risk is real and immediate.",
+      "actions": [
+        "Check the sender's exact email address before opening any Treasury email",
+        "Do not click links or open attachments in unverified Treasury emails",
+        "Report suspicious emails to NJCCIC at cyber.nj.gov"
+      ],
+      "caption": "The New Jersey Division of Taxation has posted a security alert on the NJ Stay NJ property tax relief page. Phishing emails are circulating that disguise the sender address to appear as though they come from the NJ Department of Treasury. This affects anyone who interacts with NJ Treasury programs, including older adults applying for or enrolled in Stay NJ property tax relief. Do not click links, open attachments, or respond to emails you cannot verify. Check the sender address carefully. For questions about the Stay NJ program itself, visit nj.gov/treasury/taxation/staynj or call the Division of Taxation at 1-800-882-6597.",
+      "hashtags": [
+        "njstaynj",
+        "njseniortaxrelief",
+        "phishingscam",
+        "cybersecurity",
+        "njtreasury",
+        "seniorscam",
+        "propertytaxrelief",
+        "newjersey"
+      ],
+      "video_script": "Quick security alert for anyone dealing with New Jersey property tax relief. Fake emails are circulating right now that look like they come from the NJ Department of Treasury. They are not real. Before you open any attachment or click any link in an email claiming to be from Treasury, check the sender address carefully. Older adults enrolled in Stay NJ or similar programs are among those at risk. Full breakdown in the carousel - follow at N J care compass for the next change.",
+      "categories": [],
+      "caption_rendered": "The New Jersey Division of Taxation has posted a security alert on the NJ Stay NJ property tax relief page. Phishing emails are circulating that disguise the sender address to appear as though they come from the NJ Department of Treasury. This affects anyone who interacts with NJ Treasury programs, including older adults applying for or enrolled in Stay NJ property tax relief. Do not click links, open attachments, or respond to emails you cannot verify. Check the sender address carefully. For questions about the Stay NJ program itself, visit nj.gov/treasury/taxation/staynj or call the Division of Taxation at 1-800-882-6597.\n\n#njstaynj #njseniortaxrelief #phishingscam #cybersecurity #njtreasury #seniorscam #propertytaxrelief #newjersey #NJCareCompass",
+      "id": "2026-12-04_nj-stay-nj",
+      "source_type": "diff",
+      "post_source": "posts/benefits/2026-12-04_nj-stay-nj_post.json",
+      "slide_folder": "2026-12-04_nj-stay-nj",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-04_nj-stay-nj/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-04_nj-stay-nj/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-04_nj-stay-nj/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-04_nj-stay-nj/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-04_nj-stay-nj/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-04_nj-stay-nj/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "date": "2026-12-04",
+      "priority": 100,
+      "instagram_caption": "The New Jersey Division of Taxation has posted a security alert on the NJ Stay NJ property tax relief page. Phishing emails are circulating that disguise the sender address to appear as though they come from the NJ Department of Treasury. This affects anyone who interacts with NJ Treasury programs, including older adults applying for or enrolled in Stay NJ property tax relief. Do not click links, open attachments, or respond to emails you cannot verify. Check the sender address carefully. For questions about the Stay NJ program itself, visit nj.gov/treasury/taxation/staynj or call the Division of Taxation at 1-800-882-6597.\n\n#njstaynj #njseniortaxrelief #phishingscam #cybersecurity #njtreasury #seniorscam #propertytaxrelief #newjersey #NJCareCompass",
+      "caption_sha256": "2347f91252fd77c0e9b4174250d40d12679c5eaac8ecba1eee6fb616ac11d648",
+      "published": false,
+      "publishable": false,
+      "status": "held",
+      "instagram_status": "held",
+      "site_status": "approved",
+      "hold_reason": "no_category",
+      "post_days": "any",
+      "eligible_today": false,
+      "lane": "news"
+    },
+    {
       "id": "2026-11-24_caregiver-support-hub",
       "date": "2026-11-24",
       "app": "NJ Caregiver Support Hub",
@@ -3976,11 +4186,11 @@
       "lane": "scheduled"
     }
   ],
-  "total": 47,
+  "total": 50,
   "queued_count": 8,
   "published_count": 22,
   "baseline_count": 0,
-  "held_count": 0,
+  "held_count": 3,
   "expired_count": 1,
   "cancelled_count": 7,
   "eligible_today_count": 0

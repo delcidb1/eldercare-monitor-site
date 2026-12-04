@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (NJ Long-Term Care Ombudsman)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Here is an important alert for anyone in New Jersey who receives emails from state agencies. Phishing emails are circulating that disguise the sender address to look like they come from the New Jersey Department of Treasury. If you or someone you care for gets one of these emails, do not click links or open attachments until you have verified the real sender address. This affects older adults and caregivers managing benefits and services. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #0E7490 accent lighting looks at the
+camera and says: 'Phishing emails targeting NJ seniors reported. Affects anyone who may receive email from NJ agencies, including older adults and caregivers managing benefits.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.
