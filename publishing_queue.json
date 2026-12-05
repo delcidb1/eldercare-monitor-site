@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-05T21:33:39Z",
+  "generated_at": "2026-12-05T21:59:16Z",
   "post_date": "2026-12-05",
   "posts": [
     {
@@ -4311,10 +4311,12 @@
       "series_id": "care-facility-checklist",
       "series_title": "Before You Choose",
       "caption_rendered": "BEFORE YOU CHOOSE\n\nIf you have a parent in a nursing home, assisted living, or other care facility in Bergen, Essex, Hudson, Morris, Passaic, Sussex, Union, or Warren County, you have the right to report concerns about their care and safety. For immediate danger, always call 911 first. For abuse, neglect, or exploitation, contact the NJ Long-Term Care Ombudsman at 1-877-582-6995 — calls can be anonymous, and the Ombudsman will investigate and refer cases to the right agency. You can also file with the NJ Department of Health at 1-800-792-9770 any time, day or night. If the facility receives Medicaid funding, the NJ Medicaid Fraud Control Unit at 609-292-1272 also takes reports. Source: NJ Office of the Long-Term Care Ombudsman.\n\n#NursingHome #AssistedLiving #SeniorLiving #AgingParents #ElderCare #NorthJersey #NJSeniors #NJCareCompass",
-      "approved": false,
-      "publish_to_site": false,
+      "approved": true,
+      "publish_to_site": true,
       "priority": 300,
-      "draft": true,
+      "draft": false,
+      "approved_at": "2026-12-05T21:59:14+00:00",
+      "approved_via": "email",
       "source_type": "evergreen",
       "post_source": "posts/evergreen/2026-12-05_care-facility-checklist_topic-care-facility-checklist-nj-report-abuse_post.json",
       "slide_folder": "2026-12-05_care-facility-checklist_topic-care-facility-checklist-nj-report-abuse",
@@ -4341,9 +4343,10 @@
       "caption_sha256": "d432a95948c2eb3719f5e89041418b7439343f32d94afecc9e4c677ee8ad56cf",
       "published": false,
       "publishable": false,
-      "status": "requires_review",
-      "instagram_status": "requires_review",
-      "site_status": "requires_review",
+      "status": "held",
+      "instagram_status": "held",
+      "site_status": "approved",
+      "hold_reason": "app_cooldown:last_published_2026-12-05",
       "post_days": [
         "Saturday"
       ],
@@ -4355,7 +4358,7 @@
   "queued_count": 7,
   "published_count": 23,
   "baseline_count": 0,
-  "held_count": 3,
+  "held_count": 4,
   "expired_count": 1,
   "cancelled_count": 7,
   "eligible_today_count": 0
