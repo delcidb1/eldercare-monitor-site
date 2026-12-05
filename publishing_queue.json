@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-05T21:23:01Z",
+  "generated_at": "2026-12-05T21:33:39Z",
   "post_date": "2026-12-05",
   "posts": [
     {
@@ -4274,9 +4274,84 @@
       ],
       "eligible_today": false,
       "lane": "scheduled"
+    },
+    {
+      "id": "2026-12-05_care-facility-checklist_topic-care-facility-checklist-nj-report-abuse",
+      "date": "2026-12-05",
+      "effective": "Updated December 05, 2026",
+      "app": "NJ Long-Term Care Ombudsman",
+      "cover_query": "caregiver elderly",
+      "doc": "Before You Choose",
+      "post_type": "series",
+      "accent": "#D97706",
+      "categories": [],
+      "headline": "How to report abuse in a NJ care facility",
+      "subhead": "Four steps every family caregiver should know",
+      "changes": [
+        "Call 911 first if a resident is in immediate danger. The LTCO is not a first-response agency.",
+        "Report suspected abuse, neglect, or exploitation to the NJ Long-Term Care Ombudsman: 1-877-582-6995.",
+        "NJ Dept. of Health: call 1-800-792-9770 (24/7) to file a complaint about licensed facilities.",
+        "If the facility takes Medicaid, also report abuse or neglect to the NJ Medicaid Fraud Control Unit at 609-292-1272."
+      ],
+      "verdict": "WHY_IT_HELPS",
+      "verdict_text": "Abuse and neglect in care facilities often goes unreported. Knowing the right numbers means faster help for your loved one.",
+      "actions": [
+        "NJ Long-Term Care Ombudsman: 1-877-582-6995 (call or file complaint at nj.gov/ltco)",
+        "NJ Dept. of Health complaint hotline: 1-800-792-9770, 24 hours a day",
+        "NJ Medicaid Fraud Control Unit (Medicaid facilities): 609-292-1272 or njoag.gov/mfcu"
+      ],
+      "how_to_sources": [
+        "https://www.nj.gov/ooie/contact.shtml",
+        "https://www.nj.gov/disabilities/employment-independent-living/legal-advocacy-resources/",
+        "https://www.nj.gov/health/healthfacilities/file_complaint.shtml",
+        "https://www.njoag.gov/about/divisions-and-offices/office-of-the-insurance-fraud-prosecutor-home/medicaid-fraud-control-unit/"
+      ],
+      "source_doc": "https://www.nj.gov/ooie/contact.shtml; https://www.nj.gov/disabilities/employment-independent-living/legal-advocacy-resources/; https://www.nj.gov/health/healthfacilities/file_complaint.shtml; https://www.njoag.gov/about/divisions-and-offices/office-of-the-insurance-fraud-prosecutor-home/medicaid-fraud-control-unit/",
+      "source_post_id": "topic:care-facility-checklist:nj-report-abuse",
+      "series_id": "care-facility-checklist",
+      "series_title": "Before You Choose",
+      "caption_rendered": "BEFORE YOU CHOOSE\n\nIf you have a parent in a nursing home, assisted living, or other care facility in Bergen, Essex, Hudson, Morris, Passaic, Sussex, Union, or Warren County, you have the right to report concerns about their care and safety. For immediate danger, always call 911 first. For abuse, neglect, or exploitation, contact the NJ Long-Term Care Ombudsman at 1-877-582-6995 — calls can be anonymous, and the Ombudsman will investigate and refer cases to the right agency. You can also file with the NJ Department of Health at 1-800-792-9770 any time, day or night. If the facility receives Medicaid funding, the NJ Medicaid Fraud Control Unit at 609-292-1272 also takes reports. Source: NJ Office of the Long-Term Care Ombudsman.\n\n#NursingHome #AssistedLiving #SeniorLiving #AgingParents #ElderCare #NorthJersey #NJSeniors #NJCareCompass",
+      "approved": false,
+      "publish_to_site": false,
+      "priority": 300,
+      "draft": true,
+      "source_type": "evergreen",
+      "post_source": "posts/evergreen/2026-12-05_care-facility-checklist_topic-care-facility-checklist-nj-report-abuse_post.json",
+      "slide_folder": "2026-12-05_care-facility-checklist_topic-care-facility-checklist-nj-report-abuse",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-05_care-facility-checklist_topic-care-facility-checklist-nj-report-abuse/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-05_care-facility-checklist_topic-care-facility-checklist-nj-report-abuse/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-05_care-facility-checklist_topic-care-facility-checklist-nj-report-abuse/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-05_care-facility-checklist_topic-care-facility-checklist-nj-report-abuse/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-05_care-facility-checklist_topic-care-facility-checklist-nj-report-abuse/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-05_care-facility-checklist_topic-care-facility-checklist-nj-report-abuse/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "BEFORE YOU CHOOSE\n\nIf you have a parent in a nursing home, assisted living, or other care facility in Bergen, Essex, Hudson, Morris, Passaic, Sussex, Union, or Warren County, you have the right to report concerns about their care and safety. For immediate danger, always call 911 first. For abuse, neglect, or exploitation, contact the NJ Long-Term Care Ombudsman at 1-877-582-6995 — calls can be anonymous, and the Ombudsman will investigate and refer cases to the right agency. You can also file with the NJ Department of Health at 1-800-792-9770 any time, day or night. If the facility receives Medicaid funding, the NJ Medicaid Fraud Control Unit at 609-292-1272 also takes reports. Source: NJ Office of the Long-Term Care Ombudsman.\n\n#NursingHome #AssistedLiving #SeniorLiving #AgingParents #ElderCare #NorthJersey #NJSeniors #NJCareCompass",
+      "caption_sha256": "d432a95948c2eb3719f5e89041418b7439343f32d94afecc9e4c677ee8ad56cf",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "site_status": "requires_review",
+      "post_days": [
+        "Saturday"
+      ],
+      "eligible_today": false,
+      "lane": "scheduled"
     }
   ],
-  "total": 51,
+  "total": 52,
   "queued_count": 7,
   "published_count": 23,
   "baseline_count": 0,

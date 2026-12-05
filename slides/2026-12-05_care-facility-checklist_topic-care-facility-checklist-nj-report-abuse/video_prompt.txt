@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (NJ Long-Term Care Ombudsman)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+How to report abuse in a NJ care facility. Call 911 first if a resident is in immediate danger. The LTCO is not a first-response agency. Report suspected abuse, neglect, or exploitation to the NJ Long-Term Care Ombudsman: 1-877-582-6995. NJ Dept. of Health: call 1-800-792-9770 (24/7) to file a complaint about licensed facilities. If the facility takes Medicaid, also report abuse or neglect to the NJ Medicaid Fraud Control Unit at 609-292-1272. Our verdict: why it helps. Abuse and neglect in care facilities often goes unreported. Knowing the right numbers means faster help for your loved one. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #D97706 accent lighting looks at the
+camera and says: 'How to report abuse in a NJ care facility. Abuse and neglect in care facilities often goes unreported. Knowing the right numbers means faster help for your loved one.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.
