@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-05T02:39:43Z",
-  "post_date": "2026-12-04",
+  "generated_at": "2026-12-05T13:35:50Z",
+  "post_date": "2026-12-05",
   "posts": [
     {
       "id": "2026-11-26_happy-thanksgiving",
@@ -4024,7 +4024,7 @@
       "post_days": [
         "Saturday"
       ],
-      "eligible_today": false,
+      "eligible_today": true,
       "lane": "scheduled"
     },
     {
@@ -4193,5 +4193,5 @@
   "held_count": 3,
   "expired_count": 1,
   "cancelled_count": 7,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
