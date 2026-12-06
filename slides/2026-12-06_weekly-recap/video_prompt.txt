@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (This Week in Eldercare)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+FBI: Bergen lost $12M to scams & 14 nursing home measures retired. FBI Newark and Bergen County Prosecutor warn seniors: $12M lost to crypto scams in Bergen County so far this year. CMS released MDS 3.0 Quality Measures v19.0 on Dec. 1, retiring 14 nursing home measures effective Jan. 1, 2027. CMS proposed rule would revise Medicare Advantage, Part D and PACE rules for 2028; comments due Jan. 19. SSA ends paper payments by 2026; Fifth Third Bank replaces Comerica on Direct Express. Complete Care at Prospect Heights assessed $76,000 penalty Our verdict: worth knowing. Rules, recalls and care-facility records change every week. The families who hear about them early are the ones who get to act on them. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #60A5FA accent lighting looks at the
+camera and says: 'FBI: Bergen lost $12M to scams & 14 nursing home measures retired. Rules, recalls and care-facility records change every week. The families who hear about them early are the ones who get to act on them.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.
