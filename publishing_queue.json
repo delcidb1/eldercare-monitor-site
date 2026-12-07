@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-07T13:44:18Z",
+  "generated_at": "2026-12-07T16:36:00Z",
   "post_date": "2026-12-07",
   "posts": [
     {
@@ -3368,13 +3368,16 @@
       "media_error": "",
       "instagram_caption": "Today is the last day to change Medicare health or drug plans for 2027. If your parent hasn't checked whether their prescriptions and doctors are still covered next year, there's still time.\n\nCompare plans at Medicare.gov or call 1-800-MEDICARE. Free, unbiased help: NJ SHIP, 1-800-792-8820.\n\nSource: CMS, 2027 Medicare Open Enrollment dates. Last checked Nov 23, 2026. Independent, not a government office.\n\n#NJCaregivers #Medicare #OpenEnrollment #NJCareCompass",
       "caption_sha256": "2f8e9f168724de6b4456c8620ea792262cc8cdd6e0cc6e11bda1eaed3249b3dd",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-07T14:04:47Z",
+      "instagram_post_id": "18395091373239909",
+      "instagram_permalink": "https://www.instagram.com/p/DgpmgqdkYVy/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true,
+      "eligible_today": false,
       "lane": "scheduled"
     },
     {
@@ -4511,11 +4514,11 @@
     }
   ],
   "total": 53,
-  "queued_count": 8,
-  "published_count": 23,
+  "queued_count": 7,
+  "published_count": 24,
   "baseline_count": 0,
   "held_count": 4,
   "expired_count": 2,
   "cancelled_count": 7,
-  "eligible_today_count": 2
+  "eligible_today_count": 1
 }
