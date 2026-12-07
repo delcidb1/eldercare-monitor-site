@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-07T02:03:46Z",
-  "post_date": "2026-12-06",
+  "generated_at": "2026-12-07T13:35:56Z",
+  "post_date": "2026-12-07",
   "posts": [
     {
       "id": "2026-11-26_happy-thanksgiving",
@@ -3374,10 +3374,8 @@
       "instagram_status": "queued",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
-      "scheduled_for": "2026-12-07",
-      "lane": "scheduled",
-      "waiting_reason": "not_before:2026-12-07"
+      "eligible_today": true,
+      "lane": "scheduled"
     },
     {
       "id": "2026-12-08_facility-check-nursing-home",
@@ -4502,8 +4500,8 @@
       "caption_sha256": "38ca71fa3dffc2044c1b4bf0b476f71990b8273743d6b1d806ce7810ab4cc2c0",
       "published": false,
       "publishable": false,
-      "status": "requires_review",
-      "instagram_status": "requires_review",
+      "status": "expired",
+      "instagram_status": "expired",
       "site_status": "requires_review",
       "post_days": [
         "Sunday"
@@ -4517,7 +4515,7 @@
   "published_count": 23,
   "baseline_count": 0,
   "held_count": 4,
-  "expired_count": 1,
+  "expired_count": 2,
   "cancelled_count": 7,
-  "eligible_today_count": 1
+  "eligible_today_count": 2
 }
