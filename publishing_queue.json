@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-07T22:44:28Z",
+  "generated_at": "2026-12-08T00:01:55Z",
   "post_date": "2026-12-07",
   "posts": [
     {
@@ -4346,11 +4346,10 @@
       "instagram_caption": "BEFORE YOU CHOOSE\n\nIf you have a parent in a nursing home, assisted living, or other care facility in Bergen, Essex, Hudson, Morris, Passaic, Sussex, Union, or Warren County, you have the right to report concerns about their care and safety. For immediate danger, always call 911 first. For abuse, neglect, or exploitation, contact the NJ Long-Term Care Ombudsman at 1-877-582-6995 — calls can be anonymous, and the Ombudsman will investigate and refer cases to the right agency. You can also file with the NJ Department of Health at 1-800-792-9770 any time, day or night. If the facility receives Medicaid funding, the NJ Medicaid Fraud Control Unit at 609-292-1272 also takes reports. Source: NJ Office of the Long-Term Care Ombudsman.\n\n#NursingHome #AssistedLiving #SeniorLiving #AgingParents #ElderCare #NorthJersey #NJSeniors #NJCareCompass",
       "caption_sha256": "d432a95948c2eb3719f5e89041418b7439343f32d94afecc9e4c677ee8ad56cf",
       "published": false,
-      "publishable": false,
-      "status": "held",
-      "instagram_status": "held",
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
       "site_status": "approved",
-      "hold_reason": "app_cooldown:last_published_2026-12-05",
       "post_days": [
         "Saturday"
       ],
@@ -4514,10 +4513,10 @@
     }
   ],
   "total": 53,
-  "queued_count": 7,
+  "queued_count": 8,
   "published_count": 24,
   "baseline_count": 0,
-  "held_count": 4,
+  "held_count": 3,
   "expired_count": 2,
   "cancelled_count": 7,
   "eligible_today_count": 1
