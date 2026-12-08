@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-08T04:22:55Z",
-  "post_date": "2026-12-07",
+  "generated_at": "2026-12-08T06:54:08Z",
+  "post_date": "2026-12-08",
   "posts": [
     {
       "id": "2026-11-26_happy-thanksgiving",
@@ -3633,10 +3633,8 @@
       "instagram_status": "queued",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
-      "scheduled_for": "2026-12-08",
-      "lane": "scheduled",
-      "waiting_reason": "not_before:2026-12-08"
+      "eligible_today": true,
+      "lane": "scheduled"
     },
     {
       "id": "2026-12-09_home-care-agency-questions",
@@ -4707,5 +4705,5 @@
   "held_count": 3,
   "expired_count": 2,
   "cancelled_count": 7,
-  "eligible_today_count": 3
+  "eligible_today_count": 4
 }
