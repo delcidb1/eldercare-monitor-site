@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Six Recalls)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+6 recalls to check at Mom and Dad's. CO detector: Steadfast Haven 4-in-1 plug-in CO and gas detectors, models KH158 and GC03, can fail to alarm. About 210,410 sold at truststeadfast.com. Smoked fish: D&M Smoked Fish Cold Smoked Sprats, 5 lb., may carry botulism. Sold in NY, NJ and PA. Don't eat it. Insulin pump app: Tandem Mobi Android app versions 3.5.4, 3.5.2.2 and 3.5.2.1 can skip the "Now" part of an extended bolus with no alert. Dialysis: B. Braun Streamline bloodline sets for Dialog+ can detach or leak at the arterial connection. Class I. Catheter care: Medline hospital kits with BD urinary catheter trays include CliniClean Pericare Wipes that may be contaminated with a lubricant. Defibrillator: The LIFEPAK 35 monitor/defibrillator may not show warning messages as intended, which could delay treatment. Our verdict: important. Check the CO detector, the fridge and the pump app first. For dialysis or other medical devices, ask the care team, and never stop treatment on your own. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #EA580C accent lighting looks at the
+camera and says: '6 recalls to check at Mom and Dad's. Check the CO detector, the fridge and the pump app first. For dialysis or other medical devices, ask the care team, and never stop treatment on your own.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the official source.

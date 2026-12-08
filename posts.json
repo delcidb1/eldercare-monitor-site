@@ -222,6 +222,54 @@
     "published_at": ""
   },
   {
+    "id": "2026-12-08_recall_six-recalls-roundup",
+    "app": "Six Recalls",
+    "doc": "Product, food and medical device recall roundup",
+    "post_type": "recall",
+    "accent": "#EA580C",
+    "headline": "6 recalls to check at Mom and Dad's",
+    "subhead": "A CO detector, smoked fish sold in NJ, an insulin pump app, and three medical devices.",
+    "effective": "CPSC and FDA recalls listed Nov 18 and Nov 25, 2026",
+    "changes": [
+      "CO detector: Steadfast Haven 4-in-1 plug-in CO and gas detectors, models KH158 and GC03, can fail to alarm. About 210,410 sold at truststeadfast.com.",
+      "Smoked fish: D&M Smoked Fish Cold Smoked Sprats, 5 lb., may carry botulism. Sold in NY, NJ and PA. Don't eat it.",
+      "Insulin pump app: Tandem Mobi Android app versions 3.5.4, 3.5.2.2 and 3.5.2.1 can skip the \"Now\" part of an extended bolus with no alert.",
+      "Dialysis: B. Braun Streamline bloodline sets for Dialog+ can detach or leak at the arterial connection. Class I.",
+      "Catheter care: Medline hospital kits with BD urinary catheter trays include CliniClean Pericare Wipes that may be contaminated with a lubricant.",
+      "Defibrillator: The LIFEPAK 35 monitor/defibrillator may not show warning messages as intended, which could delay treatment."
+    ],
+    "verdict": "IMPORTANT",
+    "verdict_text": "Check the CO detector, the fridge and the pump app first. For dialysis or other medical devices, ask the care team, and never stop treatment on your own.",
+    "actions": [
+      "CO detector: register for a free replacement at truststeadfast.com/pages/recall, and keep using it until the new one is installed.",
+      "Sprats: throw them out or return them. Call a doctor if anyone ate them.",
+      "Tandem Mobi on Android: check the app version and talk to the diabetes care team."
+    ],
+    "categories": [],
+    "source_doc": "https://cpsc.gov/Recalls/2027/Zenara-Recalls-4-in-1-Plug-in-Steadfast-Haven-Carbon-Monoxide-CO-and-Natural-Gas-Detectors-Due-to-Risk-of-Serious-Injury-or-Death-from-Failure-to-Alert-Consumers-to-Hazardous-Levels-of-Gas-and-CO",
+    "date": "2026-12-08",
+    "slide_folder": "2026-12-08_recall_six-recalls-roundup",
+    "slide_count": 7,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_changes.png",
+      "05_verdict.png",
+      "06_action.png",
+      "07_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/recalls/2026-12-08_recall_six-recalls-roundup_post.json",
+    "effective_date": "2026-12-08",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
     "id": "2026-12-08_facility-check-nursing-home",
     "app": "Facility Check",
     "post_type": "guide",
