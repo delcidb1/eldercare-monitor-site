@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-08T03:04:23Z",
+  "generated_at": "2026-12-08T03:34:21Z",
   "post_date": "2026-12-07",
   "posts": [
     {
@@ -2782,10 +2782,13 @@
         "caregiving",
         "NJCareCompass"
       ],
-      "approved": false,
-      "draft": true,
+      "approved": true,
+      "draft": false,
       "approval_note": "AI-drafted from the recall record; bullets passed the grounding guard. Recall posts always need approval - open the source link first.",
       "caption_rendered": "Arrow International has recalled several Arrowg+ard Blue Advance PICC kits, JACC catheters, and hydrophilic-coated guidewires. The concern is that a coating on the wire guide components may swell unevenly when flushed with saline. This can cause clumping and pieces of the coating to break off and enter the bloodstream. The FDA warns this may lead to inflammation, blood clots, reduced blood flow to tissues, stroke, or the need for further medical procedures. This is a Class I recall, the most serious level. Distribution includes all 50 U.S. states and several countries worldwide. If you or a loved one has one of these devices in place, speak with your care team right away. Source: FDA, Recall Numbers Z-0498-2027, Z-0499-2027, Z-0500-2027, Z-0501-2027, Z-0502-2027, Z-0503-2027.\n\n#medicaldevicerecall #PICCline #ArrowInternational #FDArecall #patientSafety #olderadults #caregiving #NJCareCompass",
+      "publish_to_site": true,
+      "approved_at": "2026-12-08T03:34:20+00:00",
+      "approved_via": "email",
       "source_type": "recall",
       "post_source": "posts/recalls/2026-12-08_recall_arrow-international_post.json",
       "slide_folder": "2026-12-08_recall_arrow-international",
@@ -2812,12 +2815,12 @@
       "instagram_caption": "Arrow International has recalled several Arrowg+ard Blue Advance PICC kits, JACC catheters, and hydrophilic-coated guidewires. The concern is that a coating on the wire guide components may swell unevenly when flushed with saline. This can cause clumping and pieces of the coating to break off and enter the bloodstream. The FDA warns this may lead to inflammation, blood clots, reduced blood flow to tissues, stroke, or the need for further medical procedures. This is a Class I recall, the most serious level. Distribution includes all 50 U.S. states and several countries worldwide. If you or a loved one has one of these devices in place, speak with your care team right away. Source: FDA, Recall Numbers Z-0498-2027, Z-0499-2027, Z-0500-2027, Z-0501-2027, Z-0502-2027, Z-0503-2027.\n\n#medicaldevicerecall #PICCline #ArrowInternational #FDArecall #patientSafety #olderadults #caregiving #NJCareCompass",
       "caption_sha256": "c90e537a710b589cfa745ed38afc92e2560bb17b961d2d504e60b4f216c2914b",
       "published": false,
-      "publishable": false,
-      "status": "requires_review",
-      "instagram_status": "requires_review",
-      "site_status": "requires_review",
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
+      "eligible_today": true,
       "lane": "news"
     },
     {
@@ -4695,11 +4698,11 @@
     }
   ],
   "total": 55,
-  "queued_count": 8,
+  "queued_count": 9,
   "published_count": 24,
   "baseline_count": 0,
   "held_count": 3,
   "expired_count": 2,
   "cancelled_count": 7,
-  "eligible_today_count": 1
+  "eligible_today_count": 2
 }
