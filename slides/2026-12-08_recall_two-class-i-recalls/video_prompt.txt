@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Two FDA Recalls)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Two Class I recalls: PICC lines and vancomycin. Arrow International: certain Arrowg+ard Blue Advance PICC kits, JACC catheters and guidewires. A coating on the guidewire may break off into the bloodstream. Risks include clots, stroke and further procedures. Arrow devices were distributed nationwide, including New Jersey. Eugia US (East Windsor, NJ): Vancomycin for Injection USP, 1.25 g vials. Glass particles were found in the vials. 14,500 vials were distributed nationwide. Both are Class I recalls, the FDA's most serious level, and both are ongoing. Our verdict: important. If your parent has a PICC line or gets IV vancomycin, ask the care team whether these products are involved. Don't remove a line or stop treatment on your own. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #DC2626 accent lighting looks at the
+camera and says: 'Two Class I recalls: PICC lines and vancomycin. If your parent has a PICC line or gets IV vancomycin, ask the care team whether these products are involved. Don't remove a line or stop treatment on your own.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the official source.
