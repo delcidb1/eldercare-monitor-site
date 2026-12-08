@@ -174,6 +174,51 @@
     "published_at": ""
   },
   {
+    "id": "2026-12-08_recall_eugia-us",
+    "app": "Eugia US",
+    "doc": "Drug recall",
+    "post_type": "recall",
+    "accent": "#DC2626",
+    "headline": "Eugia US Recalls Vancomycin Injection for Glass Particles",
+    "subhead": "Glass particulate matter found inside injectable antibiotic vials",
+    "effective": "Announced November 25, 2026",
+    "changes": [
+      "Product: Vancomycin Hydrochloride for Injection USP, 1.25 g per vial",
+      "Reason for recall: presence of particulate matter identified as glass",
+      "14,500 vials affected; distributed nationwide across the USA",
+      "Recall is ongoing; classification is Class I"
+    ],
+    "verdict": "IMPORTANT",
+    "verdict_text": "Anyone using or handling this injectable vancomycin should check immediately. Glass particles in an injection are a serious safety risk.",
+    "actions": [
+      "Check vials for the product name Vancomycin Hydrochloride for Injection USP, 1.25 g.",
+      "Do not use any affected vials; set them aside and contact your pharmacy or healthcare facility.",
+      "Never stop antibiotic treatment without first speaking to your doctor or pharmacist."
+    ],
+    "categories": [],
+    "source_doc": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+    "date": "2026-12-08",
+    "slide_folder": "2026-12-08_recall_eugia-us",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/recalls/2026-12-08_recall_eugia-us_post.json",
+    "effective_date": "2026-12-08",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
     "id": "2026-12-08_recall_arrow-international",
     "app": "Arrow International",
     "doc": "Medical device recall",

@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-08T03:34:21Z",
+  "generated_at": "2026-12-08T03:34:47Z",
   "post_date": "2026-12-07",
   "posts": [
     {
@@ -2875,10 +2875,13 @@
         "caregiving",
         "patientafety"
       ],
-      "approved": false,
-      "draft": true,
+      "approved": true,
+      "draft": false,
       "approval_note": "AI-drafted from the recall record; bullets passed the grounding guard. Recall posts always need approval - open the source link first.",
       "caption_rendered": "Eugia US LLC is recalling 14,500 vials of Vancomycin Hydrochloride for Injection USP, 1.25 g, because glass particles were found inside the vials. This is a Class I recall, meaning there is a serious risk of harm. The product was distributed nationwide across the United States. Vancomycin is a prescription antibiotic given by injection, often in hospital or clinical settings. If you or someone you care for is receiving this medication, alert the treating medical team right away. Do not stop treatment on your own without guidance from a doctor or pharmacist. Source: FDA Drug Enforcement Report, Recall Number D-0200-2027.\n\n#recallalert #vancomycin #drugsafety #FDArecall #medicationsafety #olderadults #caregiving #patientafety #NJCareCompass",
+      "publish_to_site": true,
+      "approved_at": "2026-12-08T03:34:47+00:00",
+      "approved_via": "email",
       "source_type": "recall",
       "post_source": "posts/recalls/2026-12-08_recall_eugia-us_post.json",
       "slide_folder": "2026-12-08_recall_eugia-us",
@@ -2905,12 +2908,12 @@
       "instagram_caption": "Eugia US LLC is recalling 14,500 vials of Vancomycin Hydrochloride for Injection USP, 1.25 g, because glass particles were found inside the vials. This is a Class I recall, meaning there is a serious risk of harm. The product was distributed nationwide across the United States. Vancomycin is a prescription antibiotic given by injection, often in hospital or clinical settings. If you or someone you care for is receiving this medication, alert the treating medical team right away. Do not stop treatment on your own without guidance from a doctor or pharmacist. Source: FDA Drug Enforcement Report, Recall Number D-0200-2027.\n\n#recallalert #vancomycin #drugsafety #FDArecall #medicationsafety #olderadults #caregiving #patientafety #NJCareCompass",
       "caption_sha256": "492c420e9ce1657811265ad44b9940873d9f09927cd995fb2a9653b858f31037",
       "published": false,
-      "publishable": false,
-      "status": "requires_review",
-      "instagram_status": "requires_review",
-      "site_status": "requires_review",
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
+      "eligible_today": true,
       "lane": "news"
     },
     {
@@ -4698,11 +4701,11 @@
     }
   ],
   "total": 55,
-  "queued_count": 9,
+  "queued_count": 10,
   "published_count": 24,
   "baseline_count": 0,
   "held_count": 3,
   "expired_count": 2,
   "cancelled_count": 7,
-  "eligible_today_count": 2
+  "eligible_today_count": 3
 }
