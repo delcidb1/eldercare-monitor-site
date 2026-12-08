@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Eugia US)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Eugia US Recalls Vancomycin Injection for Glass Particles. Product: Vancomycin Hydrochloride for Injection USP, 1.25 g per vial Reason for recall: presence of particulate matter identified as glass 14,500 vials affected; distributed nationwide across the USA Recall is ongoing; classification is Class I Our verdict: important. Anyone using or handling this injectable vancomycin should check immediately. Glass particles in an injection are a serious safety risk. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #DC2626 accent lighting looks at the
+camera and says: 'Eugia US Recalls Vancomycin Injection for Glass Particles. Anyone using or handling this injectable vancomycin should check immediately. Glass particles in an injection are a serious safety risk.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the official source.
