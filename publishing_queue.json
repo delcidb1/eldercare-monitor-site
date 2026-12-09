@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-09T01:19:08Z",
+  "generated_at": "2026-12-09T02:09:41Z",
   "post_date": "2026-12-08",
   "posts": [
     {
@@ -2755,13 +2755,16 @@
       "priority": 100,
       "instagram_caption": "The New Jersey Department of Health issued a Notice of Assessment of Penalties against Complete Care at Prospect Heights, a nursing home in Hackensack (Bergen County), on December 4, 2026. The penalty amount stated is $76,000, cited for repeat violations of New Jersey's minimum nursing home staffing law (N.J.S.A. 30:13-18). These are assessed penalties; the facility has the right to challenge the inspection findings through Informal Dispute Resolution, and no final judgment has been entered. Families with loved ones at this facility may want to review the record and speak with staff about current staffing levels. Source: https://nj.gov/health/healthfacilities/surveys-insp/ea-complete-care-at-prospect-heights-12042026.pdf\n\n#NursingHome #Hackensack #NorthJersey #NJHealth #NursingHomeStaffing #ElderCare #LongTermCare #NJCareCompass",
       "caption_sha256": "8ca74744c4c260ae92b766561bb64c088d984f9fb049c81147051f6583ae7809",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-08T23:12:30Z",
+      "instagram_post_id": "18127711592293537",
+      "instagram_permalink": "https://www.instagram.com/p/DgtJ2CyCb6F/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true,
+      "eligible_today": false,
       "lane": "news"
     },
     {
@@ -5160,11 +5163,11 @@
     }
   ],
   "total": 60,
-  "queued_count": 10,
-  "published_count": 24,
+  "queued_count": 9,
+  "published_count": 25,
   "baseline_count": 0,
   "held_count": 3,
   "expired_count": 2,
   "cancelled_count": 15,
-  "eligible_today_count": 4
+  "eligible_today_count": 3
 }
