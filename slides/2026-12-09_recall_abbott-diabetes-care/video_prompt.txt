@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Abbott Diabetes Care)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Abbott Diabetes App Recall: FreeStyle Libre & Lingo. Apps affected: FreeStyle Libre 3, Libre App, and Lingo Biosensor App. Extended signal loss: sensor may lose connection and not reconnect. Our verdict: important. Anyone using FreeStyle Libre 3, Libre App, or Lingo Biosensor App should check their software version immediately. This is a Class I recall. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #EA580C accent lighting looks at the
+camera and says: 'Abbott Diabetes App Recall: FreeStyle Libre & Lingo. Anyone using FreeStyle Libre 3, Libre App, or Lingo Biosensor App should check their software version immediately. This is a Class I recall.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the official source.
