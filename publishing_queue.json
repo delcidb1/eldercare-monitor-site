@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-09T02:09:41Z",
-  "post_date": "2026-12-08",
+  "generated_at": "2026-12-09T05:02:17Z",
+  "post_date": "2026-12-09",
   "posts": [
     {
       "id": "2026-11-26_happy-thanksgiving",
@@ -2757,8 +2757,8 @@
       "caption_sha256": "8ca74744c4c260ae92b766561bb64c088d984f9fb049c81147051f6583ae7809",
       "published": true,
       "published_at": "2026-12-08T23:12:30Z",
-      "instagram_post_id": "18127711592293537",
       "instagram_permalink": "https://www.instagram.com/p/DgtJ2CyCb6F/",
+      "instagram_post_id": "18127711592293537",
       "publishable": false,
       "status": "published",
       "instagram_status": "published",
@@ -4098,9 +4098,8 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "scheduled_for": "2026-12-09",
       "lane": "scheduled",
-      "waiting_reason": "not_before:2026-12-09"
+      "waiting_reason": "one_post_per_day"
     },
     {
       "id": "2026-12-10_holidays-with-dementia",
