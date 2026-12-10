@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-10T05:43:14Z",
+  "generated_at": "2026-12-10T06:28:27Z",
   "post_date": "2026-12-10",
   "posts": [
     {
@@ -3047,13 +3047,16 @@
       "priority": 100,
       "instagram_caption": "Six recalls from the past few weeks, in one place. Start with the three you can check at home today.\n\nCO detector: Steadfast Haven 4-in-1 plug-in CO and natural gas detectors (models KH158 and GC03, model number on the back label) can fail to alarm. About 210,410 were sold at truststeadfast.com. Register for a free replacement at truststeadfast.com/pages/recall, and keep the old one plugged in until the new one is installed.\n\nSmoked fish: D&M Smoked Fish Cold Smoked Sprats (5 lb.) may be contaminated with botulism. They were distributed in New York, New Jersey and Pennsylvania. Don't eat them. If anyone did, call a doctor.\n\nInsulin pump app: On Android, Tandem Mobi app versions 3.5.4, 3.5.2.2 and 3.5.2.1 can drop the immediate part of an extended bolus without an alert, so less insulin may be delivered than intended.\n\nAlso recalled, mostly used in hospitals and dialysis centers: B. Braun Streamline bloodline sets for Dialog+ dialysis machines (Class I, the tubing can detach or leak), Medline catheter kits with CliniClean Pericare Wipes, and LIFEPAK 35 monitor/defibrillators. If your parent gets dialysis or care with these, ask the care team, and don't stop treatment on your own.\n\nSwipe for each recall.\n\nSources: CPSC Recall No. 27109 (Nov 25, 2026); FDA enforcement reports H-0198-2027, Z-0437-2027 (Nov 18), Z-0313-2027, Z-0468-2027 (Nov 25) and Z-0414-2027 to Z-0421-2027 (Nov 18). Independent, not a government office.\n\n#NJCaregivers #NorthJersey #Recall #CarbonMonoxide #FoodRecall #FDArecall #AgingParents #NJCareCompass",
       "caption_sha256": "50d3bb4434d70eb8f195825b97ac95a735e6d399be8750a74fc01c4d381e8e4c",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-10T01:25:57Z",
+      "instagram_post_id": "17952599370085292",
+      "instagram_permalink": "https://www.instagram.com/p/Dgv97B8oMgL/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true,
+      "eligible_today": false,
       "lane": "news"
     },
     {
@@ -5357,11 +5360,11 @@
     }
   ],
   "total": 62,
-  "queued_count": 14,
-  "published_count": 25,
+  "queued_count": 13,
+  "published_count": 26,
   "baseline_count": 0,
   "held_count": 3,
   "expired_count": 2,
   "cancelled_count": 15,
-  "eligible_today_count": 7
+  "eligible_today_count": 6
 }
