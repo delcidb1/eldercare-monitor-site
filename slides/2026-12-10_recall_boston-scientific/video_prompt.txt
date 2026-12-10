@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Boston Scientific)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Boston Scientific Coronary Catheter Recall: Air Risk. Air embolism events and repeated flushing reports triggered this recall. Intravascular air may cause arrhythmia, myocardial infarction, or cardiac arrest. Four OptiCross catheter product lines are affected across worldwide distribution. Instructions for use (IFU) are being updated; recall status is ongoing. Our verdict: important. Anyone who has had a recent cardiac or peripheral imaging procedure using an OptiCross catheter should be aware of this recall and talk to their doctor. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #EA580C accent lighting looks at the
+camera and says: 'Boston Scientific Coronary Catheter Recall: Air Risk. Anyone who has had a recent cardiac or peripheral imaging procedure using an OptiCross catheter should be aware of this recall and talk to their doctor.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the official source.

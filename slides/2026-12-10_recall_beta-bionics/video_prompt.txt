@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Beta Bionics)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Beta Bionics iLet Pump May Stop Delivering Insulin. A software defect causes the pump to stop delivering insulin after approximately 7–11 months of use. The pump becomes unresponsive and triggers an 'iLet Malfunction (57)' alarm after 30 minutes. Restarting the pump temporarily resolves the issue, but the defect will eventually recur. Affected software versions: Color Rev E v. 3.3.11 and Monochromatic Rev I v. 1.6.6. Our verdict: worth knowing. Anyone using an iLet Bionic Pancreas or iLet ACE Pump should check their software version and contact Beta Bionics immediately. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #EA580C accent lighting looks at the
+camera and says: 'Beta Bionics iLet Pump May Stop Delivering Insulin. Anyone using an iLet Bionic Pancreas or iLet ACE Pump should check their software version and contact Beta Bionics immediately.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the official source.
