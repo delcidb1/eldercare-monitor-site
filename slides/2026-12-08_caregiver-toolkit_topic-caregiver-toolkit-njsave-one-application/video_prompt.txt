@@ -3,7 +3,7 @@ VIDEO SCRIPT + PROMPTS for this post (NJSave)
 
 --- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
 
-One application unlocks six NJ senior savings programs. NJ ANCHOR: parent must be 65+ (or disabled), NJ resident, income under $54,943 single or $62,390 married for 2026. Apply online at aging.nj.gov or use the paper form in English or Spanish; call 1-800-792-9745 for help completing it. Missing items delay all programs, so submit complete documents for every program at once. Our verdict: why it helps. One NJSave form can connect a Bergen, Essex, Hudson, Morris, Passaic, Sussex, Union, or Warren County senior to prescription, Medicare, utility, and hearing-aid help in a single step. Full breakdown in the carousel - follow at N J care compass for the next change.
+One application unlocks six NJ senior savings programs. PAAD: parent must be 65+ (or disabled), an NJ resident, with 2026 income under $54,943 single or $62,390 married. Apply online at aging.nj.gov or use the paper form in English or Spanish; call 1-800-792-9745 for help completing it. Missing items delay all programs, so submit complete documents for every program at once. Our verdict: why it helps. One NJSave form can connect a Bergen, Essex, Hudson, Morris, Passaic, Sussex, Union, or Warren County senior to prescription, Medicare, utility, and hearing-aid help in a single step. Full breakdown in the carousel - follow at N J care compass for the next change.
 
 --- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
 1. heygen.com -> Create video -> AI Avatar
