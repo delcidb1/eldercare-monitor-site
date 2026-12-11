@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-11T13:35:59Z",
+  "generated_at": "2026-12-11T14:11:52Z",
   "post_date": "2026-12-11",
   "posts": [
     {
@@ -2336,13 +2336,16 @@
       "priority": 100,
       "instagram_caption": "CMS imposed a $96,985 fine on New Vista Nursing & Rehabilitation Ctr in Newark, NJ (CMS certification number 315458), with a penalty date of October 1, 2026. CMS imposed this fine after inspections found the home out of compliance with federal standards. If you have a family member living there, now is a good time to review the facility's inspection history on Care Compare and ask staff about any steps taken to address the cited deficiencies. Source: https://www.medicare.gov/care-compare/ Independent, not a government office.\n\n#NewarkNJ #NursingHomeNews #NJCareCompass #NorthJersey #NursingHomeRegulation #CMSEnforcement #ElderCareNJ #LongTermCareNJ",
       "caption_sha256": "c0440d2b3890902266cacc8fda3bf3217832562b9baca354ab2a434bdf824095",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-11T14:03:59Z",
+      "instagram_post_id": "18028076996720118",
+      "instagram_permalink": "https://www.instagram.com/p/Dgz5mH8kdoP/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true,
+      "eligible_today": false,
       "lane": "news"
     },
     {
@@ -5540,11 +5543,11 @@
     }
   ],
   "total": 64,
-  "queued_count": 12,
-  "published_count": 27,
+  "queued_count": 11,
+  "published_count": 28,
   "baseline_count": 0,
   "held_count": 3,
   "expired_count": 2,
   "cancelled_count": 15,
-  "eligible_today_count": 5
+  "eligible_today_count": 4
 }
