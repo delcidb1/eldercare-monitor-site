@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-11T03:49:46Z",
-  "post_date": "2026-12-10",
+  "generated_at": "2026-12-11T06:31:08Z",
+  "post_date": "2026-12-11",
   "posts": [
     {
       "id": "2026-11-26_happy-thanksgiving",
@@ -4432,9 +4432,8 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "scheduled_for": "2026-12-11",
       "lane": "scheduled",
-      "waiting_reason": "not_before:2026-12-11"
+      "waiting_reason": "one_post_per_day"
     },
     {
       "id": "2026-11-21_care-facility-checklist_topic-care-facility-checklist-care-compare-howto",
