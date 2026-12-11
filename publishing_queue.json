@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-11T16:36:05Z",
+  "generated_at": "2026-12-11T17:11:56Z",
   "post_date": "2026-12-11",
   "posts": [
     {
@@ -3138,13 +3138,16 @@
       "priority": 100,
       "instagram_caption": "Two serious FDA recalls this week involve treatments older adults often get in the hospital or at home.\n\nArrow International has recalled certain Arrowg+ard Blue Advance PICC kits, JACC catheters and hydrophilic-coated guidewires. A coating on the wire guide may swell unevenly when flushed with saline, clump and break off into the bloodstream. The FDA lists possible risks including blood clots, reduced blood flow, stroke and the need for further procedures. The devices went to hospitals nationwide, including in New Jersey.\n\nEugia US, based in East Windsor, NJ, is recalling 14,500 vials of Vancomycin Hydrochloride for Injection USP, 1.25 g, because glass particles were found inside. Vancomycin is a prescription antibiotic given by IV.\n\nBoth are Class I recalls, the FDA's most serious level. If your parent has a PICC line or is getting IV vancomycin, ask their nurse, pharmacy or care team whether these products are involved. Don't remove a line or stop treatment without the doctor's guidance.\n\nSwipe for details on each recall.\n\nSources: FDA enforcement reports, Recall Nos. Z-0498-2027 to Z-0503-2027 (Dec 2, 2026) and D-0200-2027 (Nov 25, 2026). Independent, not a government office.\n\n#NJCaregivers #NorthJersey #Recall #FDArecall #PICCline #MedicationSafety #AgingParents #NJCareCompass",
       "caption_sha256": "6abc2dd5c6a1ada1e0bf982fc93f9c405cb79d3e879d7faecc0f2b3720b16d14",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-11T17:06:36Z",
+      "instagram_post_id": "18035923919919480",
+      "instagram_permalink": "https://www.instagram.com/p/Dg0Ofe9ERCu/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true,
+      "eligible_today": false,
       "lane": "news"
     },
     {
@@ -5543,11 +5546,11 @@
     }
   ],
   "total": 64,
-  "queued_count": 11,
-  "published_count": 28,
+  "queued_count": 10,
+  "published_count": 29,
   "baseline_count": 0,
   "held_count": 3,
   "expired_count": 2,
   "cancelled_count": 15,
-  "eligible_today_count": 4
+  "eligible_today_count": 3
 }
