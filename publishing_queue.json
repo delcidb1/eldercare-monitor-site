@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-11T22:35:55Z",
+  "generated_at": "2026-12-11T23:11:46Z",
   "post_date": "2026-12-11",
   "posts": [
     {
@@ -3327,13 +3327,16 @@
       "priority": 100,
       "instagram_caption": "Pulmodyne has recalled multiple models of Intersurgical Smoothbore Breathing Systems due to a serious safety risk. The soft connectors on these breathing circuit tubes may disconnect during use, which could cause a patient to lose ventilation entirely or receive compromised ventilation. This is a Class I recall, the most serious level, meaning use of the affected devices may cause serious injury or death. The recall is ongoing and covers units distributed to ten states, including New Jersey, New York, and several others. If you or someone you care for uses a ventilator with one of these breathing systems, check the model number and contact your medical provider right away. Source: FDA, Recall Numbers Z-0492-2027, Z-0493-2027, Z-0494-2027. Independent, not a government office.\n\n#recallalert #medicaldevicerecall #ventilator #breathingsystem #FDArecall #caregiversupport #olderadultcare #patientafety #NJCareCompass",
       "caption_sha256": "d2536f735f4526484361ab5eaeff0bbe475b00582e04b471e6cd9e53fa21f15b",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-11T23:08:33Z",
+      "instagram_post_id": "18418822705088535",
+      "instagram_permalink": "https://www.instagram.com/p/Dg036gRn_wc/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true,
+      "eligible_today": false,
       "lane": "news"
     },
     {
@@ -5549,11 +5552,11 @@
     }
   ],
   "total": 64,
-  "queued_count": 9,
-  "published_count": 30,
+  "queued_count": 8,
+  "published_count": 31,
   "baseline_count": 0,
   "held_count": 3,
   "expired_count": 2,
   "cancelled_count": 15,
-  "eligible_today_count": 2
+  "eligible_today_count": 1
 }

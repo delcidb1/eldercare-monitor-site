@@ -163,14 +163,14 @@
       "05_action.png",
       "06_outro.png"
     ],
-    "published": false,
+    "published": true,
     "post_source": "posts/recalls/2026-12-09_recall_pulmodyne_post.json",
     "effective_date": "2026-12-09",
     "site_status": "approved",
-    "instagram_status": "queued",
-    "instagram_permalink": "",
-    "instagram_post_id": "",
-    "published_at": ""
+    "instagram_status": "published",
+    "instagram_permalink": "https://www.instagram.com/p/Dg036gRn_wc/",
+    "instagram_post_id": "18418822705088535",
+    "published_at": "2026-12-11T23:08:33Z"
   },
   {
     "id": "2026-12-09_recall_abbott-diabetes-care",
