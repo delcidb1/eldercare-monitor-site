@@ -1291,14 +1291,14 @@
       "05_action.png",
       "06_outro.png"
     ],
-    "published": false,
+    "published": true,
     "post_source": "posts/enforcement/2026-11-27_enforcement_complete-care-at-summit-ridge_post.json",
     "effective_date": "2026-11-27",
     "site_status": "approved",
-    "instagram_status": "queued",
-    "instagram_permalink": "",
-    "instagram_post_id": "",
-    "published_at": ""
+    "instagram_status": "published",
+    "instagram_permalink": "https://www.instagram.com/p/DgybPsDmxPS/",
+    "instagram_post_id": "18189530650425916",
+    "published_at": "2026-12-11T00:26:16Z"
   },
   {
     "id": "2026-11-27_dreo-space-heater-recall",

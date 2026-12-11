@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-11T07:37:16Z",
+  "generated_at": "2026-12-11T08:14:59Z",
   "post_date": "2026-12-11",
   "posts": [
     {
@@ -1024,13 +1024,16 @@
       "priority": 100,
       "instagram_caption": "The New Jersey Department of Health on November 25, 2026 issued a Notice of Assessment of Penalties against Complete Care at Summit Ridge, a nursing home in West Orange, NJ. The state assessed a $20,000 penalty, citing repeat violations of New Jersey's minimum nursing home staffing law (N.J.S.A. 30:13-18). The facility has the right to challenge the inspection findings through Informal Dispute Resolution, so the matter may not be final. Families with loved ones in West Orange-area nursing homes should review staffing records and inspection reports when evaluating care quality. Source: https://nj.gov/health/healthfacilities/surveys-insp/ea-complete-care%20at%20-summit-ridge-11252026.pdf Independent, not a government office.\n\n#NJNursingHome #WestOrangeNJ #NursingHomeStaffing #NJDepartmentOfHealth #LongTermCare #NJSeniors #NJCareCompass #ElderCareNJ",
       "caption_sha256": "9e77aae008d5aad86622a4d8fcfdf940b1c230c1cd19ac2e63f610f5cae760bc",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-11T00:26:16Z",
+      "instagram_post_id": "18189530650425916",
+      "instagram_permalink": "https://www.instagram.com/p/DgybPsDmxPS/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true,
+      "eligible_today": false,
       "lane": "news"
     },
     {
@@ -5537,11 +5540,11 @@
     }
   ],
   "total": 64,
-  "queued_count": 13,
-  "published_count": 26,
+  "queued_count": 12,
+  "published_count": 27,
   "baseline_count": 0,
   "held_count": 3,
   "expired_count": 2,
   "cancelled_count": 15,
-  "eligible_today_count": 6
+  "eligible_today_count": 5
 }
