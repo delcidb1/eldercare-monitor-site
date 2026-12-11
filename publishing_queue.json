@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-11T19:36:04Z",
+  "generated_at": "2026-12-11T20:11:38Z",
   "post_date": "2026-12-11",
   "posts": [
     {
@@ -3231,13 +3231,16 @@
       "priority": 100,
       "instagram_caption": "Abbott Diabetes Care has recalled software versions of three glucose-monitoring apps: FreeStyle Libre 3 App, Libre App, and Lingo Biosensor App. The recall covers more than 1.8 million app downloads distributed across the United States and more than 20 other countries. Two problems were identified: a security vulnerability and an extended signal loss issue, where the sensor loses connection with the app and does not reconnect. This is a Class I recall, the most serious category. If you or someone you care for uses one of these apps to manage diabetes, check your version and speak with your doctor or pharmacist before making any changes to your routine. Source: FDA, Recall Numbers Z-0536-2027, Z-0537-2027, Z-0538-2027. Independent, not a government office.\n\n#DiabetesCare #FreestyleLibre #MedicalDeviceRecall #GlucoseMonitoring #FDARecall #AbbottDiabetesCare #CaregiverAlert #OlderAdultHealth #NJCareCompass",
       "caption_sha256": "870793e54488c41ebc103eb2cc8474a034f6c05548d6a1b4fba9296565ec82db",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-11T20:08:39Z",
+      "instagram_post_id": "18128059745036593",
+      "instagram_permalink": "https://www.instagram.com/p/Dg0jVDxFKKt/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true,
+      "eligible_today": false,
       "lane": "news"
     },
     {
@@ -5546,11 +5549,11 @@
     }
   ],
   "total": 64,
-  "queued_count": 10,
-  "published_count": 29,
+  "queued_count": 9,
+  "published_count": 30,
   "baseline_count": 0,
   "held_count": 3,
   "expired_count": 2,
   "cancelled_count": 15,
-  "eligible_today_count": 3
+  "eligible_today_count": 2
 }

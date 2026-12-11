@@ -205,14 +205,14 @@
       "04_action.png",
       "05_outro.png"
     ],
-    "published": false,
+    "published": true,
     "post_source": "posts/recalls/2026-12-09_recall_abbott-diabetes-care_post.json",
     "effective_date": "2026-12-09",
     "site_status": "approved",
-    "instagram_status": "queued",
-    "instagram_permalink": "",
-    "instagram_post_id": "",
-    "published_at": ""
+    "instagram_status": "published",
+    "instagram_permalink": "https://www.instagram.com/p/Dg0jVDxFKKt/",
+    "instagram_post_id": "18128059745036593",
+    "published_at": "2026-12-11T20:08:39Z"
   },
   {
     "id": "2026-12-09_home-care-agency-questions",
