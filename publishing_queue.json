@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-12T13:35:58Z",
+  "generated_at": "2026-12-12T14:11:32Z",
   "post_date": "2026-12-12",
   "posts": [
     {
@@ -4514,7 +4514,7 @@
       "post_days": "any",
       "eligible_today": false,
       "lane": "scheduled",
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-09_home-care-agency-questions",
@@ -4586,7 +4586,7 @@
       "post_days": "any",
       "eligible_today": false,
       "lane": "scheduled",
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-10_holidays-with-dementia",
@@ -4654,7 +4654,7 @@
       "post_days": "any",
       "eligible_today": false,
       "lane": "scheduled",
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-11_home-care-cost-nj",
@@ -4724,7 +4724,7 @@
       "post_days": "any",
       "eligible_today": false,
       "lane": "scheduled",
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-11-21_care-facility-checklist_topic-care-facility-checklist-care-compare-howto",
@@ -5408,15 +5408,18 @@
       "media_error": "",
       "instagram_caption": "BEFORE YOU CHOOSE\n\nIf you have a parent in a nursing home, assisted living, or other care facility in Bergen, Essex, Hudson, Morris, Passaic, Sussex, Union, or Warren County, you have the right to report concerns about their care and safety. For immediate danger, always call 911 first. For abuse, neglect, or exploitation, contact the NJ Long-Term Care Ombudsman at 1-877-582-6995 — calls can be anonymous, and the Ombudsman will investigate and refer cases to the right agency. You can also file with the NJ Department of Health at 1-800-792-9770 any time, day or night. If the facility receives Medicaid funding, the NJ Medicaid Fraud Control Unit at 609-292-1272 also takes reports. Source: NJ Office of the Long-Term Care Ombudsman.\n\n#NursingHome #AssistedLiving #SeniorLiving #AgingParents #ElderCare #NorthJersey #NJSeniors #NJCareCompass",
       "caption_sha256": "d432a95948c2eb3719f5e89041418b7439343f32d94afecc9e4c677ee8ad56cf",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-12T14:06:45Z",
+      "instagram_post_id": "18119742515582906",
+      "instagram_permalink": "https://www.instagram.com/p/Dg2etO0G9mA/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": [
         "Saturday"
       ],
-      "eligible_today": true,
+      "eligible_today": false,
       "lane": "scheduled"
     },
     {
@@ -5646,15 +5649,15 @@
       "post_days": "any",
       "eligible_today": false,
       "lane": "scheduled",
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     }
   ],
   "total": 65,
-  "queued_count": 8,
-  "published_count": 31,
+  "queued_count": 7,
+  "published_count": 32,
   "baseline_count": 0,
   "held_count": 3,
   "expired_count": 2,
   "cancelled_count": 19,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
