@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-13T14:19:46Z",
+  "generated_at": "2026-12-13T14:21:24Z",
   "post_date": "2026-12-13",
   "posts": [
     {
@@ -3796,6 +3796,79 @@
       "eligible_today": false
     },
     {
+      "id": "2026-12-13_facility-check-nursing-home-v2",
+      "date": "2026-12-13",
+      "app": "Facility Check",
+      "post_type": "guide",
+      "cover_query": "soft light hallway",
+      "effective": "December 2026",
+      "headline": "Facility Check: choosing a North Jersey nursing home?",
+      "subhead": "Three public records to check first.",
+      "changes": [
+        "Care Compare star ratings: Medicare.gov/care-compare rates every Medicare- and Medicaid-certified nursing home on inspections, staffing and quality. Look at each rating, not just the overall stars.",
+        "Inspection reports: on the same page, open the inspection results. Look for deficiencies marked as harm or \"immediate jeopardy,\" and problems that repeat year after year.",
+        "The Special Focus Facility list: CMS publishes a monthly list of nursing homes with a history of serious quality problems, plus candidates that qualify but haven't been selected.",
+        "Then visit more than once, including a mealtime or evening. Watch how staff talk with residents and how quickly call lights are answered."
+      ],
+      "verdict": "WHY_IT_HELPS",
+      "verdict_text": "If something's wrong after move-in, the NJ Long-Term Care Ombudsman investigates concerns for residents 60+. Complaints are confidential, and anonymous complaints are accepted. In an emergency, call 911.",
+      "actions": [
+        "NJ LTC Ombudsman: 1-877-582-6995",
+        "Medicare.gov/care-compare",
+        "Each month we'll check the CMS list for North Jersey"
+      ],
+      "not_before": "2026-12-13",
+      "how_to_sources": [
+        "https://www.medicare.gov/care-compare",
+        "https://www.nj.gov/ltco"
+      ],
+      "source_doc": "https://www.medicare.gov/care-compare; https://www.nj.gov/ltco",
+      "caption_rendered": "Choosing a nursing home in North Jersey? Check its public record first. Every NJ home that takes Medicare or Medicaid has star ratings and inspection reports, and the lowest performers land on a federal watch list. Most families never look.\n\nSwipe for the three records to check before you choose, and who to call if something goes wrong after move-in.\n\nNJ Long-Term Care Ombudsman: 1-877-582-6995.\n\nSources: Medicare Care Compare; CMS Special Focus Facility Program, monthly list; NJ Office of the Long-Term Care Ombudsman. Last checked Nov 23, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #NursingHome #FacilityCheck #AgingParents #NJCareCompass",
+      "categories": [],
+      "replaces": "2026-12-08_facility-check-nursing-home",
+      "source_type": "manual",
+      "post_source": "posts/manual/2026-12-13_facility-check-nursing-home-v2_post.json",
+      "approved": true,
+      "publish_to_site": true,
+      "priority": 100,
+      "caption_field": null,
+      "configured_slide_folder": "2026-12-13_facility-check-nursing-home-v2",
+      "slide_folder": "2026-12-13_facility-check-nursing-home-v2",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-13_facility-check-nursing-home-v2/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-13_facility-check-nursing-home-v2/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-13_facility-check-nursing-home-v2/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-13_facility-check-nursing-home-v2/04_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-13_facility-check-nursing-home-v2/05_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-13_facility-check-nursing-home-v2/06_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-13_facility-check-nursing-home-v2/07_action.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-13_facility-check-nursing-home-v2/08_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_changes.png",
+        "05_changes.png",
+        "06_verdict.png",
+        "07_action.png",
+        "08_outro.png"
+      ],
+      "slide_count": 8,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "Choosing a nursing home in North Jersey? Check its public record first. Every NJ home that takes Medicare or Medicaid has star ratings and inspection reports, and the lowest performers land on a federal watch list. Most families never look.\n\nSwipe for the three records to check before you choose, and who to call if something goes wrong after move-in.\n\nNJ Long-Term Care Ombudsman: 1-877-582-6995.\n\nSources: Medicare Care Compare; CMS Special Focus Facility Program, monthly list; NJ Office of the Long-Term Care Ombudsman. Last checked Nov 23, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #NursingHome #FacilityCheck #AgingParents #NJCareCompass",
+      "caption_sha256": "6da9d11be1a80ba8b08c915317828b97fc288511c08adaa34a1f83d4de7f49c9",
+      "published": false,
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "site_status": "approved",
+      "lane": "news",
+      "post_days": "any",
+      "eligible_today": true
+    },
+    {
       "id": "2026-11-24_caregiver-support-hub",
       "date": "2026-11-24",
       "app": "NJ Caregiver Support Hub",
@@ -4480,7 +4553,7 @@
       "source_type": "manual",
       "post_source": "posts/manual/2026-12-08_facility-check-nursing-home_post.json",
       "approved": true,
-      "publish_to_site": true,
+      "publish_to_site": false,
       "priority": 111,
       "caption_field": null,
       "configured_slide_folder": "2026-12-08_facility-check-nursing-home",
@@ -4508,8 +4581,8 @@
       "caption_sha256": "41321f82fb5c131c9d1dfa31e966d485a48a94a64ab43f93a59adcc7a40cf422",
       "published": true,
       "published_at": "2026-12-13T14:08:17Z",
-      "instagram_post_id": "17982463083155072",
       "instagram_permalink": "https://www.instagram.com/p/Dg5DrYlINES/",
+      "instagram_post_id": "17982463083155072",
       "publishable": false,
       "status": "published",
       "instagram_status": "published",
@@ -5654,12 +5727,12 @@
       "waiting_reason": "already_posted_today"
     }
   ],
-  "total": 65,
-  "queued_count": 6,
+  "total": 66,
+  "queued_count": 7,
   "published_count": 33,
   "baseline_count": 0,
   "held_count": 3,
   "expired_count": 2,
   "cancelled_count": 19,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
