@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-13T14:21:24Z",
+  "generated_at": "2026-12-13T16:31:35Z",
   "post_date": "2026-12-13",
   "posts": [
     {
@@ -3859,14 +3859,17 @@
       "media_error": "",
       "instagram_caption": "Choosing a nursing home in North Jersey? Check its public record first. Every NJ home that takes Medicare or Medicaid has star ratings and inspection reports, and the lowest performers land on a federal watch list. Most families never look.\n\nSwipe for the three records to check before you choose, and who to call if something goes wrong after move-in.\n\nNJ Long-Term Care Ombudsman: 1-877-582-6995.\n\nSources: Medicare Care Compare; CMS Special Focus Facility Program, monthly list; NJ Office of the Long-Term Care Ombudsman. Last checked Nov 23, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #NursingHome #FacilityCheck #AgingParents #NJCareCompass",
       "caption_sha256": "6da9d11be1a80ba8b08c915317828b97fc288511c08adaa34a1f83d4de7f49c9",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-13T14:36:28Z",
+      "instagram_post_id": "18144043414651494",
+      "instagram_permalink": "https://www.instagram.com/p/Dg5G2QWkcz9/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "lane": "news",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-11-24_caregiver-support-hub",
@@ -5728,11 +5731,11 @@
     }
   ],
   "total": 66,
-  "queued_count": 7,
-  "published_count": 33,
+  "queued_count": 6,
+  "published_count": 34,
   "baseline_count": 0,
   "held_count": 3,
   "expired_count": 2,
   "cancelled_count": 19,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }

@@ -78,14 +78,14 @@
       "07_action.png",
       "08_outro.png"
     ],
-    "published": false,
+    "published": true,
     "post_source": "posts/manual/2026-12-13_facility-check-nursing-home-v2_post.json",
     "effective_date": "2026-12-13",
     "site_status": "approved",
-    "instagram_status": "queued",
-    "instagram_permalink": "",
-    "instagram_post_id": "",
-    "published_at": ""
+    "instagram_status": "published",
+    "instagram_permalink": "https://www.instagram.com/p/Dg5G2QWkcz9/",
+    "instagram_post_id": "18144043414651494",
+    "published_at": "2026-12-13T14:36:28Z"
   },
   {
     "id": "2026-12-11_home-care-cost-nj",
