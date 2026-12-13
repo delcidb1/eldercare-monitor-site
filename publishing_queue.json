@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-13T03:57:39Z",
-  "post_date": "2026-12-12",
+  "generated_at": "2026-12-13T05:09:22Z",
+  "post_date": "2026-12-13",
   "posts": [
     {
       "id": "2026-11-26_happy-thanksgiving",
@@ -4513,8 +4513,7 @@
       "site_status": "approved",
       "lane": "scheduled",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "no_scheduled_posts_on_saturday"
+      "eligible_today": true
     },
     {
       "id": "2026-12-09_home-care-agency-questions",
@@ -4586,7 +4585,7 @@
       "lane": "scheduled",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "no_scheduled_posts_on_saturday"
+      "waiting_reason": "one_post_per_day"
     },
     {
       "id": "2026-12-10_holidays-with-dementia",
@@ -4654,7 +4653,7 @@
       "lane": "scheduled",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "no_scheduled_posts_on_saturday"
+      "waiting_reason": "one_post_per_day"
     },
     {
       "id": "2026-12-11_home-care-cost-nj",
@@ -4724,7 +4723,7 @@
       "lane": "scheduled",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "no_scheduled_posts_on_saturday"
+      "waiting_reason": "one_post_per_day"
     },
     {
       "id": "2026-11-21_care-facility-checklist_topic-care-facility-checklist-care-compare-howto",
@@ -5649,7 +5648,7 @@
       "lane": "scheduled",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "no_scheduled_posts_on_saturday"
+      "waiting_reason": "one_post_per_day"
     }
   ],
   "total": 65,
@@ -5659,5 +5658,5 @@
   "held_count": 3,
   "expired_count": 2,
   "cancelled_count": 19,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
