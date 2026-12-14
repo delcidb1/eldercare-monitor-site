@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-14T13:31:56Z",
+  "generated_at": "2026-12-14T16:31:41Z",
   "post_date": "2026-12-14",
   "posts": [
     {
@@ -4371,14 +4371,17 @@
       "media_error": "",
       "instagram_caption": "If you've been the one handling every appointment, call and meal, you're allowed to step away. Respite care covers your parent for a few hours or a few days so you can recharge.\n\nNew Jersey's Statewide Respite Care Program can help eligible families. Start with your county office: 877-222-3737.\n\nSource: NJ Department of Human Services, Division of Aging Services, Statewide Respite Care Program. Last checked Nov 23, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #RespiteCare #CaregiverSupport #AgingParents #NJCareCompass",
       "caption_sha256": "c3347e42dd897edfa6704e7f8f48167aeef5fa1e85940f4e9e8542417917ed03",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-14T14:07:54Z",
+      "instagram_post_id": "18092449445300529",
+      "instagram_permalink": "https://www.instagram.com/p/Dg7ob4qFIWX/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "lane": "scheduled",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-12-04_county-compass-bergen",
@@ -4662,7 +4665,7 @@
       "lane": "scheduled",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-10_holidays-with-dementia",
@@ -4730,7 +4733,7 @@
       "lane": "scheduled",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-11_home-care-cost-nj",
@@ -4800,7 +4803,7 @@
       "lane": "scheduled",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-11-21_care-facility-checklist_topic-care-facility-checklist-care-compare-howto",
@@ -5725,7 +5728,7 @@
       "lane": "scheduled",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-13_weekly-recap",
@@ -5877,11 +5880,11 @@
     }
   ],
   "total": 67,
-  "queued_count": 6,
-  "published_count": 34,
+  "queued_count": 5,
+  "published_count": 35,
   "baseline_count": 0,
   "held_count": 3,
   "expired_count": 3,
   "cancelled_count": 19,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
