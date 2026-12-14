@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (This Week in Eldercare)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+NJ: 4th worst for elder abuse & NJ dementia bill advances. WalletHub ranks New Jersey 48th overall for elder-abuse protections, 4th worst in the nation. NJ Senate Bill S2866, which would fund a State Dementia Services Coordinator, advances to Budget Committee. NJ FamilyCare warns that in-progress applications not submitted by Dec. 31 will be permanently closed. Abbott Diabetes Care: Abbott Diabetes App Recall: FreeStyle Libre & Lingo Pulmodyne Recalls Intersurgical Breathing Systems Our verdict: worth knowing. This week's stories share a common thread: New Jersey's older adults face real gaps in protection — from holiday fraud and elder abuse to Medicaid rule changes — and families who act now can close some of those gaps before the new year. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #60A5FA accent lighting looks at the
+camera and says: 'NJ: 4th worst for elder abuse & NJ dementia bill advances. This week's stories share a common thread: New Jersey's older adults face real gaps in protection — from holiday fraud and elder abuse to Medicaid rule changes — and families who act now can close some of those gaps before the new year.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.

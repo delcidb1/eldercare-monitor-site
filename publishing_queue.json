@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-14T04:28:42Z",
+  "generated_at": "2026-12-14T04:41:25Z",
   "post_date": "2026-12-13",
   "posts": [
     {
@@ -5728,9 +5728,157 @@
       "post_days": "any",
       "eligible_today": false,
       "waiting_reason": "already_posted_today"
+    },
+    {
+      "id": "2026-12-13_weekly-recap",
+      "date": "2026-12-13",
+      "effective": "Dec 7–13, 2026",
+      "app": "This Week in Eldercare",
+      "doc": "This Week in Eldercare",
+      "post_type": "series",
+      "accent": "#60A5FA",
+      "categories": [],
+      "cover_query": "newspaper coffee morning table",
+      "source_doc": "NJ Care Compass weekly recap for Dec 7–13, 2026",
+      "series_id": "weekly-recap",
+      "series_title": "This Week in Eldercare",
+      "headline": "NJ: 4th worst for elder abuse & NJ dementia bill advances",
+      "subhead": "5 stories for families you may have missed",
+      "changes": [
+        "WalletHub ranks New Jersey 48th overall for elder-abuse protections, 4th worst in the nation.",
+        "NJ Senate Bill S2866, which would fund a State Dementia Services Coordinator, advances to Budget Committee.",
+        "NJ FamilyCare warns that in-progress applications not submitted by Dec. 31 will be permanently closed.",
+        "Abbott Diabetes Care: Abbott Diabetes App Recall: FreeStyle Libre & Lingo",
+        "Pulmodyne Recalls Intersurgical Breathing Systems"
+      ],
+      "cover_lines": [
+        "NJ: 4th worst for elder abuse",
+        "NJ dementia bill advances",
+        "NJ Medicaid app deadline: Dec 31",
+        "",
+        ""
+      ],
+      "watch": [
+        {
+          "date": "2026-12-31",
+          "line": "NJ FamilyCare: unsubmitted apps close at 11:59 PM; new rules begin Jan. 1.",
+          "todo": "Submit any open NJ FamilyCare application at njfamilycare.dhs.state.nj.us before 11:59 PM tonight.",
+          "teaser": "NJ Medicaid app deadline tonight",
+          "publisher": "NJ FamilyCare / NJ Dept. of Human Services",
+          "source_url": "https://njfamilycare.dhs.state.nj.us/"
+        },
+        {
+          "date": "2026-12-31",
+          "line": "SSI gets first 3.6% COLA payment; some Social Security early.",
+          "todo": "Check bank or mailbox Dec. 31 for higher SSI amount; log into my Social Security to verify new rate.",
+          "teaser": "3.6% COLA hits SSI Dec 31",
+          "publisher": "Social Security Administration",
+          "source_url": "https://www.ssa.gov/news/en/press/releases/2026-10-14.html"
+        }
+      ],
+      "edition": 4,
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "This week's stories share a common thread: New Jersey's older adults face real gaps in protection — from holiday fraud and elder abuse to Medicaid rule changes — and families who act now can close some of those gaps before the new year.",
+      "actions": [
+        "Book a free Medicare review with NJ SHIP: 1-800-792-8820",
+        "Check the pantry and medicine cabinet against this week's recalls",
+        "Look up a parent's nursing home on Medicare.gov Care Compare"
+      ],
+      "stories": [
+        {
+          "line": "WalletHub ranks New Jersey 48th overall for elder-abuse protections, 4th worst in the nation.",
+          "teaser": "NJ: 4th worst for elder abuse",
+          "publisher": "WRNJ Radio",
+          "source_url": "https://wrnjradio.com/new-jersey-ranks-fourth-worst-in-nation-for-elder-abuse-protections-study-finds/",
+          "published": "2026-12-09",
+          "origin": "news"
+        },
+        {
+          "line": "NJ Senate Bill S2866, which would fund a State Dementia Services Coordinator, advances to Budget Committee.",
+          "teaser": "NJ dementia bill advances",
+          "publisher": "Rutgers Eagleton Policy Lab",
+          "source_url": "https://policylab.rutgers.edu/december-7-2026-new-jersey-state-policy-updates/",
+          "published": "2026-12-07",
+          "origin": "news"
+        },
+        {
+          "line": "NJ FamilyCare warns that in-progress applications not submitted by Dec. 31 will be permanently closed.",
+          "teaser": "NJ Medicaid app deadline: Dec 31",
+          "publisher": "NJ FamilyCare / NJ Dept. of Human Services",
+          "source_url": "https://njfamilycare.dhs.state.nj.us/",
+          "published": "2026-12-07",
+          "origin": "news"
+        },
+        {
+          "line": "Abbott Diabetes Care: Abbott Diabetes App Recall: FreeStyle Libre & Lingo",
+          "publisher": "NJ Care Compass",
+          "source_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+          "published": "2026-12-09",
+          "origin": "self",
+          "teaser": "",
+          "app": "Abbott Diabetes Care"
+        },
+        {
+          "line": "Pulmodyne Recalls Intersurgical Breathing Systems",
+          "publisher": "NJ Care Compass",
+          "source_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+          "published": "2026-12-09",
+          "origin": "self",
+          "teaser": "",
+          "app": "Pulmodyne"
+        }
+      ],
+      "story_sources": [
+        "https://wrnjradio.com/new-jersey-ranks-fourth-worst-in-nation-for-elder-abuse-protections-study-finds/",
+        "https://policylab.rutgers.edu/december-7-2026-new-jersey-state-policy-updates/",
+        "https://njfamilycare.dhs.state.nj.us/",
+        "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+        "https://www.accessdata.fda.gov/scripts/ires/index.cfm"
+      ],
+      "window_start": "2026-12-07",
+      "window_end": "2026-12-13",
+      "caption_rendered": "THIS WEEK IN ELDERCARE · Dec 7–13, 2026\n\nWhat to watch in the next three weeks:\n📅 Dec 31: NJ FamilyCare: unsubmitted apps close at 11:59 PM; new rules begin Jan. 1. (via NJ FamilyCare / NJ Dept. of Human Services)\n📅 Dec 31: SSI gets first 3.6% COLA payment; some Social Security early. (via Social Security Administration)\n\nLast week's top stories for older adults and caregivers:\n1. WalletHub ranks New Jersey 48th overall for elder-abuse protections, 4th worst in the nation. (via WRNJ Radio)\n2. NJ Senate Bill S2866, which would fund a State Dementia Services Coordinator, advances to Budget Committee. (via Rutgers Eagleton Policy Lab)\n3. NJ FamilyCare warns that in-progress applications not submitted by Dec. 31 will be permanently closed. (via NJ FamilyCare / NJ Dept. of Human Services)\n4. Abbott Diabetes Care: Abbott Diabetes App Recall: FreeStyle Libre & Lingo (tracked by @njcarecompass)\n5. Pulmodyne Recalls Intersurgical Breathing Systems (tracked by @njcarecompass)\n\n🔖 Save this so you don't miss those deadlines.\n📤 Send this to a sibling who helps with Mom or Dad.\n🔔 Follow @njcarecompass. One recap every Sunday, so you don't have to read 50 articles.\n\n#Caregiving #AgingParents #Medicare #ElderCare #NorthJersey #NJSeniors #NJCareCompass",
+      "approved": false,
+      "publish_to_site": false,
+      "priority": 300,
+      "draft": true,
+      "source_type": "evergreen",
+      "post_source": "posts/evergreen/2026-12-13_weekly-recap_post.json",
+      "slide_folder": "2026-12-13_weekly-recap",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-13_weekly-recap/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-13_weekly-recap/02_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-13_weekly-recap/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-13_weekly-recap/04_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-13_weekly-recap/05_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-13_weekly-recap/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_hook.png",
+        "03_changes.png",
+        "04_changes.png",
+        "05_changes.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "THIS WEEK IN ELDERCARE · Dec 7–13, 2026\n\nWhat to watch in the next three weeks:\n📅 Dec 31: NJ FamilyCare: unsubmitted apps close at 11:59 PM; new rules begin Jan. 1. (via NJ FamilyCare / NJ Dept. of Human Services)\n📅 Dec 31: SSI gets first 3.6% COLA payment; some Social Security early. (via Social Security Administration)\n\nLast week's top stories for older adults and caregivers:\n1. WalletHub ranks New Jersey 48th overall for elder-abuse protections, 4th worst in the nation. (via WRNJ Radio)\n2. NJ Senate Bill S2866, which would fund a State Dementia Services Coordinator, advances to Budget Committee. (via Rutgers Eagleton Policy Lab)\n3. NJ FamilyCare warns that in-progress applications not submitted by Dec. 31 will be permanently closed. (via NJ FamilyCare / NJ Dept. of Human Services)\n4. Abbott Diabetes Care: Abbott Diabetes App Recall: FreeStyle Libre & Lingo (tracked by @njcarecompass)\n5. Pulmodyne Recalls Intersurgical Breathing Systems (tracked by @njcarecompass)\n\n🔖 Save this so you don't miss those deadlines.\n📤 Send this to a sibling who helps with Mom or Dad.\n🔔 Follow @njcarecompass. One recap every Sunday, so you don't have to read 50 articles.\n\n#Caregiving #AgingParents #Medicare #ElderCare #NorthJersey #NJSeniors #NJCareCompass",
+      "caption_sha256": "cb882c4c4d1dad4f332e6b789953b8384b5069836bef7b9dcf766d2e5e1df06d",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "site_status": "requires_review",
+      "lane": "scheduled",
+      "post_days": [
+        "Sunday"
+      ],
+      "eligible_today": false
     }
   ],
-  "total": 66,
+  "total": 67,
   "queued_count": 6,
   "published_count": 34,
   "baseline_count": 0,
