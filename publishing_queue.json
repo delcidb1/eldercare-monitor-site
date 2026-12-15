@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-15T15:06:45Z",
+  "generated_at": "2026-12-15T16:31:59Z",
   "post_date": "2026-12-15",
   "posts": [
     {
@@ -4835,14 +4835,17 @@
       "media_error": "",
       "instagram_caption": "Bringing someone into your parent's home is a big decision. A good agency will be glad you asked these questions.\n\nSwipe for five to ask before you sign, starting with one many families skip: is the agency registered with the NJ Division of Consumer Affairs? Every health care service firm that places aides in NJ homes must be.\n\nCheck registration: NJ Division of Consumer Affairs, Regulated Business Section, 973-504-6370.\n\nSource: NJ Division of Consumer Affairs, Health Care Service Firms. Last checked Nov 23, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #HomeCare #AgingParents #CaregiverTips #NJCareCompass",
       "caption_sha256": "053258f376138c084f94e51edf09dc70f870509c50d865d320ff88173c48f24c",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-15T14:08:48Z",
+      "instagram_post_id": "18111805337253678",
+      "instagram_permalink": "https://www.instagram.com/p/Dg-NUxloL8D/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "lane": "scheduled",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-12-10_holidays-with-dementia",
@@ -4910,7 +4913,7 @@
       "lane": "scheduled",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-11_home-care-cost-nj",
@@ -4980,7 +4983,7 @@
       "lane": "scheduled",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-11-21_care-facility-checklist_topic-care-facility-checklist-care-compare-howto",
@@ -5279,7 +5282,7 @@
       "lane": "scheduled",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-11-26_benefits-explained_topic-benefits-explained-paad-vs-senior-gold",
@@ -5904,7 +5907,7 @@
       "lane": "scheduled",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-13_weekly-recap",
@@ -6056,11 +6059,11 @@
     }
   ],
   "total": 69,
-  "queued_count": 5,
-  "published_count": 35,
+  "queued_count": 4,
+  "published_count": 36,
   "baseline_count": 0,
   "held_count": 5,
   "expired_count": 3,
   "cancelled_count": 19,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
