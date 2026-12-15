@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Merit Medical Systems)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Medical device recall: check your home. Class I device recall by Merit Medical Systems, listed December 9, 2026. Why: A quality issue may result in the radiopaque tip separating from catheter tip. Amount: 537 units Sold: U.S.: AR, AZ, CA, CO, CT, DC, DE, FL, GA, ID, IN, LA, MI, MN, MO, NC, NJ, NV, NY, OH,… Our verdict: important. Class I is the FDA's most serious category: use could cause serious harm or death. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #EA580C accent lighting looks at the
+camera and says: 'Medical device recall: check your home. Class I is the FDA's most serious category: use could cause serious harm or death.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the official source.
