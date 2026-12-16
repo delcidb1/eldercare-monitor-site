@@ -164,14 +164,14 @@
       "05_action.png",
       "06_outro.png"
     ],
-    "published": false,
+    "published": true,
     "post_source": "posts/manual/2026-12-10_holidays-with-dementia_post.json",
     "effective_date": "2026-12-10",
     "site_status": "approved",
-    "instagram_status": "queued",
-    "instagram_permalink": "",
-    "instagram_post_id": "",
-    "published_at": ""
+    "instagram_status": "published",
+    "instagram_permalink": "https://www.instagram.com/p/DhAx9BVEWUf/",
+    "instagram_post_id": "17979211188178996",
+    "published_at": "2026-12-16T14:07:17Z"
   },
   {
     "id": "2026-12-09_recall_pulmodyne",
