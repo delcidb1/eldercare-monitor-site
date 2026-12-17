@@ -121,14 +121,14 @@
       "05_action.png",
       "06_outro.png"
     ],
-    "published": false,
+    "published": true,
     "post_source": "posts/manual/2026-12-11_home-care-cost-nj_post.json",
     "effective_date": "2026-12-11",
     "site_status": "approved",
-    "instagram_status": "queued",
-    "instagram_permalink": "",
-    "instagram_post_id": "",
-    "published_at": ""
+    "instagram_status": "published",
+    "instagram_permalink": "https://www.instagram.com/p/DhDXEPTEZuu/",
+    "instagram_post_id": "17923860093465520",
+    "published_at": "2026-12-17T14:10:03Z"
   },
   {
     "id": "2026-12-10_holidays-with-dementia",
