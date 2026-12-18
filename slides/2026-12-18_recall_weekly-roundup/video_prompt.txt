@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Weekly Recall Roundup)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Compass Alert: This week's recalls (Dec 12-18). Medical device recall: check your home. Class I device recall by Compact Medical, listed December 9, 2026. Medical device recall: check your home. Class I device recall by Datascope, listed December 9, 2026. 10 Day Forecast recalled. Class I drug recall by Game Changer Products, listed December 9, 2026. Medical device recall: check your home. Class I device recall by Merit Medical Systems, listed December 9, 2026. Medical device recall: check your home. Class II device recall by Aerogen, listed December 9, 2026. PANTOPRAZOLE SODIUM recalled. Class II drug recall by Evaric Pharmaceuticals, listed December 9, 2026. Our verdict: important. At least one recall this week is serious (injuries reported or FDA Class I). Check those first. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #EA580C accent lighting looks at the
+camera and says: 'Compass Alert: This week's recalls (Dec 12-18). At least one recall this week is serious (injuries reported or FDA Class I). Check those first.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the official source.
