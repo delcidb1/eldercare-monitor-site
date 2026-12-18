@@ -1,5 +1,55 @@
 [
   {
+    "id": "2026-12-18_recall_weekly-roundup",
+    "app": "Weekly Recall Roundup",
+    "doc": "Weekly recall roundup",
+    "post_type": "recall",
+    "accent": "#EA580C",
+    "headline": "Compass Alert: This week's recalls (Dec 12-18)",
+    "subhead": "5 recalls to check at Mom and Dad's, most serious first.",
+    "effective": "Recalls listed 2026-12-15 to 2026-12-16",
+    "changes": [
+      "ButterflyBVM Single-Use Bag-Valve-Mask Resuscitator. Class I medical device recall by Compact Medical. Why: A hole may develop in the bellows.",
+      "10 Day Forecast, 3200mg per capsule (dietary supplement). Class I drug recall by Game Changer Products. Why: Tainted with sildenafil and acetaminophen. Look for: UPC 1 91645 85271 7.",
+      "Surface Inside-Out Access Catheter System. Class I medical device recall by Merit Medical Systems. Why: A quality issue may result in the radiopaque tip separating from catheter tip. Look for: REF 600200/C, REF 600200/F.",
+      "Aerogen CNTS 60 mL Syringe Pouched. Class II medical device recall by Aerogen. Why: CNTS syringe packs may contain incorrect ENFit enteral syringes that are incompatible with the CNTS system. Look for: Model AG-AS3085.",
+      "Pantoprazole Sodium Delayed Release Tablets, 40 mg. Class II drug recall by Evaric Pharmaceuticals. Why: Four market complaints received concerning unusual tablet appearance, including light-yellow tablets with lighter-colored spots and discoloration."
+    ],
+    "verdict": "IMPORTANT",
+    "verdict_text": "At least one recall this week is serious (injuries reported or FDA Class I). Check those first.",
+    "actions": [
+      "ButterflyBVM Single-Use Bag-Valve-Mask Resuscitator: Check the model and lot number on the device or box.",
+      "10 Day Forecast, 3200mg per capsule (dietary supplement): Check the bottle's lot number against the recall notice.",
+      "Surface Inside-Out Access Catheter System: Check the model and lot number on the device or box.",
+      "Medical devices and drugs: ask the care team before changing anything. Never stop a treatment on your own."
+    ],
+    "categories": [],
+    "source_doc": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+    "date": "2026-12-18",
+    "slide_folder": "2026-12-18_recall_weekly-roundup",
+    "slide_count": 9,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_changes.png",
+      "05_changes.png",
+      "06_changes.png",
+      "07_verdict.png",
+      "08_action.png",
+      "09_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/recalls/2026-12-18_recall_weekly-roundup_post.json",
+    "effective_date": "2026-12-18",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
     "id": "2026-12-17_benefits-explained_2026-11-24-stay-nj-income-limit",
     "app": "NJ Stay NJ",
     "doc": "Benefits, Explained",

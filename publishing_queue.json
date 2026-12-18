@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-18T22:31:56Z",
+  "generated_at": "2026-12-18T23:52:52Z",
   "post_date": "2026-12-18",
   "posts": [
     {
@@ -4492,9 +4492,12 @@
         "2026-12-16_recall_aerogen",
         "2026-12-16_recall_evaric-pharmaceuticals"
       ],
-      "approved": false,
-      "draft": true,
+      "approved": true,
+      "draft": false,
       "approval_note": "Built from the week's individual recall drafts, which are cancelled as replaced by this roundup. Check each line against its source before approving. Rebuilt Dec 18 so each card names the product, reason and model/lot/UPC; Datascope dropped (no US distribution).",
+      "publish_to_site": true,
+      "approved_at": "2026-12-18T23:39:07+00:00",
+      "approved_via": "chat",
       "source_type": "recall",
       "post_source": "posts/recalls/2026-12-18_recall_weekly-roundup_post.json",
       "slide_folder": "2026-12-18_recall_weekly-roundup",
@@ -4527,13 +4530,13 @@
       "instagram_caption": "Compass Alert: 5 recalls this week (Dec 12-18) that older adults and caregivers should know about.\n\n- ButterflyBVM Single-Use Bag-Valve-Mask Resuscitator\n- 10 Day Forecast, 3200mg per capsule (dietary supplement)\n- Surface Inside-Out Access Catheter System\n- Aerogen CNTS 60 mL Syringe Pouched\n- Pantoprazole Sodium Delayed Release Tablets, 40 mg\n\nSwipe for what each one is and what to do. Check the official recall notice for model and lot numbers.\n\nSources: FDA drug enforcement reports; FDA medical device enforcement reports. Last checked Dec 18, 2026. Independent, not a government office.\n\n#NJCareCompass #CompassAlert #RecallAlert #NJCaregivers #NorthJersey #AgingParents",
       "caption_sha256": "145a80ccdd596047104edc3eefa8c1e9c51fee39c11583ebeb6040d87b0f2bd2",
       "published": false,
-      "publishable": false,
-      "status": "requires_review",
-      "instagram_status": "requires_review",
-      "site_status": "requires_review",
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "site_status": "approved",
       "lane": "news",
       "post_days": "any",
-      "eligible_today": false
+      "eligible_today": true
     },
     {
       "id": "2026-11-24_caregiver-support-hub",
@@ -6631,11 +6634,11 @@
     }
   ],
   "total": 75,
-  "queued_count": 2,
+  "queued_count": 3,
   "published_count": 39,
   "baseline_count": 0,
   "held_count": 3,
   "expired_count": 3,
   "cancelled_count": 25,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
