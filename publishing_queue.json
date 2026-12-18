@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-18T18:13:36Z",
+  "generated_at": "2026-12-18T19:32:04Z",
   "post_date": "2026-12-18",
   "posts": [
     {
@@ -4301,8 +4301,7 @@
       "caption_rendered": "Medical device recall: Datascope is recalling Cardiosave Rescue IABP. Product Code: 0998-00-0800-83.. The FDA lists it as Class I. Reason: Potential issue that may cause an Autofill Failure Alarm and may prevent therapy from starting or continuing. If a parent uses one of these at home, check the model today. Check the model and lot number on the device or box. Call the doctor before you stop using a medical device. Contact Datascope for the fix or replacement. Source: https://www.accessdata.fda.gov/scripts/ires/index.cfm (recall Z-0497-2027).\n\n#Datascope #Recall #DeviceRecall #Caregiving #AgingParents #SeniorSafety #NJCareCompass",
       "cancelled": true,
       "cancelled_at": "2026-12-18T18:13:35+00:00",
-      "replaced_by": "2026-12-18_recall_weekly-roundup",
-      "cancel_reason": "folded into the Friday recall roundup",
+      "cancel_reason": "no US distribution (1 unit, international only); excluded from the Dec 18 roundup",
       "source_type": "recall",
       "post_source": "posts/recalls/2026-12-16_recall_datascope_post.json",
       "slide_folder": "2026-12-16_recall_datascope",
@@ -4441,34 +4440,31 @@
       "series_label": "Compass Alert: Recall Roundup",
       "recall_kind": "device; drug",
       "recall_source": "FDA drug enforcement reports; FDA medical device enforcement reports",
-      "recall_record_id": "fda-device-100205; fda-device-100161; fda-drug-100323; fda-device-100000; fda-device-100267; fda-drug-100241",
+      "recall_record_id": "fda-device-100205; fda-drug-100323; fda-device-100000; fda-device-100267; fda-drug-100241",
       "source_doc": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "accent": "#EA580C",
       "cover_query": "living room home interior",
       "effective": "Recalls listed 2026-12-15 to 2026-12-16",
       "categories": [],
       "headline": "Compass Alert: This week's recalls (Dec 12-18)",
-      "subhead": "6 recalls to check at Mom and Dad's, most serious first.",
+      "subhead": "5 recalls to check at Mom and Dad's, most serious first.",
       "changes": [
-        "Medical device recall: check your home. Class I device recall by Compact Medical, listed December 9, 2026.",
-        "Medical device recall: check your home. Class I device recall by Datascope, listed December 9, 2026.",
-        "10 Day Forecast recalled. Class I drug recall by Game Changer Products, listed December 9, 2026.",
-        "Medical device recall: check your home. Class I device recall by Merit Medical Systems, listed December 9, 2026.",
-        "Medical device recall: check your home. Class II device recall by Aerogen, listed December 9, 2026.",
-        "PANTOPRAZOLE SODIUM recalled. Class II drug recall by Evaric Pharmaceuticals, listed December 9, 2026."
+        "ButterflyBVM Single-Use Bag-Valve-Mask Resuscitator. Class I medical device recall by Compact Medical. Why: A hole may develop in the bellows.",
+        "10 Day Forecast, 3200mg per capsule (dietary supplement). Class I drug recall by Game Changer Products. Why: Tainted with sildenafil and acetaminophen. Look for: UPC 1 91645 85271 7.",
+        "Surface Inside-Out Access Catheter System. Class I medical device recall by Merit Medical Systems. Why: A quality issue may result in the radiopaque tip separating from catheter tip. Look for: REF 600200/C, REF 600200/F.",
+        "Aerogen CNTS 60 mL Syringe Pouched. Class II medical device recall by Aerogen. Why: CNTS syringe packs may contain incorrect ENFit enteral syringes that are incompatible with the CNTS system. Look for: Model AG-AS3085.",
+        "Pantoprazole Sodium Delayed Release Tablets, 40 mg. Class II drug recall by Evaric Pharmaceuticals. Why: Four market complaints received concerning unusual tablet appearance, including light-yellow tablets with lighter-colored spots and discoloration."
       ],
       "verdict": "IMPORTANT",
       "verdict_text": "At least one recall this week is serious (injuries reported or FDA Class I). Check those first.",
       "actions": [
-        "Compact Medical: Check the model and lot number on the device or box.",
-        "Datascope: Check the model and lot number on the device or box.",
-        "Game Changer Products: Check the bottle's lot number against the recall notice.",
+        "ButterflyBVM Single-Use Bag-Valve-Mask Resuscitator: Check the model and lot number on the device or box.",
+        "10 Day Forecast, 3200mg per capsule (dietary supplement): Check the bottle's lot number against the recall notice.",
+        "Surface Inside-Out Access Catheter System: Check the model and lot number on the device or box.",
         "Medical devices and drugs: ask the care team before changing anything. Never stop a treatment on your own."
       ],
       "evidence": [
         "Compact Medical: Recalling company: Compact Medical | Listed by: FDA medical device enforcement reports on 2026-12-09 (December 9, 2026) | Recall number(s): Z-0529-2027, Z-0528-2027 | Classification: Class I | Product: ButterflyBVM Single-Use Bag-Valve-Mask Resuscitator (Correction-continued use with Pre-Use Test) ButterflyBVM, READY R300/R308 ButterflyBVM A100/A108 ButterflyBVM, PLUS P200/P208",
-        "  Source: https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-        "Datascope: Recalling company: Datascope | Listed by: FDA medical device enforcement reports on 2026-12-09 (December 9, 2026) | Recall number(s): Z-0497-2027, Z-0496-2027 | Classification: Class I | Product: Cardiosave Rescue IABP. Product Code: 0998-00-0800-83.",
         "  Source: https://www.accessdata.fda.gov/scripts/ires/index.cfm",
         "Game Changer Products: Recalling company: Game Changer Products | Listed by: FDA drug enforcement reports on 2026-12-09 (December 9, 2026) | Recall number(s): D-0196-2027 | Classification: Class I | Product: 10 Day Forecast, 3200mg per capsule, Dietary Supplement, packaged in cards of 1 to 2 capsules per card, sold in various box configurations, UPC 1 91645 85271 7",
         "  Source: https://www.accessdata.fda.gov/scripts/ires/index.cfm",
@@ -4479,8 +4475,8 @@
         "Evaric Pharmaceuticals: Recalling company: Evaric Pharmaceuticals | Listed by: FDA drug enforcement reports on 2026-12-09 (December 9, 2026) | Recall number(s): D-0197-2027 | Classification: Class II | Product: Pantoprazole Sodium Delayed Release Tablets, USP, 40 mg, 1000-count bottle, Rx only, Manufactured for: XL Care Pharmaceuticals, Inc. 242 South Culver Street, Suite 202, Lawrenceville, GA 30046. Manufactured by: Evaric…",
         "  Source: https://www.accessdata.fda.gov/scripts/ires/index.cfm"
       ],
-      "materiality": "Weekly roundup of 6 recall drafts that passed the Stream B filters (Dec 12-18)",
-      "caption_rendered": "Compass Alert: 6 recalls this week (Dec 12-18) that older adults and caregivers should know about.\n\n- Medical device recall: check your home\n- Medical device recall: check your home\n- 10 Day Forecast recalled\n- Medical device recall: check your home\n- Medical device recall: check your home\n- PANTOPRAZOLE SODIUM recalled\n\nSwipe for what each one is and what to do. Check the official recall notice for model and lot numbers.\n\nSources: FDA drug enforcement reports; FDA medical device enforcement reports. Last checked Dec 18, 2026. Independent, not a government office.\n\n#NJCareCompass #CompassAlert #RecallAlert #NJCaregivers #NorthJersey #AgingParents",
+      "materiality": "Weekly roundup of 5 recall drafts that passed the Stream B filters (Dec 12-18)",
+      "caption_rendered": "Compass Alert: 5 recalls this week (Dec 12-18) that older adults and caregivers should know about.\n\n- ButterflyBVM Single-Use Bag-Valve-Mask Resuscitator\n- 10 Day Forecast, 3200mg per capsule (dietary supplement)\n- Surface Inside-Out Access Catheter System\n- Aerogen CNTS 60 mL Syringe Pouched\n- Pantoprazole Sodium Delayed Release Tablets, 40 mg\n\nSwipe for what each one is and what to do. Check the official recall notice for model and lot numbers.\n\nSources: FDA drug enforcement reports; FDA medical device enforcement reports. Last checked Dec 18, 2026. Independent, not a government office.\n\n#NJCareCompass #CompassAlert #RecallAlert #NJCaregivers #NorthJersey #AgingParents",
       "hashtags": [
         "NJCareCompass",
         "CompassAlert",
@@ -4491,7 +4487,6 @@
       ],
       "roundup_of": [
         "2026-12-16_recall_compact-medical",
-        "2026-12-16_recall_datascope",
         "2026-12-15_recall_game-changer-products",
         "2026-12-15_recall_merit-medical-systems",
         "2026-12-16_recall_aerogen",
@@ -4499,7 +4494,7 @@
       ],
       "approved": false,
       "draft": true,
-      "approval_note": "Built from the week's individual recall drafts, which are cancelled as replaced by this roundup. Check each line against its source before approving.",
+      "approval_note": "Built from the week's individual recall drafts, which are cancelled as replaced by this roundup. Check each line against its source before approving. Rebuilt Dec 18 so each card names the product, reason and model/lot/UPC; Datascope dropped (no US distribution).",
       "source_type": "recall",
       "post_source": "posts/recalls/2026-12-18_recall_weekly-roundup_post.json",
       "slide_folder": "2026-12-18_recall_weekly-roundup",
@@ -4509,9 +4504,10 @@
         "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-18_recall_weekly-roundup/03_changes.png",
         "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-18_recall_weekly-roundup/04_changes.png",
         "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-18_recall_weekly-roundup/05_changes.png",
-        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-18_recall_weekly-roundup/06_verdict.png",
-        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-18_recall_weekly-roundup/07_action.png",
-        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-18_recall_weekly-roundup/08_outro.png"
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-18_recall_weekly-roundup/06_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-18_recall_weekly-roundup/07_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-18_recall_weekly-roundup/08_action.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-18_recall_weekly-roundup/09_outro.png"
       ],
       "media_files": [
         "01_hook.png",
@@ -4519,16 +4515,17 @@
         "03_changes.png",
         "04_changes.png",
         "05_changes.png",
-        "06_verdict.png",
-        "07_action.png",
-        "08_outro.png"
+        "06_changes.png",
+        "07_verdict.png",
+        "08_action.png",
+        "09_outro.png"
       ],
-      "slide_count": 8,
+      "slide_count": 9,
       "has_slides": true,
       "media_error": "",
       "priority": 100,
-      "instagram_caption": "Compass Alert: 6 recalls this week (Dec 12-18) that older adults and caregivers should know about.\n\n- Medical device recall: check your home\n- Medical device recall: check your home\n- 10 Day Forecast recalled\n- Medical device recall: check your home\n- Medical device recall: check your home\n- PANTOPRAZOLE SODIUM recalled\n\nSwipe for what each one is and what to do. Check the official recall notice for model and lot numbers.\n\nSources: FDA drug enforcement reports; FDA medical device enforcement reports. Last checked Dec 18, 2026. Independent, not a government office.\n\n#NJCareCompass #CompassAlert #RecallAlert #NJCaregivers #NorthJersey #AgingParents",
-      "caption_sha256": "44031d41a231d55e01c2a1d3f5388cd67dd5c526ba753098a092d5f82211f02a",
+      "instagram_caption": "Compass Alert: 5 recalls this week (Dec 12-18) that older adults and caregivers should know about.\n\n- ButterflyBVM Single-Use Bag-Valve-Mask Resuscitator\n- 10 Day Forecast, 3200mg per capsule (dietary supplement)\n- Surface Inside-Out Access Catheter System\n- Aerogen CNTS 60 mL Syringe Pouched\n- Pantoprazole Sodium Delayed Release Tablets, 40 mg\n\nSwipe for what each one is and what to do. Check the official recall notice for model and lot numbers.\n\nSources: FDA drug enforcement reports; FDA medical device enforcement reports. Last checked Dec 18, 2026. Independent, not a government office.\n\n#NJCareCompass #CompassAlert #RecallAlert #NJCaregivers #NorthJersey #AgingParents",
+      "caption_sha256": "145a80ccdd596047104edc3eefa8c1e9c51fee39c11583ebeb6040d87b0f2bd2",
       "published": false,
       "publishable": false,
       "status": "requires_review",
