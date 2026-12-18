@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-18T16:29:32Z",
+  "generated_at": "2026-12-18T16:32:04Z",
   "post_date": "2026-12-18",
   "posts": [
     {
@@ -5424,14 +5424,17 @@
       "media_error": "",
       "instagram_caption": "BENEFITS, EXPLAINED · NJ Stay NJ\n\nStay NJ's income limit is now $200,000\n\nIn plain English:\n• The state budget signed June 30, 2026 cut the Stay NJ income limit from $500,000 to $200,000. Payments in 2027 go only to households at or under $200,000.\n• 2027 maximum benefit, per year: up to $100,000 income, $6,500. $100,000 to $150,000, $5,000. $150,000 to $200,000, $4,000. Over $200,000, $0. The state says these assume no Stay NJ changes in the FY2028 budget.\n• Who qualifies: you or your spouse were 65 or older during 2025, you owned and lived in the home all of 2025, and the home is subject to property taxes (or P.I.L.O.T.).\n• Renters and mobile home owners are not eligible. Social Security disability under 65 doesn't qualify you on its own, but a married couple can qualify if one spouse is 65 or older.\n\nCheck the official page before making decisions: https://www.nj.gov/treasury/taxation/staynj/\n\n#Medicare #SocialSecurity #MedicareTips #AgingParents #Retirement #NorthJersey #NJSeniors #NJCareCompass",
       "caption_sha256": "87ba31a543ed09b150d2ecc0dffe25d10c6dda1e31dd440214dab740bfea8871",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-18T14:04:56Z",
+      "instagram_post_id": "18174380731470856",
+      "instagram_permalink": "https://www.instagram.com/p/DhF7RHiEWd1/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "lane": "scheduled",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-11-21_care-facility-checklist_topic-care-facility-checklist-care-compare-howto",
@@ -5730,7 +5733,7 @@
       "lane": "scheduled",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-11-26_benefits-explained_topic-benefits-explained-paad-vs-senior-gold",
@@ -6355,7 +6358,7 @@
       "lane": "scheduled",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-13_weekly-recap",
@@ -6507,11 +6510,11 @@
     }
   ],
   "total": 74,
-  "queued_count": 3,
-  "published_count": 38,
+  "queued_count": 2,
+  "published_count": 39,
   "baseline_count": 0,
   "held_count": 9,
   "expired_count": 3,
   "cancelled_count": 19,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
