@@ -40,14 +40,14 @@
       "08_action.png",
       "09_outro.png"
     ],
-    "published": false,
+    "published": true,
     "post_source": "posts/recalls/2026-12-18_recall_weekly-roundup_post.json",
     "effective_date": "2026-12-18",
     "site_status": "approved",
-    "instagram_status": "queued",
-    "instagram_permalink": "",
-    "instagram_post_id": "",
-    "published_at": ""
+    "instagram_status": "published",
+    "instagram_permalink": "https://www.instagram.com/p/DhHBSa_kYfX/",
+    "instagram_post_id": "18023411384975662",
+    "published_at": "2026-12-19T00:31:17Z"
   },
   {
     "id": "2026-12-17_benefits-explained_2026-11-24-stay-nj-income-limit",

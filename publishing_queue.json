@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-18T23:52:52Z",
-  "post_date": "2026-12-18",
+  "generated_at": "2026-12-19T13:32:15Z",
+  "post_date": "2026-12-19",
   "posts": [
     {
       "id": "2026-11-26_happy-thanksgiving",
@@ -4529,14 +4529,17 @@
       "priority": 100,
       "instagram_caption": "Compass Alert: 5 recalls this week (Dec 12-18) that older adults and caregivers should know about.\n\n- ButterflyBVM Single-Use Bag-Valve-Mask Resuscitator\n- 10 Day Forecast, 3200mg per capsule (dietary supplement)\n- Surface Inside-Out Access Catheter System\n- Aerogen CNTS 60 mL Syringe Pouched\n- Pantoprazole Sodium Delayed Release Tablets, 40 mg\n\nSwipe for what each one is and what to do. Check the official recall notice for model and lot numbers.\n\nSources: FDA drug enforcement reports; FDA medical device enforcement reports. Last checked Dec 18, 2026. Independent, not a government office.\n\n#NJCareCompass #CompassAlert #RecallAlert #NJCaregivers #NorthJersey #AgingParents",
       "caption_sha256": "145a80ccdd596047104edc3eefa8c1e9c51fee39c11583ebeb6040d87b0f2bd2",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-19T00:31:17Z",
+      "instagram_post_id": "18023411384975662",
+      "instagram_permalink": "https://www.instagram.com/p/DhHBSa_kYfX/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "lane": "news",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-11-24_caregiver-support-hub",
@@ -5857,7 +5860,7 @@
       "lane": "scheduled",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "waiting_reason": "no_scheduled_posts_on_saturday"
     },
     {
       "id": "2026-11-26_benefits-explained_topic-benefits-explained-paad-vs-senior-gold",
@@ -6482,7 +6485,7 @@
       "lane": "scheduled",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "waiting_reason": "no_scheduled_posts_on_saturday"
     },
     {
       "id": "2026-12-13_weekly-recap",
@@ -6634,11 +6637,11 @@
     }
   ],
   "total": 75,
-  "queued_count": 3,
-  "published_count": 39,
+  "queued_count": 2,
+  "published_count": 40,
   "baseline_count": 0,
   "held_count": 3,
   "expired_count": 3,
   "cancelled_count": 25,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
