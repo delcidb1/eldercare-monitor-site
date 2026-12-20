@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-19T23:29:08Z",
-  "post_date": "2026-12-19",
+  "generated_at": "2026-12-20T13:32:18Z",
+  "post_date": "2026-12-20",
   "posts": [
     {
       "id": "2026-11-26_happy-thanksgiving",
@@ -5778,8 +5778,7 @@
       "site_status": "approved",
       "lane": "scheduled",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "no_scheduled_posts_on_saturday"
+      "eligible_today": true
     },
     {
       "id": "2026-11-26_benefits-explained_topic-benefits-explained-paad-vs-senior-gold",
@@ -6564,5 +6563,5 @@
   "held_count": 3,
   "expired_count": 3,
   "cancelled_count": 25,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
