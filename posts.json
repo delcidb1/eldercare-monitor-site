@@ -1891,14 +1891,14 @@
       "05_action.png",
       "06_outro.png"
     ],
-    "published": false,
+    "published": true,
     "post_source": "posts/evergreen/2026-11-24_caregiver-toolkit_topic-caregiver-toolkit-nj-ship-counselor_post.json",
     "effective_date": "2026-11-24",
     "site_status": "approved",
-    "instagram_status": "queued",
-    "instagram_permalink": "",
-    "instagram_post_id": "",
-    "published_at": ""
+    "instagram_status": "published",
+    "instagram_permalink": "https://www.instagram.com/p/DhLE9iPlJnc/",
+    "instagram_post_id": "17921015889560435",
+    "published_at": "2026-12-20T14:05:51Z"
   },
   {
     "id": "2026-11-24_caregiver-support-hub",

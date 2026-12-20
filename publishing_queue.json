@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-20T15:48:51Z",
+  "generated_at": "2026-12-20T16:31:52Z",
   "post_date": "2026-12-20",
   "posts": [
     {
@@ -5771,14 +5771,17 @@
       "media_error": "",
       "instagram_caption": "CAREGIVER TOOLKIT\n\nIf your aging parent has Medicare questions, a free expert is a phone call away. NJ SHIP — the State Health Insurance Assistance Program — places trained volunteer counselors in all eight North Jersey counties: Bergen, Essex, Hudson, Morris, Passaic, Sussex, Union, and Warren. They help with everything from choosing between Original Medicare and an Advantage plan, to untangling a denied claim, to finding programs that lower prescription costs. Counselors do not sell insurance and do not steer you toward any company or plan. Appointments are available by phone, video, or in person. Call 1-800-792-8820 weekdays between 8:30 am and 4:30 pm to reach the NJ Division of Aging Services State Health Insurance Assistance Program.\n\n#Caregiving #CaregiverTips #AgingParents #FamilyCaregiver #ElderCare #NorthJersey #NJSeniors #NJCareCompass",
       "caption_sha256": "6d24b6181fa5da2e3b43d6772630462fe968612c706959da81472c728f25ed7f",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-20T14:05:51Z",
+      "instagram_post_id": "17921015889560435",
+      "instagram_permalink": "https://www.instagram.com/p/DhLE9iPlJnc/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "lane": "scheduled",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-11-26_benefits-explained_topic-benefits-explained-paad-vs-senior-gold",
@@ -6557,11 +6560,11 @@
     }
   ],
   "total": 74,
-  "queued_count": 2,
-  "published_count": 40,
+  "queued_count": 1,
+  "published_count": 41,
   "baseline_count": 0,
   "held_count": 3,
   "expired_count": 3,
   "cancelled_count": 25,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
