@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (This Week in Eldercare)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+3 things to do this week. Check medicines and home products against current recalls at FDA.gov and CPSC.gov Ask about PAAD or Senior Gold drug cost help: PAAD / Senior Gold 1-800-792-9745 Save the NJ Long-Term Care Ombudsman 1-877-582-6995 number in your phone Our verdict: why it helps. Quiet weeks are the best time to get ahead of the next deadline. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #60A5FA accent lighting looks at the
+camera and says: '3 things to do this week. Quiet weeks are the best time to get ahead of the next deadline.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.

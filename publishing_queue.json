@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-20T17:51:39Z",
+  "generated_at": "2026-12-20T17:58:20Z",
   "post_date": "2026-12-20",
   "posts": [
     {
@@ -6557,9 +6557,107 @@
         "Sunday"
       ],
       "eligible_today": false
+    },
+    {
+      "id": "2026-12-20_weekly-recap",
+      "date": "2026-12-20",
+      "effective": "Dec 14–20, 2026",
+      "app": "This Week in Eldercare",
+      "doc": "This Week in Eldercare",
+      "post_type": "series",
+      "recap_mode": "todo",
+      "accent": "#60A5FA",
+      "categories": [],
+      "cover_query": "calendar notebook coffee table",
+      "source_doc": "NJ Care Compass quiet-week to-do list for Dec 14–20, 2026",
+      "series_id": "weekly-recap",
+      "series_title": "This Week in Eldercare",
+      "headline": "3 things to do this week",
+      "subhead": "3 things worth doing this week",
+      "changes": [
+        "Check medicines and home products against current recalls at FDA.gov and CPSC.gov",
+        "Ask about PAAD or Senior Gold drug cost help: PAAD / Senior Gold 1-800-792-9745",
+        "Save the NJ Long-Term Care Ombudsman 1-877-582-6995 number in your phone"
+      ],
+      "cover_lines": [
+        "Run a quick recall check",
+        "Ask about PAAD / Senior Gold",
+        "Save the Ombudsman's number"
+      ],
+      "changes_label": "3 THINGS TO DO THIS WEEK",
+      "watch": [],
+      "edition": 5,
+      "verdict": "WHY_IT_HELPS",
+      "verdict_text": "Quiet weeks are the best time to get ahead of the next deadline.",
+      "actions": [
+        "Check medicines and home products against current recalls at FDA.gov and CPSC.gov",
+        "Ask about PAAD or Senior Gold drug cost help: PAAD / Senior Gold 1-800-792-9745",
+        "Save the NJ Long-Term Care Ombudsman 1-877-582-6995 number in your phone"
+      ],
+      "stories": [
+        {
+          "line": "Check medicines and home products against current recalls at FDA.gov and CPSC.gov",
+          "teaser": "Run a quick recall check",
+          "publisher": "FDA / CPSC",
+          "source_url": "",
+          "origin": "standing"
+        },
+        {
+          "line": "Ask about PAAD or Senior Gold drug cost help: PAAD / Senior Gold 1-800-792-9745",
+          "teaser": "Ask about PAAD / Senior Gold",
+          "publisher": "NJ Dept. of Human Services",
+          "source_url": "",
+          "origin": "standing"
+        },
+        {
+          "line": "Save the NJ Long-Term Care Ombudsman 1-877-582-6995 number in your phone",
+          "teaser": "Save the Ombudsman's number",
+          "publisher": "NJ LTC Ombudsman",
+          "source_url": "",
+          "origin": "standing"
+        }
+      ],
+      "story_sources": [],
+      "window_start": "2026-12-14",
+      "window_end": "2026-12-20",
+      "caption_rendered": "THIS WEEK IN ELDERCARE · Dec 14–20, 2026\n\nA quiet week for eldercare news in North Jersey, so here are 3 things worth doing this week:\n1. Check medicines and home products against current recalls at FDA.gov and CPSC.gov\n2. Ask about PAAD or Senior Gold drug cost help: PAAD / Senior Gold 1-800-792-9745\n3. Save the NJ Long-Term Care Ombudsman 1-877-582-6995 number in your phone\n\nAlso this week:\n• Weekly Recall Roundup: Compass Alert: This week's recalls (Dec 12-18) (tracked by @njcarecompass)\n• Respite Care: Caregivers need breaks too (tracked by @njcarecompass)\n\n🔖 Save this and check one off today.\n📤 Send this to a sibling who helps with Mom or Dad.\n🔔 Follow @njcarecompass. Every Sunday, the week in eldercare for families.\n\n#Caregiving #AgingParents #Medicare #ElderCare #NorthJersey #NJSeniors #NJCareCompass",
+      "approved": false,
+      "publish_to_site": false,
+      "priority": 300,
+      "draft": true,
+      "source_type": "evergreen",
+      "post_source": "posts/evergreen/2026-12-20_weekly-recap_post.json",
+      "slide_folder": "2026-12-20_weekly-recap",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-20_weekly-recap/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-20_weekly-recap/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-20_weekly-recap/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-20_weekly-recap/04_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_outro.png"
+      ],
+      "slide_count": 4,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "THIS WEEK IN ELDERCARE · Dec 14–20, 2026\n\nA quiet week for eldercare news in North Jersey, so here are 3 things worth doing this week:\n1. Check medicines and home products against current recalls at FDA.gov and CPSC.gov\n2. Ask about PAAD or Senior Gold drug cost help: PAAD / Senior Gold 1-800-792-9745\n3. Save the NJ Long-Term Care Ombudsman 1-877-582-6995 number in your phone\n\nAlso this week:\n• Weekly Recall Roundup: Compass Alert: This week's recalls (Dec 12-18) (tracked by @njcarecompass)\n• Respite Care: Caregivers need breaks too (tracked by @njcarecompass)\n\n🔖 Save this and check one off today.\n📤 Send this to a sibling who helps with Mom or Dad.\n🔔 Follow @njcarecompass. Every Sunday, the week in eldercare for families.\n\n#Caregiving #AgingParents #Medicare #ElderCare #NorthJersey #NJSeniors #NJCareCompass",
+      "caption_sha256": "3baa78c363aa47024c8b5287a445209e20b9b89f9166b154767e6ff4dbb72c83",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "site_status": "requires_review",
+      "lane": "scheduled",
+      "post_days": [
+        "Sunday"
+      ],
+      "eligible_today": false
     }
   ],
-  "total": 74,
+  "total": 75,
   "queued_count": 1,
   "published_count": 41,
   "baseline_count": 0,
