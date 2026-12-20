@@ -1,5 +1,70 @@
 [
   {
+    "id": "2026-12-20_weekly-recap",
+    "app": "This Week in Eldercare",
+    "doc": "This Week in Eldercare",
+    "post_type": "series",
+    "accent": "#60A5FA",
+    "headline": "3 things to do this week",
+    "subhead": "3 things worth doing this week",
+    "effective": "Dec 14\u201320, 2026",
+    "changes": [
+      "Check medicines and home products against current recalls at FDA.gov and CPSC.gov",
+      "Ask about PAAD or Senior Gold drug cost help: PAAD / Senior Gold 1-800-792-9745",
+      "Save the NJ Long-Term Care Ombudsman 1-877-582-6995 number in your phone"
+    ],
+    "verdict": "WHY_IT_HELPS",
+    "verdict_text": "Quiet weeks are the best time to get ahead of the next deadline.",
+    "actions": [
+      "Check medicines and home products against current recalls at FDA.gov and CPSC.gov",
+      "Ask about PAAD or Senior Gold drug cost help: PAAD / Senior Gold 1-800-792-9745",
+      "Save the NJ Long-Term Care Ombudsman 1-877-582-6995 number in your phone"
+    ],
+    "categories": [],
+    "source_doc": "NJ Care Compass quiet-week to-do list for Dec 14\u201320, 2026",
+    "date": "2026-12-20",
+    "slide_folder": "2026-12-20_weekly-recap",
+    "slide_count": 4,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/evergreen/2026-12-20_weekly-recap_post.json",
+    "stories": [
+      {
+        "line": "Check medicines and home products against current recalls at FDA.gov and CPSC.gov",
+        "teaser": "Run a quick recall check",
+        "publisher": "FDA / CPSC",
+        "source_url": "",
+        "origin": "standing"
+      },
+      {
+        "line": "Ask about PAAD or Senior Gold drug cost help: PAAD / Senior Gold 1-800-792-9745",
+        "teaser": "Ask about PAAD / Senior Gold",
+        "publisher": "NJ Dept. of Human Services",
+        "source_url": "",
+        "origin": "standing"
+      },
+      {
+        "line": "Save the NJ Long-Term Care Ombudsman 1-877-582-6995 number in your phone",
+        "teaser": "Save the Ombudsman's number",
+        "publisher": "NJ LTC Ombudsman",
+        "source_url": "",
+        "origin": "standing"
+      }
+    ],
+    "effective_date": "2026-12-20",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
     "id": "2026-12-18_recall_weekly-roundup",
     "app": "Weekly Recall Roundup",
     "doc": "Weekly recall roundup",
