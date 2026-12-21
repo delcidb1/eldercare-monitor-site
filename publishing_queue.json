@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-20T23:49:49Z",
-  "post_date": "2026-12-20",
+  "generated_at": "2026-12-21T13:32:06Z",
+  "post_date": "2026-12-21",
   "posts": [
     {
       "id": "2026-11-26_happy-thanksgiving",
@@ -6406,9 +6406,7 @@
       "site_status": "approved",
       "lane": "scheduled",
       "post_days": "any",
-      "eligible_today": false,
-      "scheduled_for": "2026-12-21",
-      "waiting_reason": "not_before:2026-12-21"
+      "eligible_today": true
     },
     {
       "id": "2026-12-13_weekly-recap",
@@ -6648,24 +6646,23 @@
       "instagram_caption": "THIS WEEK IN ELDERCARE · Dec 14–20, 2026\n\nA quiet week for eldercare news in North Jersey, so here are 3 things worth doing this week:\n1. Check medicines and home products against current recalls at FDA.gov and CPSC.gov\n2. Ask about PAAD or Senior Gold drug cost help: PAAD / Senior Gold 1-800-792-9745\n3. Save the NJ Long-Term Care Ombudsman 1-877-582-6995 number in your phone\n\nAlso this week:\n• Weekly Recall Roundup: Compass Alert: This week's recalls (Dec 12-18) (tracked by @njcarecompass)\n• Respite Care: Caregivers need breaks too (tracked by @njcarecompass)\n\n🔖 Save this and check one off today.\n📤 Send this to a sibling who helps with Mom or Dad.\n🔔 Follow @njcarecompass. Every Sunday, the week in eldercare for families.\n\n#Caregiving #AgingParents #Medicare #ElderCare #NorthJersey #NJSeniors #NJCareCompass",
       "caption_sha256": "3baa78c363aa47024c8b5287a445209e20b9b89f9166b154767e6ff4dbb72c83",
       "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "publishable": false,
+      "status": "expired",
+      "instagram_status": "expired",
       "site_status": "approved",
       "lane": "scheduled",
       "post_days": [
         "Sunday"
       ],
-      "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "eligible_today": false
     }
   ],
   "total": 75,
-  "queued_count": 2,
+  "queued_count": 1,
   "published_count": 41,
   "baseline_count": 0,
   "held_count": 3,
-  "expired_count": 3,
+  "expired_count": 4,
   "cancelled_count": 25,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
