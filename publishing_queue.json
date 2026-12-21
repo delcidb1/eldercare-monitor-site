@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-21T13:32:06Z",
+  "generated_at": "2026-12-21T16:31:56Z",
   "post_date": "2026-12-21",
   "posts": [
     {
@@ -6399,14 +6399,17 @@
       "media_error": "",
       "instagram_caption": "CAREGIVER TOOLKIT\n\nIf you help an aging parent in Bergen, Essex, Hudson, Morris, Passaic, Sussex, Union, or Warren County, one application can do a lot of heavy lifting. NJSave is a single form from the NJ Division of Aging Services that enrolls eligible older adults and people with disabilities in up to six programs at once: PAAD prescription assistance, Senior Gold prescription discounts, Medicare Savings Programs, Medicare Extra Help, Lifeline utility help, and hearing aid assistance. For 2026, PAAD income limits are under $54,943 for singles and $62,390 for married applicants. You can apply online, on paper in English or Spanish, or call 1-800-792-9745 for help. Source: NJ Division of Aging Services. Independent, not a government office.\n\n#Caregiving #CaregiverTips #AgingParents #FamilyCaregiver #ElderCare #NorthJersey #NJSeniors #NJCareCompass",
       "caption_sha256": "9598869ae9cae1a6f7357cc6af9aacc5aaf47fa15db288d479231a8d501a2998",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-21T14:06:53Z",
+      "instagram_post_id": "18157904824536257",
+      "instagram_permalink": "https://www.instagram.com/p/DhNp4CYm-cX/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "lane": "scheduled",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-12-13_weekly-recap",
@@ -6658,11 +6661,11 @@
     }
   ],
   "total": 75,
-  "queued_count": 1,
-  "published_count": 41,
+  "queued_count": 0,
+  "published_count": 42,
   "baseline_count": 0,
   "held_count": 3,
   "expired_count": 4,
   "cancelled_count": 25,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
