@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Holiday Weekend)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+County offices closed? Save these NJ numbers.. Dementia questions, any hour. Alzheimer's Association 24/7 Helpline: 800-272-3900 A problem at a care facility? NJ Department of Health complaint hotline, 24 hours: 1-800-792-9770. Covers nursing homes, assisted living and hospitals. Need food, heat or shelter? Dial 2-1-1. NJ 211 answers 24 hours a day, seven days a week. If it's all too much, reach out. Call or text 988, any hour. It's for caregivers too. Our verdict: why it helps. A fall with an injury, chest pain, sudden confusion, trouble breathing or immediate danger: call 911 first. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #7C7CFF accent lighting looks at the
+camera and says: 'County offices closed? Save these NJ numbers.. A fall with an injury, chest pain, sudden confusion, trouble breathing or immediate danger: call 911 first.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.

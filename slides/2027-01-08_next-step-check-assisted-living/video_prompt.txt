@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Next Step: Checking an NJ assisted-living residence)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Next Step: Checking an NJ assisted-living residence. Know who's in charge. Medicare's Care Compare rates nursing homes. In New Jersey, the Department of Health licenses assisted living. Check for state penalties. Go to nj.gov/health/healthfacilities and open "Enforcement actions." Ask for the last state inspection. Ask the residence to show you the report and what it fixed. You can also request state survey records through OPRA, NJ's public records law. Ask about money and moving out. Do you accept Medicaid, and is there a waiting period? What would make you ask my parent to leave? Visit twice. Go once at a mealtime, and once in the evening or on a weekend. Our verdict: why it helps. The lobby won't tell you what the last inspection found. A good residence won't mind you asking. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #7C7CFF accent lighting looks at the
+camera and says: 'Next Step: Checking an NJ assisted-living residence. The lobby won't tell you what the last inspection found. A good residence won't mind you asking.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.

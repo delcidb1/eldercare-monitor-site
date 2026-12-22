@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Next Step: Is it time for more help?)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Next Step: Is it time for more help?. What can't they do safely alone? Bathing, dressing, using the toilet, getting out of a chair, eating. Trouble here usually means hands-on help. What's slipping around the house? Meals, medications, bills, laundry, driving. Trouble here may mean a few hours of help a week. Who's filling the gap now? If it all rests on one person, write down what they do in a week. You'll need that list when you ask for help. Before you leave town, pick who makes the call. Write down two or three specific examples, and ask your parent what they'd want help with first. Our verdict: why it helps. You don't have to guess. Your county office can help you work out what your parent needs and which programs may fit. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #7C7CFF accent lighting looks at the
+camera and says: 'Next Step: Is it time for more help?. You don't have to guess. Your county office can help you work out what your parent needs and which programs may fit.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.

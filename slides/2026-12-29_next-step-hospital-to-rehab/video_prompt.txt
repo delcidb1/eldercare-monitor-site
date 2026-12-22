@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Next Step: Hospital to rehab)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Next Step: Hospital to rehab. Inpatient, or under observation? Ask every day. Original Medicare generally covers skilled nursing only after 3 inpatient days in a row. Observation, ER time and discharge day don't count. What's the discharge plan? Ask for it in writing: where they're going, what care they need, and who arranges it. Which facilities have a bed? Look each one up on Medicare.gov/care-compare before you agree. What if it's too soon? Inpatients get a notice called "An Important Message from Medicare." It explains how to ask for a fast appeal, no later than discharge day. Our verdict: why it helps. One word on the chart, "observation," can decide whether Medicare helps pay for rehab. In a Medicare Advantage plan? Rules can differ, so call the plan. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #7C7CFF accent lighting looks at the
+camera and says: 'Next Step: Hospital to rehab. One word on the chart, "observation," can decide whether Medicare helps pay for rehab. In a Medicare Advantage plan? Rules can differ, so call the plan.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.

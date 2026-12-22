@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Medicare Advantage)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Compass Alert: Medicare Advantage plan not working out?. What you can do. Switch to another Medicare Advantage plan, or go back to Original Medicare and join a separate drug plan. What you can't do. This window doesn't let someone in Original Medicare join a Medicare Advantage plan. You get one change. It starts the first of the month after the plan gets the request. Going back to Original Medicare? Ask about Medigap before dropping the plan. In NJ, insurers may review your parent's health before selling a policy. Our verdict: worth knowing. This is only for people already in a Medicare Advantage plan. If the plan is working, your parent doesn't need to do anything. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #7C7CFF accent lighting looks at the
+camera and says: 'Compass Alert: Medicare Advantage plan not working out?. This is only for people already in a Medicare Advantage plan. If the plan is working, your parent doesn't need to do anything.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.

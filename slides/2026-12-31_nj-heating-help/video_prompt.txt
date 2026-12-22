@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (NJ Heating Help)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Is Mom or Dad turning down the heat to save money?. One application covers two programs. LIHEAP helps with home heating costs. The Universal Service Fund (USF) helps with gas and electric bills. Who may qualify? Gross monthly income up to $4,273 for one person or $5,587 for two. Other rules apply. Heat included in the rent? Renters whose heating cost is part of the rent can still apply. Is your parent 60 or older? They can apply by mail, and can ask the county agency about a home visit. Our verdict: worth knowing. Applications are first come, first served while funds last. Don't wait for spring. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #7C7CFF accent lighting looks at the
+camera and says: 'Is Mom or Dad turning down the heat to save money?. Applications are first come, first served while funds last. Don't wait for spring.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.

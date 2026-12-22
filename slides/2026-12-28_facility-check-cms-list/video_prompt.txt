@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Facility Check)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Facility Check: North Jersey homes on the federal watch list. Special Focus Facilities in North Jersey: none. These homes have a history of serious quality problems and get extra oversight. New Jersey has two, both outside our eight counties. Candidate: Homestead Rehabilitation & Health Care Center, Newton (Sussex County). Listed as a candidate for 5 months. Candidate: Sinai Post-Acute Nursing & Rehab Center, Newark (Essex County). Listed as a candidate for 3 months. Graduated: Cranford Park Care, Cranford (Union County). Completed the program Aug 22, 2024, after 18 months. Medicare keeps graduates on the list for three years. Our verdict: why it helps. A candidate qualifies for the program but hasn't been selected. It's a reason to look closer, not a verdict. Read the inspection reports, then ask the home what it has changed. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #7C7CFF accent lighting looks at the
+camera and says: 'Facility Check: North Jersey homes on the federal watch list. A candidate qualifies for the program but hasn't been selected. It's a reason to look closer, not a verdict. Read the inspection reports, then ask the home what it has changed.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the official source.
