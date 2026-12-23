@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-23T00:44:35Z",
-  "post_date": "2026-12-22",
+  "generated_at": "2026-12-23T13:32:46Z",
+  "post_date": "2026-12-23",
   "posts": [
     {
       "id": "2026-11-26_happy-thanksgiving",
@@ -5608,8 +5608,7 @@
       "lane": "scheduled",
       "post_days": "any",
       "eligible_today": false,
-      "scheduled_for": "2026-12-23",
-      "waiting_reason": "not_before:2026-12-23"
+      "waiting_reason": "one_post_per_day"
     },
     {
       "id": "2026-12-24_holiday-weekend-numbers",
