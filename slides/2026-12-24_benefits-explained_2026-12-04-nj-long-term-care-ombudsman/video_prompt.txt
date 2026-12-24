@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (NJ Long-Term Care Ombudsman)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+What the NJ Long-Term Care Ombudsman change means for you. Phishing emails impersonating NJ Department of Treasury are being sent to recipients Senders disguise their address to look like official Treasury emails Do not click links or open attachments from suspicious Treasury emails Verify the sender's exact email address before responding to any message Our verdict: why it helps. Affects anyone who may receive email from NJ agencies, including older adults and caregivers managing benefits. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #0E7490 accent lighting looks at the
+camera and says: 'What the NJ Long-Term Care Ombudsman change means for you. Affects anyone who may receive email from NJ agencies, including older adults and caregivers managing benefits.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.
