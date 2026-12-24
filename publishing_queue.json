@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-24T19:30:04Z",
+  "generated_at": "2026-12-24T19:32:13Z",
   "post_date": "2026-12-24",
   "posts": [
     {
@@ -4731,15 +4731,18 @@
       "media_error": "",
       "instagram_caption": "Home for the holidays and wondering if Mom or Dad needs more help than they're getting? Maybe you noticed something at Thanksgiving, and now you're seeing it again.\n\nSwipe for three questions that turn a worry into a plan, and the one NJ number to call when you're ready: 877-222-3737.\n\nSources: National Institute on Aging; NJ Department of Human Services, Division of Aging Services. Last checked Dec 21, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #AgingParents #NextStep #CaregiverSupport #NJCareCompass",
       "caption_sha256": "17f4e71fcb1ab04d663bb8c385f0df93a3024f9e3da2442aa0de7134b5f5561d",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-24T17:09:59Z",
+      "instagram_post_id": "17882163705587332",
+      "instagram_permalink": "https://www.instagram.com/p/DhVtNnYGxCe/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "media_type": "CAROUSEL",
       "site_status": "approved",
       "lane": "news",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-11-24_caregiver-support-hub",
@@ -7777,11 +7780,11 @@
     }
   ],
   "total": 89,
-  "queued_count": 9,
-  "published_count": 43,
+  "queued_count": 8,
+  "published_count": 44,
   "baseline_count": 0,
   "held_count": 3,
   "expired_count": 4,
   "cancelled_count": 27,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }

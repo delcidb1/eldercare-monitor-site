@@ -350,14 +350,14 @@
       "07_action.png",
       "08_outro.png"
     ],
-    "published": false,
+    "published": true,
     "post_source": "posts/manual/2026-12-24_next-step-more-help-v2_post.json",
     "effective_date": "2026-12-24",
     "site_status": "approved",
-    "instagram_status": "queued",
-    "instagram_permalink": "",
-    "instagram_post_id": "",
-    "published_at": ""
+    "instagram_status": "published",
+    "instagram_permalink": "https://www.instagram.com/p/DhVtNnYGxCe/",
+    "instagram_post_id": "17882163705587332",
+    "published_at": "2026-12-24T17:09:59Z"
   },
   {
     "id": "2026-12-24_holiday-weekend-numbers",
