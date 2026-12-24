@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-24T13:40:47Z",
+  "generated_at": "2026-12-24T16:32:26Z",
   "post_date": "2026-12-24",
   "posts": [
     {
@@ -290,15 +290,18 @@
       "media_error": "",
       "instagram_caption": "The county office is closed, the doctor's office is closed, and something comes up with Mom or Dad. These lines still answer.\n\nSave this one before the weekend and send it to whoever is on duty with you.\n\nWishing every North Jersey caregiver a peaceful holiday.\n\nSources: Alzheimer's Association; NJ Department of Health; NJ 211; 988 Suicide & Crisis Lifeline. Last checked Dec 21, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #AgingParents #HolidayWeekend #CaregiverSupport #NJCareCompass",
       "caption_sha256": "4f80f73d36fbeb466bca66481b9b3e34727c5d78f9410835ef1847782f709174",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-24T14:13:31Z",
+      "instagram_post_id": "18451016359176632",
+      "instagram_permalink": "https://www.instagram.com/p/DhVZAA1ESxF/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "media_type": "CAROUSEL",
       "site_status": "approved",
       "lane": "scheduled",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "app": "Medicare Drug Price Negotiation",
@@ -7774,11 +7777,11 @@
     }
   ],
   "total": 89,
-  "queued_count": 10,
-  "published_count": 42,
+  "queued_count": 9,
+  "published_count": 43,
   "baseline_count": 0,
   "held_count": 3,
   "expired_count": 4,
   "cancelled_count": 27,
-  "eligible_today_count": 2
+  "eligible_today_count": 1
 }
