@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-24T00:29:12Z",
+  "generated_at": "2026-12-24T00:40:28Z",
   "post_date": "2026-12-23",
   "posts": [
     {
@@ -5247,6 +5247,85 @@
       "eligible_today": false
     },
     {
+      "id": "2026-12-24_holiday-weekend-numbers",
+      "date": "2026-12-24",
+      "app": "Holiday Weekend",
+      "post_type": "guide",
+      "cover_query": "candle window winter",
+      "effective": "Holiday weekend 2026",
+      "headline": "County offices closed? Save these NJ numbers.",
+      "subhead": "Help for caregivers that doesn't stop for the holiday.",
+      "changes": [
+        "Dementia questions, any hour. Alzheimer's Association 24/7 Helpline: 800-272-3900",
+        "A problem at a care facility? NJ Department of Health complaint hotline, 24 hours: 1-800-792-9770. Covers nursing homes, assisted living and hospitals.",
+        "Need food, heat or shelter? Dial 2-1-1. NJ 211 answers 24 hours a day, seven days a week.",
+        "If it's all too much, reach out. Call or text 988, any hour. It's for caregivers too."
+      ],
+      "verdict": "WHY_IT_HELPS",
+      "verdict_text": "A fall with an injury, chest pain, sudden confusion, trouble breathing or immediate danger: call 911 first.",
+      "actions": [
+        "Save this post before the weekend",
+        "Send it to whoever is on duty with you",
+        "Put the numbers on your parent's fridge"
+      ],
+      "not_before": "2026-12-24",
+      "how_to_sources": [
+        "https://www.alz.org",
+        "https://www.nj.gov/health/healthfacilities",
+        "https://nj211.org",
+        "https://988lifeline.org"
+      ],
+      "source_doc": "https://www.alz.org; https://www.nj.gov/health/healthfacilities; https://nj211.org; https://988lifeline.org",
+      "caption_rendered": "The county office is closed, the doctor's office is closed, and something comes up with Mom or Dad. These lines still answer.\n\nSave this one before the weekend and send it to whoever is on duty with you.\n\nWishing every North Jersey caregiver a peaceful holiday.\n\nSources: Alzheimer's Association; NJ Department of Health; NJ 211; 988 Suicide & Crisis Lifeline. Last checked Dec 21, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #AgingParents #HolidayWeekend #CaregiverSupport #NJCareCompass",
+      "categories": [],
+      "changes_label": "WHO STILL ANSWERS",
+      "verdict_label": "IN AN EMERGENCY",
+      "actions_label": "BEFORE THE WEEKEND",
+      "not_after": "2026-12-26",
+      "source_type": "manual",
+      "post_source": "posts/manual/2026-12-24_holiday-weekend-numbers_post.json",
+      "approved": true,
+      "publish_to_site": true,
+      "priority": 110,
+      "caption_field": null,
+      "configured_slide_folder": "2026-12-24_holiday-weekend-numbers",
+      "slide_folder": "2026-12-24_holiday-weekend-numbers",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-24_holiday-weekend-numbers/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-24_holiday-weekend-numbers/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-24_holiday-weekend-numbers/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-24_holiday-weekend-numbers/04_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-24_holiday-weekend-numbers/05_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-24_holiday-weekend-numbers/06_action.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-24_holiday-weekend-numbers/07_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_changes.png",
+        "05_verdict.png",
+        "06_action.png",
+        "07_outro.png"
+      ],
+      "slide_count": 7,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "The county office is closed, the doctor's office is closed, and something comes up with Mom or Dad. These lines still answer.\n\nSave this one before the weekend and send it to whoever is on duty with you.\n\nWishing every North Jersey caregiver a peaceful holiday.\n\nSources: Alzheimer's Association; NJ Department of Health; NJ 211; 988 Suicide & Crisis Lifeline. Last checked Dec 21, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #AgingParents #HolidayWeekend #CaregiverSupport #NJCareCompass",
+      "caption_sha256": "4f80f73d36fbeb466bca66481b9b3e34727c5d78f9410835ef1847782f709174",
+      "published": false,
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "media_type": "CAROUSEL",
+      "site_status": "approved",
+      "lane": "scheduled",
+      "post_days": "any",
+      "eligible_today": false,
+      "scheduled_for": "2026-12-24",
+      "waiting_reason": "not_before:2026-12-24"
+    },
+    {
       "id": "2026-12-08_facility-check-nursing-home",
       "date": "2026-12-08",
       "app": "Facility Check",
@@ -5542,7 +5621,7 @@
       "date": "2026-12-22",
       "app": "Next Step: Is it time for more help?",
       "post_type": "guide",
-      "cover_query": "mugs kitchen table",
+      "cover_query": "tea cup window",
       "effective": "December 2026",
       "headline": "Next Step: Is it time for more help?",
       "subhead": "Three questions to ask yourself during a holiday visit.",
@@ -5559,7 +5638,7 @@
         "Share your list with siblings",
         "Pick a day to make the call"
       ],
-      "not_before": "2026-12-22",
+      "not_before": "2026-12-27",
       "how_to_sources": [
         "https://www.nia.nih.gov/health/caregiving",
         "https://www.nj.gov/humanservices/doas/assistance/county-offices"
@@ -5609,15 +5688,17 @@
       "site_status": "approved",
       "lane": "scheduled",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false,
+      "scheduled_for": "2026-12-27",
+      "waiting_reason": "not_before:2026-12-27"
     },
     {
       "id": "2026-12-23_county-compass-essex",
       "date": "2026-12-23",
       "app": "County Compass: Essex",
       "post_type": "guide",
-      "cover_query": "phone on table",
-      "effective": "December 2026",
+      "cover_query": "notebook pen coffee desk",
+      "effective": "January 2027",
       "headline": "County Compass: Essex County",
       "subhead": "Caring for an older adult in Essex? Here's your first call.",
       "changes": [
@@ -5633,7 +5714,7 @@
         "Not in Essex? Call 877-222-3737 for your county ADRC",
         "Next in County Compass: Morris"
       ],
-      "not_before": "2026-12-23",
+      "not_before": "2027-01-05",
       "how_to_sources": [
         "https://www.nj.gov/humanservices/doas/assistance/county-offices",
         "https://wecare.essexcountynj.org/support/solutions/articles/69000806168-aging-and-disability-resource-connection-adrc-"
@@ -5683,86 +5764,8 @@
       "lane": "scheduled",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
-    },
-    {
-      "id": "2026-12-24_holiday-weekend-numbers",
-      "date": "2026-12-24",
-      "app": "Holiday Weekend",
-      "post_type": "guide",
-      "cover_query": "candle window winter",
-      "effective": "Holiday weekend 2026",
-      "headline": "County offices closed? Save these NJ numbers.",
-      "subhead": "Help for caregivers that doesn't stop for the holiday.",
-      "changes": [
-        "Dementia questions, any hour. Alzheimer's Association 24/7 Helpline: 800-272-3900",
-        "A problem at a care facility? NJ Department of Health complaint hotline, 24 hours: 1-800-792-9770. Covers nursing homes, assisted living and hospitals.",
-        "Need food, heat or shelter? Dial 2-1-1. NJ 211 answers 24 hours a day, seven days a week.",
-        "If it's all too much, reach out. Call or text 988, any hour. It's for caregivers too."
-      ],
-      "verdict": "WHY_IT_HELPS",
-      "verdict_text": "A fall with an injury, chest pain, sudden confusion, trouble breathing or immediate danger: call 911 first.",
-      "actions": [
-        "Save this post before the weekend",
-        "Send it to whoever is on duty with you",
-        "Put the numbers on your parent's fridge"
-      ],
-      "not_before": "2026-12-24",
-      "how_to_sources": [
-        "https://www.alz.org",
-        "https://www.nj.gov/health/healthfacilities",
-        "https://nj211.org",
-        "https://988lifeline.org"
-      ],
-      "source_doc": "https://www.alz.org; https://www.nj.gov/health/healthfacilities; https://nj211.org; https://988lifeline.org",
-      "caption_rendered": "The county office is closed, the doctor's office is closed, and something comes up with Mom or Dad. These lines still answer.\n\nSave this one before the weekend and send it to whoever is on duty with you.\n\nWishing every North Jersey caregiver a peaceful holiday.\n\nSources: Alzheimer's Association; NJ Department of Health; NJ 211; 988 Suicide & Crisis Lifeline. Last checked Dec 21, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #AgingParents #HolidayWeekend #CaregiverSupport #NJCareCompass",
-      "categories": [],
-      "changes_label": "WHO STILL ANSWERS",
-      "verdict_label": "IN AN EMERGENCY",
-      "actions_label": "BEFORE THE WEEKEND",
-      "not_after": "2026-12-26",
-      "source_type": "manual",
-      "post_source": "posts/manual/2026-12-24_holiday-weekend-numbers_post.json",
-      "approved": true,
-      "publish_to_site": true,
-      "priority": 122,
-      "caption_field": null,
-      "configured_slide_folder": "2026-12-24_holiday-weekend-numbers",
-      "slide_folder": "2026-12-24_holiday-weekend-numbers",
-      "media_urls": [
-        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-24_holiday-weekend-numbers/01_hook.png",
-        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-24_holiday-weekend-numbers/02_changes.png",
-        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-24_holiday-weekend-numbers/03_changes.png",
-        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-24_holiday-weekend-numbers/04_changes.png",
-        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-24_holiday-weekend-numbers/05_verdict.png",
-        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-24_holiday-weekend-numbers/06_action.png",
-        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-24_holiday-weekend-numbers/07_outro.png"
-      ],
-      "media_files": [
-        "01_hook.png",
-        "02_changes.png",
-        "03_changes.png",
-        "04_changes.png",
-        "05_verdict.png",
-        "06_action.png",
-        "07_outro.png"
-      ],
-      "slide_count": 7,
-      "has_slides": true,
-      "media_error": "",
-      "instagram_caption": "The county office is closed, the doctor's office is closed, and something comes up with Mom or Dad. These lines still answer.\n\nSave this one before the weekend and send it to whoever is on duty with you.\n\nWishing every North Jersey caregiver a peaceful holiday.\n\nSources: Alzheimer's Association; NJ Department of Health; NJ 211; 988 Suicide & Crisis Lifeline. Last checked Dec 21, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #AgingParents #HolidayWeekend #CaregiverSupport #NJCareCompass",
-      "caption_sha256": "4f80f73d36fbeb466bca66481b9b3e34727c5d78f9410835ef1847782f709174",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
-      "media_type": "CAROUSEL",
-      "site_status": "approved",
-      "lane": "scheduled",
-      "post_days": "any",
-      "eligible_today": false,
-      "scheduled_for": "2026-12-24",
-      "waiting_reason": "not_before:2026-12-24"
+      "scheduled_for": "2027-01-05",
+      "waiting_reason": "not_before:2027-01-05"
     },
     {
       "id": "2026-12-28_facility-check-cms-list",
@@ -5907,7 +5910,7 @@
       "date": "2026-12-29",
       "app": "Next Step: Hospital to rehab",
       "post_type": "guide",
-      "cover_query": "packed overnight bag",
+      "cover_query": "hands holding elderly",
       "effective": "December 2026",
       "headline": "Next Step: Hospital to rehab",
       "subhead": "Four things to ask before your parent is discharged.",
@@ -5983,7 +5986,7 @@
       "date": "2026-12-30",
       "app": "County Compass: Morris",
       "post_type": "guide",
-      "cover_query": "snowy street houses",
+      "cover_query": "snowy suburban house",
       "effective": "December 2026",
       "headline": "County Compass: Morris County",
       "subhead": "Caring for an older adult in Morris? Here's your first call.",
@@ -7700,5 +7703,5 @@
   "held_count": 3,
   "expired_count": 4,
   "cancelled_count": 25,
-  "eligible_today_count": 2
+  "eligible_today_count": 1
 }
