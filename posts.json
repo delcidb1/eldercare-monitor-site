@@ -405,28 +405,27 @@
   },
   {
     "id": "2026-12-24_benefits-explained_2026-12-04-nj-long-term-care-ombudsman",
-    "app": "NJ Long-Term Care Ombudsman",
-    "doc": "Benefits, Explained",
-    "post_type": "series",
+    "app": "NJ Treasury scam alert",
+    "post_type": "scam",
     "accent": "#0E7490",
-    "headline": "What the NJ Long-Term Care Ombudsman change means for you",
-    "subhead": "Plain English for the update we tracked.",
-    "effective": "Updated December 24, 2026",
+    "headline": "That NJ Treasury email may be fake",
+    "subhead": "How to check before you or your parent clicks.",
+    "effective": "December 2026",
     "changes": [
-      "Phishing emails impersonating NJ Department of Treasury are being sent to recipients",
-      "Senders disguise their address to look like official Treasury emails",
-      "Do not click links or open attachments from suspicious Treasury emails",
-      "Verify the sender's exact email address before responding to any message"
+      "The sender can look real. Scammers are disguising the address so the email seems to come from the NJ Department of the Treasury.",
+      "Watch for fake Docusign requests. Some look like official Treasury documents. Don't open or sign them.",
+      "Pause before you act. Check the sender's full address before you reply, click a link or open an attachment.",
+      "Still not sure? Go to the agency's website yourself and contact them from there. Don't use links or numbers in the email."
     ],
     "verdict": "WHY_IT_HELPS",
-    "verdict_text": "Affects anyone who may receive email from NJ agencies, including older adults and caregivers managing benefits.",
+    "verdict_text": "If your parent gets Stay NJ, ANCHOR or Senior Freeze, an email from Treasury may not seem unusual. That can make a fake one easier to believe.",
     "actions": [
-      "Check the sender's full email address before clicking any link",
-      "Do not open attachments in unexpected emails claiming to be from Treasury",
-      "Report suspicious emails to the NJ Ombudsman at 1-877-582-6995"
+      "Send this to a parent or sibling",
+      "Report it: reportfraud.ftc.gov or ic3.gov",
+      "See current scams on the NJ Division of Taxation website"
     ],
     "categories": [],
-    "source_doc": "",
+    "source_doc": "https://www.nj.gov/treasury/taxation/staynj/; https://www.nj.gov/treasury/taxation/scamalert.shtml",
     "date": "2026-12-24",
     "slide_folder": "2026-12-24_benefits-explained_2026-12-04-nj-long-term-care-ombudsman",
     "slide_count": 6,

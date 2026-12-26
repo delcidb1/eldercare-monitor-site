@@ -1,9 +1,9 @@
-VIDEO SCRIPT + PROMPTS for this post (NJ Long-Term Care Ombudsman)
+VIDEO SCRIPT + PROMPTS for this post (NJ Treasury scam alert)
 =====================================================
 
 --- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
 
-What the NJ Long-Term Care Ombudsman change means for you. Phishing emails impersonating NJ Department of Treasury are being sent to recipients Senders disguise their address to look like official Treasury emails Do not click links or open attachments from suspicious Treasury emails Verify the sender's exact email address before responding to any message Our verdict: why it helps. Affects anyone who may receive email from NJ agencies, including older adults and caregivers managing benefits. Full breakdown in the carousel - follow at N J care compass for the next change.
+That NJ Treasury email may be fake. The sender can look real. Scammers are disguising the address so the email seems to come from the NJ Department of the Treasury. Watch for fake Docusign requests. Some look like official Treasury documents. Don't open or sign them. Pause before you act. Check the sender's full address before you reply, click a link or open an attachment. Still not sure? Go to the agency's website yourself and contact them from there. Don't use links or numbers in the email. Our verdict: why it helps. If your parent gets Stay NJ, ANCHOR or Senior Freeze, an email from Treasury may not seem unusual. That can make a fake one easier to believe. Full breakdown in the carousel - follow at N J care compass for the next change.
 
 --- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
 1. heygen.com -> Create video -> AI Avatar
@@ -15,7 +15,7 @@ Paste this prompt into Gemini:
 
 "A friendly tech news presenter in a modern studio with dark navy
 background and #0E7490 accent lighting looks at the
-camera and says: 'What the NJ Long-Term Care Ombudsman change means for you. Affects anyone who may receive email from NJ agencies, including older adults and caregivers managing benefits.'
+camera and says: 'That NJ Treasury email may be fake. If your parent gets Stay NJ, ANCHOR or Senior Freeze, an email from Treasury may not seem unusual. That can make a fake one easier to believe.'
 Clean lighting, vertical 9:16 format, professional but approachable."
 
 --- OPTION C: Voiceover Reel (no AI person) ---
