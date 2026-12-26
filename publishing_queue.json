@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-26T01:22:50Z",
-  "post_date": "2026-12-25",
+  "generated_at": "2026-12-26T12:20:27Z",
+  "post_date": "2026-12-26",
   "posts": [
     {
       "id": "2026-11-26_happy-thanksgiving",
@@ -7852,7 +7852,8 @@
       "site_status": "approved",
       "lane": "scheduled",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false,
+      "waiting_reason": "no_scheduled_posts_on_saturday"
     },
     {
       "id": "2026-12-24_benefits-explained_2026-12-04-nj-long-term-care-ombudsman_reel",
@@ -7881,26 +7882,28 @@
       "media_error": "",
       "duration_seconds": 8.8,
       "render_version": 1,
-      "approved": false,
+      "approved": true,
       "rejected": false,
       "instagram_caption": "The short version: That NJ Treasury email may be fake.\n\nHow to check before you or your parent clicks.\n\nFull details and who to call are in our full post on the profile, @njcarecompass.\n\nSource: https://www.nj.gov/treasury/taxation/staynj/; https://www.nj.gov/treasury/taxation/scamalert.shtml. Last checked December 25, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #ScamAlert #StayNJ #SeniorFreeze #AgingParents",
       "caption_sha256": "697c6f29cf129510481ee7165fdbd2edf6ea9dd47337e6e19e00d560e48fc3ac",
       "site_status": "requires_review",
       "published": false,
-      "status": "requires_review",
+      "status": "held",
+      "hold_reason": "reel_lane_off",
       "publishable": false,
-      "instagram_status": "requires_review",
+      "instagram_status": "held",
       "lane": "reel",
       "post_days": "any",
-      "eligible_today": false
+      "eligible_today": false,
+      "waiting_reason": "reel_lane_off"
     }
   ],
   "total": 91,
   "queued_count": 9,
   "published_count": 44,
   "baseline_count": 0,
-  "held_count": 3,
+  "held_count": 4,
   "expired_count": 4,
   "cancelled_count": 27,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
