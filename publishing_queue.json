@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-27T18:31:46Z",
+  "generated_at": "2026-12-27T18:36:58Z",
   "post_date": "2026-12-27",
   "posts": [
     {
@@ -7900,9 +7900,128 @@
       "post_days": "any",
       "eligible_today": false,
       "waiting_reason": "reel_lane_off"
+    },
+    {
+      "id": "2026-12-27_weekly-recap",
+      "date": "2026-12-27",
+      "effective": "Dec 21–27, 2026",
+      "app": "This Week in Eldercare",
+      "doc": "This Week in Eldercare",
+      "post_type": "series",
+      "accent": "#60A5FA",
+      "categories": [],
+      "cover_query": "newspaper coffee morning table",
+      "source_doc": "NJ Care Compass weekly recap for Dec 21–27, 2026",
+      "series_id": "weekly-recap",
+      "series_title": "This Week in Eldercare",
+      "headline": "4 eldercare stories you may have missed",
+      "subhead": "4 stories for families you may have missed",
+      "changes": [
+        "Holiday Weekend: County offices closed? Save these NJ numbers",
+        "Next Step: Is it time for more help?",
+        "NJSave: One application unlocks six NJ senior savings programs",
+        "County Compass: Essex County"
+      ],
+      "cover_lines": [
+        "",
+        "",
+        "",
+        "County Compass: Essex County"
+      ],
+      "watch": [],
+      "edition": 6,
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "Rules, recalls and care-facility records change every week. The families who hear about them early are the ones who get to act on them.",
+      "actions": [
+        "Book a free Medicare review with NJ SHIP: 1-800-792-8820",
+        "Check the pantry and medicine cabinet against this week's recalls",
+        "Look up a parent's nursing home on Medicare.gov Care Compare"
+      ],
+      "stories": [
+        {
+          "line": "Holiday Weekend: County offices closed? Save these NJ numbers",
+          "publisher": "NJ Care Compass",
+          "source_url": "https://www.alz.org; https://www.nj.gov/health/healthfacilities; https://nj211.org; https://988lifeline.org",
+          "published": "2026-12-24",
+          "origin": "self",
+          "teaser": "",
+          "app": "Holiday Weekend"
+        },
+        {
+          "line": "Next Step: Is it time for more help?",
+          "publisher": "NJ Care Compass",
+          "source_url": "https://www.nia.nih.gov/health/caregiving; https://www.nj.gov/humanservices/doas/assistance/county-offices",
+          "published": "2026-12-24",
+          "origin": "self",
+          "teaser": "",
+          "app": "Next Step: Is it time for more help?"
+        },
+        {
+          "line": "NJSave: One application unlocks six NJ senior savings programs",
+          "publisher": "NJ Care Compass",
+          "source_url": "https://www.nj.gov/humanservices/doas/services/l-p/paad/; https://www.nj.gov/humanservices/doas/services/l-p/njsave/; https://www.nj.gov/humanservices/doas/documents/J1142%20-%20NJSave%20%20English-3-31-23-sig-clean.pdf",
+          "published": "2026-12-23",
+          "origin": "self",
+          "teaser": "",
+          "app": "NJSave"
+        },
+        {
+          "line": "County Compass: Essex County",
+          "publisher": "NJ Care Compass",
+          "source_url": "https://www.nj.gov/humanservices/doas/assistance/county-offices; https://wecare.essexcountynj.org/support/solutions/articles/69000806168-aging-and-disability-resource-connection-adrc-",
+          "published": "2026-12-23",
+          "origin": "self",
+          "teaser": "County Compass: Essex County",
+          "app": "County Compass: Essex"
+        }
+      ],
+      "story_sources": [
+        "https://www.alz.org; https://www.nj.gov/health/healthfacilities; https://nj211.org; https://988lifeline.org",
+        "https://www.nia.nih.gov/health/caregiving; https://www.nj.gov/humanservices/doas/assistance/county-offices",
+        "https://www.nj.gov/humanservices/doas/services/l-p/paad/; https://www.nj.gov/humanservices/doas/services/l-p/njsave/; https://www.nj.gov/humanservices/doas/documents/J1142%20-%20NJSave%20%20English-3-31-23-sig-clean.pdf",
+        "https://www.nj.gov/humanservices/doas/assistance/county-offices; https://wecare.essexcountynj.org/support/solutions/articles/69000806168-aging-and-disability-resource-connection-adrc-"
+      ],
+      "window_start": "2026-12-21",
+      "window_end": "2026-12-27",
+      "caption_rendered": "THIS WEEK IN ELDERCARE · Dec 21–27, 2026\n\nThe eldercare stories worth knowing from this week:\n1. Holiday Weekend: County offices closed? Save these NJ numbers (tracked by @njcarecompass)\n2. Next Step: Is it time for more help? (tracked by @njcarecompass)\n3. NJSave: One application unlocks six NJ senior savings programs (tracked by @njcarecompass)\n4. County Compass: Essex County (tracked by @njcarecompass)\n\n🔖 Save this for the next family call about Mom or Dad.\n📤 Send this to a sibling who helps with Mom or Dad.\n🔔 Follow @njcarecompass. One recap every Sunday, so you don't have to read 50 articles.\n\n#Caregiving #AgingParents #Medicare #ElderCare #NorthJersey #NJSeniors #NJCareCompass",
+      "approved": false,
+      "publish_to_site": false,
+      "priority": 300,
+      "draft": true,
+      "source_type": "evergreen",
+      "post_source": "posts/evergreen/2026-12-27_weekly-recap_post.json",
+      "slide_folder": "2026-12-27_weekly-recap",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-27_weekly-recap/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-27_weekly-recap/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-27_weekly-recap/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-27_weekly-recap/04_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_outro.png"
+      ],
+      "slide_count": 4,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "THIS WEEK IN ELDERCARE · Dec 21–27, 2026\n\nThe eldercare stories worth knowing from this week:\n1. Holiday Weekend: County offices closed? Save these NJ numbers (tracked by @njcarecompass)\n2. Next Step: Is it time for more help? (tracked by @njcarecompass)\n3. NJSave: One application unlocks six NJ senior savings programs (tracked by @njcarecompass)\n4. County Compass: Essex County (tracked by @njcarecompass)\n\n🔖 Save this for the next family call about Mom or Dad.\n📤 Send this to a sibling who helps with Mom or Dad.\n🔔 Follow @njcarecompass. One recap every Sunday, so you don't have to read 50 articles.\n\n#Caregiving #AgingParents #Medicare #ElderCare #NorthJersey #NJSeniors #NJCareCompass",
+      "caption_sha256": "930319c69ceb4e5f44a64927fe7eed462d5e51821928b22e3ecd11c70137aa51",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "media_type": "CAROUSEL",
+      "site_status": "requires_review",
+      "lane": "scheduled",
+      "post_days": [
+        "Sunday"
+      ],
+      "eligible_today": false
     }
   ],
-  "total": 91,
+  "total": 92,
   "queued_count": 8,
   "published_count": 45,
   "baseline_count": 0,
