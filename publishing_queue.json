@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-27T13:32:47Z",
+  "generated_at": "2026-12-27T16:32:22Z",
   "post_date": "2026-12-27",
   "posts": [
     {
@@ -7844,15 +7844,18 @@
       "media_error": "",
       "instagram_caption": "Got an email from the NJ Treasury? Check it before you click.\n\nNew Jersey is warning about phishing emails that disguise the sender's address to look like the Department of the Treasury. Some scammers are also sending fake Docusign requests.\n\nIf your parent gets Stay NJ, ANCHOR or Senior Freeze, a Treasury email may not seem unusual. Swipe for what to check, then send this to someone who should see it.\n\nReport scams at reportfraud.ftc.gov or ic3.gov.\n\nSources: NJ Division of Taxation, Stay NJ page and Scam Alerts page; alert from the NJ Cybersecurity & Communications Integration Cell. Last checked December 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #ScamAlert #StayNJ #SeniorFreeze #AgingParents #NJCareCompass",
       "caption_sha256": "f9799ba7a7cd8dcd8ca0b9b61ecb1a702e5f7191e2ed0e43842d704b0295fa4f",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-27T14:10:30Z",
+      "instagram_post_id": "18124383115978942",
+      "instagram_permalink": "https://www.instagram.com/p/DhdHD1fFGra/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "media_type": "CAROUSEL",
       "site_status": "approved",
       "lane": "scheduled",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-12-24_benefits-explained_2026-12-04-nj-long-term-care-ombudsman_reel",
@@ -7887,6 +7890,8 @@
       "caption_sha256": "697c6f29cf129510481ee7165fdbd2edf6ea9dd47337e6e19e00d560e48fc3ac",
       "site_status": "requires_review",
       "published": false,
+      "not_before": "2026-12-27",
+      "not_after": "2026-12-29",
       "status": "held",
       "hold_reason": "reel_lane_off",
       "publishable": false,
@@ -7898,11 +7903,11 @@
     }
   ],
   "total": 91,
-  "queued_count": 9,
-  "published_count": 44,
+  "queued_count": 8,
+  "published_count": 45,
   "baseline_count": 0,
   "held_count": 4,
   "expired_count": 4,
   "cancelled_count": 27,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
