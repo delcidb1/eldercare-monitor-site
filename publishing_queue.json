@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-28T00:14:08Z",
-  "post_date": "2026-12-27",
+  "generated_at": "2026-12-28T13:33:29Z",
+  "post_date": "2026-12-28",
   "posts": [
     {
       "id": "2026-11-26_happy-thanksgiving",
@@ -5944,9 +5944,7 @@
       "site_status": "approved",
       "lane": "scheduled",
       "post_days": "any",
-      "eligible_today": false,
-      "scheduled_for": "2026-12-28",
-      "waiting_reason": "not_before:2026-12-28"
+      "eligible_today": true
     },
     {
       "id": "2026-12-28_facility-check-cms-list_reel",
@@ -8010,8 +8008,8 @@
       "caption_sha256": "930319c69ceb4e5f44a64927fe7eed462d5e51821928b22e3ecd11c70137aa51",
       "published": false,
       "publishable": false,
-      "status": "requires_review",
-      "instagram_status": "requires_review",
+      "status": "expired",
+      "instagram_status": "expired",
       "media_type": "CAROUSEL",
       "site_status": "requires_review",
       "lane": "scheduled",
@@ -8026,7 +8024,7 @@
   "published_count": 45,
   "baseline_count": 0,
   "held_count": 4,
-  "expired_count": 4,
+  "expired_count": 5,
   "cancelled_count": 27,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
