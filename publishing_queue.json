@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-28T14:04:22Z",
+  "generated_at": "2026-12-28T14:05:19Z",
   "post_date": "2026-12-28",
   "posts": [
     {
@@ -6340,18 +6340,20 @@
       "media_error": "",
       "duration_seconds": 10.0,
       "render_version": 2,
-      "approved": false,
+      "approved": true,
       "rejected": false,
       "instagram_caption": "Stuck in a Medicare Advantage plan that isn't working? People already in one can make one change between January 1 and March 31.\n\nWhat to ask before you switch is in our Jan 4 post on the profile, @njcarecompass. Free help in NJ: 1-800-792-8820.\n\nSource: Medicare.gov, Joining a Plan. Last checked Dec 21, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #Medicare #MedicareAdvantage #NJCareCompass",
       "caption_sha256": "87ea5cf5c1d0233da46f8fbfb3b66f8b2376847694e12bce1d72b827ed9d09b7",
       "site_status": "requires_review",
       "published": false,
-      "status": "requires_review",
+      "status": "held",
+      "hold_reason": "reel_lane_off",
       "publishable": false,
-      "instagram_status": "requires_review",
+      "instagram_status": "held",
       "lane": "reel",
       "post_days": "any",
-      "eligible_today": false
+      "eligible_today": false,
+      "waiting_reason": "reel_lane_off"
     },
     {
       "id": "2027-01-06_county-compass-passaic",
@@ -8025,7 +8027,7 @@
   "queued_count": 8,
   "published_count": 45,
   "baseline_count": 0,
-  "held_count": 5,
+  "held_count": 6,
   "expired_count": 5,
   "cancelled_count": 27,
   "eligible_today_count": 1
