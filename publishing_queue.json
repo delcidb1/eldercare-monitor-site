@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-28T13:33:29Z",
+  "generated_at": "2026-12-28T14:04:22Z",
   "post_date": "2026-12-28",
   "posts": [
     {
@@ -5973,18 +5973,20 @@
       "media_error": "",
       "duration_seconds": 10.0,
       "render_version": 2,
-      "approved": false,
+      "approved": true,
       "rejected": false,
       "instagram_caption": "Is your parent's nursing home on the federal watch list? We checked Medicare's latest list for eight North Jersey counties: no Special Focus Facilities, two candidates and one graduate.\n\nThe names, and who to call with a concern, are in our Dec 28 post on the profile, @njcarecompass.\n\nSource: CMS Special Focus Facility Program, November 2026 list, updated Dec 2, 2026. Last checked Dec 21, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #NursingHome #FacilityCheck #NJCareCompass",
       "caption_sha256": "f8b1b4f40b7360e7aeec7009b9f68877d843520fa2375a99650151aff746f6e8",
       "site_status": "requires_review",
       "published": false,
-      "status": "requires_review",
+      "status": "held",
+      "hold_reason": "reel_lane_off",
       "publishable": false,
-      "instagram_status": "requires_review",
+      "instagram_status": "held",
       "lane": "reel",
       "post_days": "any",
-      "eligible_today": false
+      "eligible_today": false,
+      "waiting_reason": "reel_lane_off"
     },
     {
       "id": "2026-12-29_next-step-hospital-to-rehab",
@@ -8023,7 +8025,7 @@
   "queued_count": 8,
   "published_count": 45,
   "baseline_count": 0,
-  "held_count": 4,
+  "held_count": 5,
   "expired_count": 5,
   "cancelled_count": 27,
   "eligible_today_count": 1
