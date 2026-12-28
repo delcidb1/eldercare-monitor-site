@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-28T14:05:19Z",
+  "generated_at": "2026-12-28T16:32:43Z",
   "post_date": "2026-12-28",
   "posts": [
     {
@@ -5936,15 +5936,18 @@
       "media_error": "",
       "instagram_caption": "Medicare keeps a public list of nursing homes with a history of serious quality problems. We checked it for Bergen, Essex, Hudson, Morris, Passaic, Sussex, Union and Warren counties.\n\nThe latest list shows no Special Focus Facilities in North Jersey, two candidates and one graduate. Swipe for the names and what each status means.\n\nIf your parent lives in one of these homes, start with the inspection reports on Care Compare, then ask questions. NJ Long-Term Care Ombudsman: 1-877-582-6995, confidential.\n\nSource: CMS Special Focus Facility Program, November 2026 list, updated Dec 2, 2026. Last checked Dec 21, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #NursingHome #FacilityCheck #SussexCountyNJ #EssexCountyNJ #NJCareCompass",
       "caption_sha256": "494a85828b71410631474901b325c4095a020d4ed5991e19d4057b42bf9e1e69",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-28T14:08:30Z",
+      "instagram_post_id": "17997375240099339",
+      "instagram_permalink": "https://www.instagram.com/p/DhfroBSG-be/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "media_type": "CAROUSEL",
       "site_status": "approved",
       "lane": "scheduled",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-12-28_facility-check-cms-list_reel",
@@ -5979,6 +5982,8 @@
       "caption_sha256": "f8b1b4f40b7360e7aeec7009b9f68877d843520fa2375a99650151aff746f6e8",
       "site_status": "requires_review",
       "published": false,
+      "not_before": "2026-12-28",
+      "not_after": "2026-12-30",
       "status": "held",
       "hold_reason": "reel_lane_off",
       "publishable": false,
@@ -8024,11 +8029,11 @@
     }
   ],
   "total": 92,
-  "queued_count": 8,
-  "published_count": 45,
+  "queued_count": 7,
+  "published_count": 46,
   "baseline_count": 0,
   "held_count": 6,
   "expired_count": 5,
   "cancelled_count": 27,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
