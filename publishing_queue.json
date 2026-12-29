@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-29T13:33:04Z",
+  "generated_at": "2026-12-29T16:32:33Z",
   "post_date": "2026-12-29",
   "posts": [
     {
@@ -6057,15 +6057,18 @@
       "media_error": "",
       "instagram_caption": "Discharge can happen fast. These four questions help you slow it down.\n\nSwipe for what to ask before your parent leaves the hospital, and the NJ number to call if it feels too soon: Commence Health, 1-866-815-5440.\n\nSources: Medicare.gov, Skilled Nursing Facility Care and Fast Appeals; Commence Health, Medicare's quality improvement organization for NJ. Last checked Dec 21, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #Medicare #HospitalDischarge #AgingParents #NextStep #NJCareCompass",
       "caption_sha256": "d8f34249c2ecc524c0ada70b1b25d46ffe4eda61a65398af829365156ad2ceb8",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-29T14:11:11Z",
+      "instagram_post_id": "18200369827364363",
+      "instagram_permalink": "https://www.instagram.com/p/DhiQvHkEayr/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "media_type": "CAROUSEL",
       "site_status": "approved",
       "lane": "scheduled",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-12-30_county-compass-morris",
@@ -8027,11 +8030,11 @@
     }
   ],
   "total": 92,
-  "queued_count": 7,
-  "published_count": 46,
+  "queued_count": 6,
+  "published_count": 47,
   "baseline_count": 0,
   "held_count": 6,
   "expired_count": 5,
   "cancelled_count": 27,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
