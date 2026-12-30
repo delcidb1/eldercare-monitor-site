@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-30T01:35:11Z",
-  "post_date": "2026-12-29",
+  "generated_at": "2026-12-30T13:32:41Z",
+  "post_date": "2026-12-30",
   "posts": [
     {
       "id": "2026-11-26_happy-thanksgiving",
@@ -6139,9 +6139,7 @@
       "site_status": "approved",
       "lane": "scheduled",
       "post_days": "any",
-      "eligible_today": false,
-      "scheduled_for": "2026-12-30",
-      "waiting_reason": "not_before:2026-12-30"
+      "eligible_today": true
     },
     {
       "id": "2026-12-31_nj-heating-help",
@@ -7900,14 +7898,12 @@
       "published": false,
       "not_before": "2026-12-27",
       "not_after": "2026-12-29",
-      "status": "held",
-      "hold_reason": "reel_lane_off",
+      "status": "expired",
       "publishable": false,
-      "instagram_status": "held",
+      "instagram_status": "expired",
       "lane": "reel",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "reel_lane_off"
+      "eligible_today": false
     },
     {
       "id": "2026-12-27_weekly-recap",
@@ -8033,8 +8029,8 @@
   "queued_count": 6,
   "published_count": 47,
   "baseline_count": 0,
-  "held_count": 6,
-  "expired_count": 5,
+  "held_count": 5,
+  "expired_count": 6,
   "cancelled_count": 27,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
