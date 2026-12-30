@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-30T13:32:41Z",
+  "generated_at": "2026-12-30T16:32:27Z",
   "post_date": "2026-12-30",
   "posts": [
     {
@@ -6131,15 +6131,18 @@
       "media_error": "",
       "instagram_caption": "Parent in Morristown, Parsippany, Dover or anywhere in Morris County? Start here: 973-285-6848.\n\nOne office covers meals, rides, care management and support for you, the caregiver. Swipe for what to ask.\n\nCaring for someone in another county? 877-222-3737.\n\nSources: Morris County Division on Aging, Disabilities & Community Programming; NJ Division of Aging Services, County Offices on Aging. Last checked Dec 21, 2026. Independent, not a government office.\n\n#MorrisCountyNJ #Morristown #Parsippany #NJCaregivers #AgingParents #CountyCompass #NJCareCompass",
       "caption_sha256": "cd68b654ddb09144f02f530af2482af517dda6a40133c27cea7a2fbd1ce7b42a",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-30T14:11:12Z",
+      "instagram_post_id": "18195683596414794",
+      "instagram_permalink": "https://www.instagram.com/p/Dhk1hlSERCC/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "media_type": "CAROUSEL",
       "site_status": "approved",
       "lane": "scheduled",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-12-31_nj-heating-help",
@@ -8026,11 +8029,11 @@
     }
   ],
   "total": 92,
-  "queued_count": 6,
-  "published_count": 47,
+  "queued_count": 5,
+  "published_count": 48,
   "baseline_count": 0,
   "held_count": 5,
   "expired_count": 6,
   "cancelled_count": 27,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
