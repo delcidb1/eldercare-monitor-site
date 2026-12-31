@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Zhongshan Yungu Daily Products Co., Ltd., of China)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Siebenschläfer Adult Portable Bed Rails, model recalled. Zhongshan Yungu Daily Products Co., Ltd., of China recalled Siebenschläfer Adult Portable Bed Rails, model HC033, announced December 31, 2026. Why: The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can… Amount: About 3,000 Sold at: Sold Online At: Amazon.com from April 2026 through October 2026 for $70.; Foshan Sailer… Our verdict: important. Injuries have been reported. Check now if you or a parent own one. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #7C3AED accent lighting looks at the
+camera and says: 'Siebenschläfer Adult Portable Bed Rails, model recalled. Injuries have been reported. Check now if you or a parent own one.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the official source.
