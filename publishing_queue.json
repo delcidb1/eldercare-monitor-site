@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-31T20:38:28Z",
+  "generated_at": "2026-12-31T20:43:42Z",
   "post_date": "2026-12-31",
   "posts": [
     {
@@ -8472,9 +8472,83 @@
         "Sunday"
       ],
       "eligible_today": false
+    },
+    {
+      "id": "2026-12-31_benefits-explained_2026-12-04-nj-property-tax-relief",
+      "date": "2026-12-31",
+      "effective": "Updated December 31, 2026",
+      "app": "NJ Property Tax Relief",
+      "cover_query": "calculator bills",
+      "doc": "Benefits, Explained",
+      "post_type": "series",
+      "accent": "#0E7490",
+      "categories": [],
+      "headline": "What the NJ Property Tax Relief change means for you",
+      "subhead": "Plain English for the update we tracked.",
+      "changes": [
+        "Phishing emails are disguising sender addresses to look like NJ Treasury",
+        "External parties are sending these fake emails to other external recipients",
+        "Do not click links or open attachments from suspicious Treasury emails",
+        "Always verify the sender's email address before responding"
+      ],
+      "verdict": "WHY_IT_HELPS",
+      "verdict_text": "Affects anyone who may receive emails about NJ property tax relief programs. Scammers are impersonating official state sources.",
+      "actions": [
+        "Check the sender's exact email address before opening any attachment",
+        "Do not click links in emails claiming to be from NJ Treasury",
+        "Report suspicious emails to NJCCIC at cyber.nj.gov"
+      ],
+      "how_to_sources": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "source_doc": "",
+      "source_post_id": "2026-12-04_nj-property-tax-relief",
+      "series_id": "benefits-explained",
+      "series_title": "Benefits, Explained",
+      "caption_rendered": "BENEFITS, EXPLAINED · NJ Property Tax Relief\n\nScam alert: fake NJ Treasury emails circulating\n\nIn plain English:\n• Phishing emails are disguising sender addresses to look like NJ Treasury\n• External parties are sending these fake emails to other external recipients\n• Do not click links or open attachments from suspicious Treasury emails\n• Always verify the sender's email address before responding\n\nCheck the official page before making decisions:\n\n#Medicare #SocialSecurity #MedicareTips #AgingParents #Retirement #NorthJersey #NJSeniors #NJCareCompass",
+      "approved": false,
+      "publish_to_site": false,
+      "priority": 300,
+      "draft": true,
+      "source_type": "evergreen",
+      "post_source": "posts/evergreen/2026-12-31_benefits-explained_2026-12-04-nj-property-tax-relief_post.json",
+      "slide_folder": "2026-12-31_benefits-explained_2026-12-04-nj-property-tax-relief",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-31_benefits-explained_2026-12-04-nj-property-tax-relief/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-31_benefits-explained_2026-12-04-nj-property-tax-relief/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-31_benefits-explained_2026-12-04-nj-property-tax-relief/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-31_benefits-explained_2026-12-04-nj-property-tax-relief/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-31_benefits-explained_2026-12-04-nj-property-tax-relief/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-31_benefits-explained_2026-12-04-nj-property-tax-relief/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "BENEFITS, EXPLAINED · NJ Property Tax Relief\n\nScam alert: fake NJ Treasury emails circulating\n\nIn plain English:\n• Phishing emails are disguising sender addresses to look like NJ Treasury\n• External parties are sending these fake emails to other external recipients\n• Do not click links or open attachments from suspicious Treasury emails\n• Always verify the sender's email address before responding\n\nCheck the official page before making decisions:\n\n#Medicare #SocialSecurity #MedicareTips #AgingParents #Retirement #NorthJersey #NJSeniors #NJCareCompass",
+      "caption_sha256": "074d397832fa0302e0fabe90492f7b3d066a4391977c8b838a7b889010e7799e",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "media_type": "CAROUSEL",
+      "site_status": "requires_review",
+      "lane": "scheduled",
+      "post_days": "any",
+      "eligible_today": false
     }
   ],
-  "total": 97,
+  "total": 98,
   "queued_count": 4,
   "published_count": 50,
   "baseline_count": 0,
