@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-31T18:08:28Z",
+  "generated_at": "2026-12-31T19:31:58Z",
   "post_date": "2026-12-31",
   "posts": [
     {
@@ -375,15 +375,18 @@
       "media_error": "",
       "instagram_caption": "If your parent isn't a U.S. citizen and has NJ FamilyCare, check the mail pile today.\n\nThe state sent letters asking some members for proof of immigration status. Documents sent by December 31 can restart coverage back to October 1 if your parent is found eligible. After that, they'd have to reapply.\n\nMany people still qualify, including many green card holders. If your parent's status has changed, send the new documents.\n\nHeard about the new Medicaid work rules? Those are for certain adults 19 to 64, not parents 65 and older.\n\nPlease don't share anyone's immigration details in the comments. Call Legal Services of NJ instead: 833-576-5776.\n\nSources: NJ Department of Human Services, Non-citizen FAQs and Expansion Adult Guidance (Dec 21, 2026); NJ Department of Health; Justice in Aging (Medicare change). Last checked Dec 31, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #NJFamilyCare #Medicaid #AgingParents #NJCareCompass",
       "caption_sha256": "21c503b44f2f62eb3a5326c8288e4c6f69e915ddfe69f8bd942d154bb6108422",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-31T17:09:52Z",
+      "instagram_post_id": "17995282752093261",
+      "instagram_permalink": "https://www.instagram.com/p/DhnuxAvkbU_/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "media_type": "CAROUSEL",
       "site_status": "approved",
       "lane": "news",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "app": "Medicare Drug Price Negotiation",
@@ -8110,11 +8113,11 @@
     }
   ],
   "total": 93,
-  "queued_count": 5,
-  "published_count": 49,
+  "queued_count": 4,
+  "published_count": 50,
   "baseline_count": 0,
   "held_count": 4,
   "expired_count": 7,
   "cancelled_count": 27,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }

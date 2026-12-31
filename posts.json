@@ -221,14 +221,14 @@
       "07_action.png",
       "08_outro.png"
     ],
-    "published": false,
+    "published": true,
     "post_source": "posts/benefits/2026-12-31_nj-familycare-status-letters_post.json",
     "effective_date": "2026-12-31",
     "site_status": "approved",
-    "instagram_status": "queued",
-    "instagram_permalink": "",
-    "instagram_post_id": "",
-    "published_at": ""
+    "instagram_status": "published",
+    "instagram_permalink": "https://www.instagram.com/p/DhnuxAvkbU_/",
+    "instagram_post_id": "17995282752093261",
+    "published_at": "2026-12-31T17:09:52Z"
   },
   {
     "id": "2026-12-30_county-compass-morris",
