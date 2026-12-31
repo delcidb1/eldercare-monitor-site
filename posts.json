@@ -183,6 +183,54 @@
     "published_at": ""
   },
   {
+    "id": "2026-12-31_nj-familycare-status-letters",
+    "app": "NJ FamilyCare",
+    "post_type": "change",
+    "accent": "#1D4E89",
+    "headline": "Did your parent get an NJ FamilyCare letter about immigration status?",
+    "subhead": "Today, Dec 31, is a key date to respond.",
+    "effective": "Respond by Dec 31, 2026",
+    "changes": [
+      "What changed: since Oct 1, some non-citizens without a green card no longer qualify for NJ FamilyCare (Medicaid). That includes some refugees, asylees, humanitarian parolees, and veterans and their families.",
+      "Why today matters: send documents by Dec 31 and, if your parent is found eligible, coverage restarts back to Oct 1. After today, they'd need to reapply and could have a gap.",
+      "How to respond: go to VerifyOS.com with the reference number on the letter and your parent's date of birth. Or fax 877-223-8478. Send copies, never originals. Expired documents are accepted.",
+      "On Medicare too? A separate federal change ends Medicare for some non-citizens on Jan 4, 2027. Watch for a Social Security letter. Free help from NJ SHIP: 1-800-792-8820."
+    ],
+    "verdict": "IMPORTANT",
+    "verdict_text": "Members who got a letter asking for proof of immigration status. Many people still qualify, including many green card holders. If your parent's status has changed, send the new documents.",
+    "actions": [
+      "Respond online: VerifyOS.com",
+      "Letter questions: 833-635-7060",
+      "Free legal help, Legal Services of NJ: 833-576-5776"
+    ],
+    "categories": [
+      "enrollment"
+    ],
+    "source_doc": "https://nj.gov/humanservices/dmahs/documents/providers-stakeholders/obbba/Non-citizen%20Frequently%20Asked%20Questions%20(FAQs).pdf",
+    "date": "2026-12-31",
+    "slide_folder": "2026-12-31_nj-familycare-status-letters",
+    "slide_count": 8,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_changes.png",
+      "05_changes.png",
+      "06_verdict.png",
+      "07_action.png",
+      "08_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/benefits/2026-12-31_nj-familycare-status-letters_post.json",
+    "effective_date": "2026-12-31",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
     "id": "2026-12-30_county-compass-morris",
     "app": "County Compass: Morris",
     "post_type": "guide",

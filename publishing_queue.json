@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-31T13:32:40Z",
+  "generated_at": "2026-12-31T15:36:04Z",
   "post_date": "2026-12-31",
   "posts": [
     {
@@ -302,6 +302,88 @@
       "lane": "scheduled",
       "post_days": "any",
       "eligible_today": false
+    },
+    {
+      "id": "2026-12-31_nj-familycare-status-letters",
+      "date": "2026-12-31",
+      "not_before": "2026-12-31",
+      "not_after": "2026-12-31",
+      "app": "NJ FamilyCare",
+      "post_type": "change",
+      "accent": "#1D4E89",
+      "cover_query": "envelope letter table",
+      "effective": "Respond by Dec 31, 2026",
+      "cover_label": "COMPASS ALERT",
+      "headline": "Did your parent get an NJ FamilyCare letter about immigration status?",
+      "subhead": "Today, Dec 31, is a key date to respond.",
+      "changes_label": "WHAT TO KNOW",
+      "changes": [
+        "What changed: since Oct 1, some non-citizens without a green card no longer qualify for NJ FamilyCare (Medicaid). That includes some refugees, asylees, humanitarian parolees, and veterans and their families.",
+        "Why today matters: send documents by Dec 31 and, if your parent is found eligible, coverage restarts back to Oct 1. After today, they'd need to reapply and could have a gap.",
+        "How to respond: go to VerifyOS.com with the reference number on the letter and your parent's date of birth. Or fax 877-223-8478. Send copies, never originals. Expired documents are accepted.",
+        "On Medicare too? A separate federal change ends Medicare for some non-citizens on Jan 4, 2027. Watch for a Social Security letter. Free help from NJ SHIP: 1-800-792-8820."
+      ],
+      "verdict": "IMPORTANT",
+      "verdict_label": "WHO IT AFFECTS",
+      "verdict_text": "Members who got a letter asking for proof of immigration status. Many people still qualify, including many green card holders. If your parent's status has changed, send the new documents.",
+      "actions": [
+        "Respond online: VerifyOS.com",
+        "Letter questions: 833-635-7060",
+        "Free legal help, Legal Services of NJ: 833-576-5776"
+      ],
+      "how_to_sources": [
+        "https://nj.gov/humanservices/dmahs/documents/providers-stakeholders/obbba/Non-citizen%20Frequently%20Asked%20Questions%20(FAQs).pdf",
+        "https://nj.gov/humanservices/dmahs/documents/providers-stakeholders/obbba/Expansion_Adult_Stakeholder_Guidance.pdf",
+        "https://www.nj.gov/health/findcare/",
+        "https://justiceinaging.org/older-immigrants-and-medicare/"
+      ],
+      "source_doc": "https://nj.gov/humanservices/dmahs/documents/providers-stakeholders/obbba/Non-citizen%20Frequently%20Asked%20Questions%20(FAQs).pdf",
+      "caption_rendered": "If your parent isn't a U.S. citizen and has NJ FamilyCare, check the mail pile today.\n\nThe state sent letters asking some members for proof of immigration status. Documents sent by December 31 can restart coverage back to October 1 if your parent is found eligible. After that, they'd have to reapply.\n\nMany people still qualify, including many green card holders. If your parent's status has changed, send the new documents.\n\nHeard about the new Medicaid work rules? Those are for certain adults 19 to 64, not parents 65 and older.\n\nPlease don't share anyone's immigration details in the comments. Call Legal Services of NJ instead: 833-576-5776.\n\nSources: NJ Department of Human Services, Non-citizen FAQs and Expansion Adult Guidance (Dec 21, 2026); NJ Department of Health; Justice in Aging (Medicare change). Last checked Dec 31, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #NJFamilyCare #Medicaid #AgingParents #NJCareCompass",
+      "categories": [
+        "enrollment"
+      ],
+      "source_type": "diff",
+      "post_source": "posts/benefits/2026-12-31_nj-familycare-status-letters_post.json",
+      "approved": true,
+      "publish_to_site": true,
+      "priority": 99,
+      "caption_field": null,
+      "configured_slide_folder": "2026-12-31_nj-familycare-status-letters",
+      "slide_folder": "2026-12-31_nj-familycare-status-letters",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-31_nj-familycare-status-letters/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-31_nj-familycare-status-letters/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-31_nj-familycare-status-letters/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-31_nj-familycare-status-letters/04_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-31_nj-familycare-status-letters/05_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-31_nj-familycare-status-letters/06_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-31_nj-familycare-status-letters/07_action.png",
+        "https://raw.githubusercontent.com/delcidb1/eldercare-monitor-site/main/slides/2026-12-31_nj-familycare-status-letters/08_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_changes.png",
+        "05_changes.png",
+        "06_verdict.png",
+        "07_action.png",
+        "08_outro.png"
+      ],
+      "slide_count": 8,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "If your parent isn't a U.S. citizen and has NJ FamilyCare, check the mail pile today.\n\nThe state sent letters asking some members for proof of immigration status. Documents sent by December 31 can restart coverage back to October 1 if your parent is found eligible. After that, they'd have to reapply.\n\nMany people still qualify, including many green card holders. If your parent's status has changed, send the new documents.\n\nHeard about the new Medicaid work rules? Those are for certain adults 19 to 64, not parents 65 and older.\n\nPlease don't share anyone's immigration details in the comments. Call Legal Services of NJ instead: 833-576-5776.\n\nSources: NJ Department of Human Services, Non-citizen FAQs and Expansion Adult Guidance (Dec 21, 2026); NJ Department of Health; Justice in Aging (Medicare change). Last checked Dec 31, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #NJFamilyCare #Medicaid #AgingParents #NJCareCompass",
+      "caption_sha256": "21c503b44f2f62eb3a5326c8288e4c6f69e915ddfe69f8bd942d154bb6108422",
+      "published": false,
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "media_type": "CAROUSEL",
+      "site_status": "approved",
+      "lane": "news",
+      "post_days": "any",
+      "eligible_today": true
     },
     {
       "app": "Medicare Drug Price Negotiation",
@@ -8024,12 +8106,12 @@
       "eligible_today": false
     }
   ],
-  "total": 92,
-  "queued_count": 5,
+  "total": 93,
+  "queued_count": 6,
   "published_count": 48,
   "baseline_count": 0,
   "held_count": 4,
   "expired_count": 7,
   "cancelled_count": 27,
-  "eligible_today_count": 1
+  "eligible_today_count": 2
 }

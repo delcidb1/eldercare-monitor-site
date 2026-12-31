@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (NJ FamilyCare)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Did your parent get an NJ FamilyCare letter about immigration status?. What changed: since Oct 1, some non-citizens without a green card no longer qualify for NJ FamilyCare (Medicaid). That includes some refugees, asylees, humanitarian parolees, and veterans and their families. Why today matters: send documents by Dec 31 and, if your parent is found eligible, coverage restarts back to Oct 1. After today, they'd need to reapply and could have a gap. How to respond: go to VerifyOS.com with the reference number on the letter and your parent's date of birth. Or fax 877-223-8478. Send copies, never originals. Expired documents are accepted. On Medicare too? A separate federal change ends Medicare for some non-citizens on Jan 4, 2027. Watch for a Social Security letter. Free help from NJ SHIP: 1-800-792-8820. Our verdict: important. Members who got a letter asking for proof of immigration status. Many people still qualify, including many green card holders. If your parent's status has changed, send the new documents. Full breakdown in the carousel - follow at N J care compass for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #1D4E89 accent lighting looks at the
+camera and says: 'Did your parent get an NJ FamilyCare letter about immigration status?. Members who got a letter asking for proof of immigration status. Many people still qualify, including many green card holders. If your parent's status has changed, send the new documents.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.
