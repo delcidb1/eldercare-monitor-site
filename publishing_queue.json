@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-31T15:36:04Z",
+  "generated_at": "2026-12-31T16:32:17Z",
   "post_date": "2026-12-31",
   "posts": [
     {
@@ -6290,15 +6290,18 @@
       "media_error": "",
       "instagram_caption": "Some older adults keep the house cold because they're worried about the bill. If that sounds like your parent, NJ may be able to help.\n\nOne application covers both LIHEAP and the Universal Service Fund. It's first come, first served, so don't wait for spring. Call 1-800-510-3102.\n\nSources: NJ Department of Community Affairs, FFY 2027 LIHEAP/USF fact sheet; NJ Board of Public Utilities. Last checked Dec 21, 2026. Independent, not a government office.\n\n#NJCaregivers #NorthJersey #LIHEAP #HeatingHelp #AgingParents #NJCareCompass",
       "caption_sha256": "3e14382bebbae618d98482593f2f737af41c8749301b12fc884de896c171f130",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-31T14:08:59Z",
+      "instagram_post_id": "18347293789277343",
+      "instagram_permalink": "https://www.instagram.com/p/DhnaEPfEXXx/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "media_type": "CAROUSEL",
       "site_status": "approved",
       "lane": "scheduled",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2027-01-04_medicare-advantage-open-enrollment",
@@ -8107,11 +8110,11 @@
     }
   ],
   "total": 93,
-  "queued_count": 6,
-  "published_count": 48,
+  "queued_count": 5,
+  "published_count": 49,
   "baseline_count": 0,
   "held_count": 4,
   "expired_count": 7,
   "cancelled_count": 27,
-  "eligible_today_count": 2
+  "eligible_today_count": 1
 }
