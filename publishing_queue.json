@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-31T01:18:27Z",
-  "post_date": "2026-12-30",
+  "generated_at": "2026-12-31T13:32:40Z",
+  "post_date": "2026-12-31",
   "posts": [
     {
       "id": "2026-11-26_happy-thanksgiving",
@@ -5984,14 +5984,12 @@
       "published": false,
       "not_before": "2026-12-28",
       "not_after": "2026-12-30",
-      "status": "held",
-      "hold_reason": "reel_lane_off",
+      "status": "expired",
       "publishable": false,
-      "instagram_status": "held",
+      "instagram_status": "expired",
       "lane": "reel",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "reel_lane_off"
+      "eligible_today": false
     },
     {
       "id": "2026-12-29_next-step-hospital-to-rehab",
@@ -6218,9 +6216,7 @@
       "site_status": "approved",
       "lane": "scheduled",
       "post_days": "any",
-      "eligible_today": false,
-      "scheduled_for": "2026-12-31",
-      "waiting_reason": "not_before:2026-12-31"
+      "eligible_today": true
     },
     {
       "id": "2027-01-04_medicare-advantage-open-enrollment",
@@ -8032,8 +8028,8 @@
   "queued_count": 5,
   "published_count": 48,
   "baseline_count": 0,
-  "held_count": 5,
-  "expired_count": 6,
+  "held_count": 4,
+  "expired_count": 7,
   "cancelled_count": 27,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
